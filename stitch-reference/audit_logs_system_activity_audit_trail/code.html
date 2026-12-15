@@ -1,0 +1,1228 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audit Logs — PharmaPulse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'turquoise': '#147D87',
+        'on-turquoise': '#FFFFFF',
+        'teal-tint': '#E6F2F4',
+        'on-teal-tint': '#0E4D55',
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#92400E',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+        'light-primary': '#0E4D55',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00353B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4E6265',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CEE4E7',
+        'light-on-secondary-container': '#104E56',
+        'light-background': '#EDF3F6',
+        'light-on-background': '#132428',
+        'light-surface': '#EDF3F6',
+        'light-on-surface': '#132428',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F9FA',
+        'light-surface-container': '#E6EFF3',
+        'light-surface-container-high': '#DCE7EC',
+        'light-on-surface-variant': '#52656B',
+        'light-outline': '#627177',
+        'light-outline-variant': '#D5E1E6',
+        'dark-primary': '#99D0D9',
+        'dark-on-primary': '#00363D',
+        'dark-primary-container': '#0E4D55',
+        'dark-on-primary-container': '#E0F4F7',
+        'dark-secondary': '#B5CACE',
+        'dark-on-secondary': '#203337',
+        'dark-secondary-container': '#374A4D',
+        'dark-on-secondary-container': '#D1E6EA',
+        'dark-background': '#111617',
+        'dark-on-background': '#E4ECEE',
+        'dark-surface': '#111617',
+        'dark-on-surface': '#E4ECEE',
+        'dark-surface-container-lowest': '#181E20',
+        'dark-surface-container-low': '#1E2527',
+        'dark-surface-container': '#242D30',
+        'dark-surface-container-high': '#2C3639',
+        'dark-on-surface-variant': '#A8B8BD',
+        'dark-outline': '#7C8E94',
+        'dark-outline-variant': '#334044',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    dialog::backdrop { background-color: rgba(19, 36, 40, 0.4); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div id="app-shell" class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Mobile / Tablet Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-light-on-surface/40 z-30 hidden lg:hidden" aria-hidden="true"></div>
+
+    <!-- Fixed Collapsible Left Sidebar (Verbatim Shell) -->
+    <aside id="sidebar" aria-label="Primary Navigation" class="fixed lg:sticky top-0 left-0 z-40 min-h-[1024px] w-[260px] bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between transition-transform duration-surface-enter ease-surface-enter -translate-x-full lg:translate-x-0 shrink-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col">
+        <!-- Brand Header -->
+        <div class="h-16 px-5 flex items-center justify-between border-b border-light-outline-variant">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 min-w-0">
+            <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_pharmacy</span>
+            </div>
+            <div class="sidebar-label min-w-0">
+              <span class="font-headline text-title-lg text-light-on-surface block leading-tight" data-design-text-token="title-lg">PharmaPulse</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant block leading-tight" data-design-text-token="body-sm">Stock &amp; Expiry</span>
+            </div>
+          </a>
+          <button id="sidebar-close-mobile" type="button" aria-label="Close navigation menu" class="lg:hidden w-8 h-8 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Navigation List -->
+        <nav class="p-3 space-y-1 overflow-y-auto">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Dashboard</span>
+          </a>
+          <a href="../medicines/Medicines.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">medication</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Medicines</span>
+          </a>
+          <a href="../inventory-batches/InventoryBatches.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">inventory_2</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Inventory &amp; Batches</span>
+          </a>
+          <a href="../suppliers/Suppliers.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">local_shipping</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Suppliers</span>
+          </a>
+          <a href="../purchases/Purchases.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">receipt_long</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Purchases</span>
+          </a>
+          <a href="../sales/Sales.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">point_of_sale</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Sales</span>
+          </a>
+          <a href="../returns/Returns.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">assignment_return</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Returns</span>
+          </a>
+          <a href="../expiry-monitoring/ExpiryMonitoring.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">event_busy</span>
+              <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Expiry Monitoring</span>
+            </span>
+            <span data-component-id="badge-numeric-expiry" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-error-container text-on-error-container tabular-nums shrink-0">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">14</span>
+            </span>
+          </a>
+          <a href="../low-stock/LowStock.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">production_quantity_limits</span>
+              <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Low Stock</span>
+            </span>
+            <span data-component-id="badge-numeric-lowstock" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-warning-container text-on-warning-container tabular-nums shrink-0">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">8</span>
+            </span>
+          </a>
+          <a href="../reports/Reports.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">summarize</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Reports</span>
+          </a>
+
+          <div class="my-2 border-t border-light-outline-variant"></div>
+
+          <a href="../users-access/UsersAccess.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">admin_panel_settings</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Users &amp; Access</span>
+          </a>
+          <a href="#audit-logs" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-md bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">history</span>
+            <span class="sidebar-label font-label text-label-lg truncate" data-design-text-token="label-lg">Audit Logs</span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">settings</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer: Collapse Toggle & Branch Badge -->
+      <div class="p-3 border-t border-light-outline-variant space-y-2">
+        <div class="sidebar-label px-3 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Active Dispensary</span>
+          <span class="font-title text-title-md text-light-on-surface block truncate" data-design-text-token="title-md">St. Jude Central Rx</span>
+        </div>
+        <button id="sidebar-collapse-btn" type="button" aria-label="Collapse sidebar" class="hidden lg:flex w-full items-center justify-center gap-2 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change">
+          <span id="sidebar-collapse-icon" class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">dock_to_right</span>
+          <span class="sidebar-label font-label text-label-md" data-design-text-token="label-md">Collapse Sidebar</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Sticky Top Navigation Bar (Verbatim Shell) -->
+      <header class="sticky top-0 z-20 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 sm:px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 flex-1 min-w-0">
+          <button id="sidebar-open-mobile" type="button" aria-label="Open navigation menu" class="lg:hidden w-9 h-9 rounded-md border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+
+          <!-- Global Search Control -->
+          <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-full max-w-md">
+            <span class="material-symbols-outlined text-[18px] text-turquoise absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input id="global-search" type="search" aria-label="Search medicines, batch lots, or suppliers" placeholder="Search medicine, batch lot #, or NDC..." class="w-full pl-10 pr-4 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+          </form>
+        </div>
+
+        <!-- Top Right Utilities: Notifications & Profile -->
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="relative">
+            <button id="notifications-btn" type="button" aria-label="Notifications (3 unread)" aria-expanded="false" aria-controls="notifications-popover" class="relative w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Unread notifications" class="absolute top-2 right-2.5 w-2.5 h-2.5 rounded-full bg-success ring-2 ring-light-surface-container-lowest"></span>
+            </button>
+            <div id="notifications-popover" hidden class="absolute right-0 mt-2 w-80 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-lg p-4 z-30">
+              <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-light-outline-variant">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Expiry &amp; Stock Alerts</span>
+                <span class="font-label text-label-sm text-turquoise" data-design-text-token="label-sm">3 New</span>
+              </div>
+              <ul class="space-y-2.5">
+                <li class="p-2.5 rounded-md bg-warning-container text-on-warning-container">
+                  <span class="font-label text-label-sm block" data-design-text-token="label-sm">Audit Notice · Stock Override</span>
+                  <span class="font-body text-body-sm block" data-design-text-token="body-sm">Manual FEFO override logged on BATCH-AMX-204.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="h-6 w-px bg-light-outline-variant hidden sm:block"></div>
+
+          <div class="relative">
+            <button id="profile-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="profile-menu" class="flex items-center gap-2.5 p-1 pr-2.5 rounded-full hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA26QK6R6PPnY9d8jV4dqjbTR9dKNbpJ4yvNnZS-s5h752fX7ErzG672gh3lsMQKYwlsz0VsFTTtS3jooCeVk9oIR2-aEoGMGoqDqXzzX7fuHqFGpXOJ1ohmdwc1dhHb_e5is48wlMPq-x495nJTTrmiTkJnfo207XFDnZvLC7w6Wwa4n0r1Cj6Sj8-U4fKr9j2yCaIptv9RGgKcTe4clYTCLLECh5HFoVa-nZcxERBymLSoxDYWS92YLLXFw" alt="Dr. Elena Vance" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="hidden sm:block text-left">
+                <span class="font-title text-title-md text-light-on-surface block leading-tight" data-design-text-token="title-md">Dr. Elena Vance</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant block leading-tight" data-design-text-token="body-sm">Chief Pharmacist</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant hidden sm:inline-block" aria-hidden="true">expand_more</span>
+            </button>
+            <ul id="profile-menu" role="menu" hidden class="absolute right-0 mt-2 w-52 py-1.5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg z-30">
+              <li role="menuitem" class="flex items-center gap-2.5 px-3.5 py-2 text-light-on-surface hover:bg-teal-tint cursor-pointer">
+                <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">person</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Pharmacist Profile</span>
+              </li>
+              <li role="menuitem" class="flex items-center gap-2.5 px-3.5 py-2 text-light-on-surface hover:bg-teal-tint cursor-pointer">
+                <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">tune</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Dispensary Settings</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 p-4 sm:p-6 max-w-[1440px] w-full mx-auto space-y-6">
+
+        <!-- Breadcrumb Navigation -->
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-light-on-surface-variant">
+          <a href="../dashboard/Dashboard.html" class="inline-flex items-center gap-1 hover:text-turquoise transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">dashboard</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Dashboard</span>
+          </a>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+          <span class="font-label text-label-sm text-light-on-surface" aria-current="page" data-design-text-token="label-sm">Audit Logs</span>
+        </nav>
+
+        <!-- Page Header -->
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Audit Logs</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Review recorded user actions, inventory changes, and important system events.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">View As:</span>
+              <select id="role-select" aria-label="Preview role view" class="py-0.5 pl-1 pr-6 border-0 bg-transparent font-label text-label-sm text-light-primary focus:ring-0">
+                <option value="ADMIN">ADMIN</option>
+                <option value="AUDITOR">AUDITOR (Read-only)</option>
+                <option value="MANAGER">MANAGER (Restricted)</option>
+                <option value="STAFF">STAFF (Restricted)</option>
+              </select>
+            </div>
+            <button id="refresh-audit-btn" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change shrink-0">
+              <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">refresh</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Refresh</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Feedback Banner -->
+        <div id="audit-feedback-banner" hidden role="status" class="flex items-center justify-between gap-3 px-4 py-3 rounded-md bg-teal-tint text-on-teal-tint border border-light-outline-variant">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">sync</span>
+            <span id="audit-feedback-text" class="font-label text-label-md" data-design-text-token="label-md">Audit trail refreshed.</span>
+          </div>
+          <button id="dismiss-audit-feedback" type="button" aria-label="Dismiss message" class="p-1 rounded hover:bg-light-surface-container-lowest/40">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Restricted Access State (STAFF / MANAGER) -->
+        <section id="restricted-access-section" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-10 text-center space-y-3">
+          <div class="w-12 h-12 rounded-full bg-warning-container text-on-warning-container flex items-center justify-center mx-auto">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">gpp_maybe</span>
+          </div>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Access Restricted</h2>
+          <p id="restricted-access-message" class="font-body text-body-md text-light-on-surface-variant max-w-lg mx-auto" data-design-text-token="body-md">
+            Your current role does not have backend permission to view system audit logs. Only authorized ADMIN and AUDITOR accounts may inspect immutable audit history.
+          </p>
+          <div class="pt-1">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">lock</span>
+              <span>HTTP 403 · Backend RBAC Enforced</span>
+            </span>
+          </div>
+        </section>
+
+        <!-- Authorized Audit Console Wrapper -->
+        <div id="audit-console-content" class="space-y-6">
+
+          <!-- 4 Summary KPI Cards -->
+          <section aria-label="Audit Event Summary" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 items-stretch">
+            <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 flex flex-col justify-between gap-3">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Total Audit Events</span>
+                  <span class="font-headline text-display-lg text-light-on-surface tabular-nums block mt-1" data-design-text-token="display-lg">1,284</span>
+                </div>
+                <div class="w-10 h-10 rounded-md bg-light-surface-container text-turquoise flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">history</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Recorded immutable log</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Placeholder</span>
+              </div>
+            </div>
+
+            <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 flex flex-col justify-between gap-3">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">User Management Events</span>
+                  <span class="font-headline text-display-lg text-light-primary tabular-nums block mt-1" data-design-text-token="display-lg">42</span>
+                </div>
+                <div class="w-10 h-10 rounded-md bg-teal-tint text-on-teal-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">manage_accounts</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Account &amp; role changes</span>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Users</span>
+              </div>
+            </div>
+
+            <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 flex flex-col justify-between gap-3">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Inventory-Related Events</span>
+                  <span class="font-headline text-display-lg text-success tabular-nums block mt-1" data-design-text-token="display-lg">816</span>
+                </div>
+                <div class="w-10 h-10 rounded-md bg-success-container text-on-success-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">inventory_2</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Batches, receipts &amp; sales</span>
+                <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">Stock</span>
+              </div>
+            </div>
+
+            <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 flex flex-col justify-between gap-3">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Recent Events</span>
+                  <span class="font-headline text-display-lg text-light-on-surface tabular-nums block mt-1" data-design-text-token="display-lg">38</span>
+                </div>
+                <div class="w-10 h-10 rounded-md bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">schedule</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Last 24 hours</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">24h</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Audit Event Directory Card -->
+          <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+
+            <!-- Toolbar & Filters -->
+            <div class="p-4 border-b border-light-outline-variant space-y-3">
+              <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+                <div class="relative flex-1 max-w-md">
+                  <span class="material-symbols-outlined text-[18px] text-turquoise absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+                  <input id="audit-search-input" type="search" aria-label="Search audit events by event type, actor, or entity reference" placeholder="Search event, actor, or entity ref..." class="w-full pl-10 pr-4 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                </div>
+
+                <!-- View State Switcher -->
+                <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="View state preview">
+                  <button type="button" data-view-state="data" class="view-state-btn px-2.5 py-1.5 rounded-md font-label text-label-sm bg-light-primary text-light-on-primary">Events</button>
+                  <button type="button" data-view-state="loading" class="view-state-btn px-2.5 py-1.5 rounded-md font-label text-label-sm bg-light-surface-container text-light-on-surface-variant hover:bg-teal-tint">Loading</button>
+                  <button type="button" data-view-state="empty" class="view-state-btn px-2.5 py-1.5 rounded-md font-label text-label-sm bg-light-surface-container text-light-on-surface-variant hover:bg-teal-tint">Empty</button>
+                  <button type="button" data-view-state="no-results" class="view-state-btn px-2.5 py-1.5 rounded-md font-label text-label-sm bg-light-surface-container text-light-on-surface-variant hover:bg-teal-tint">No Results</button>
+                  <button type="button" data-view-state="error" class="view-state-btn px-2.5 py-1.5 rounded-md font-label text-label-sm bg-light-surface-container text-light-on-surface-variant hover:bg-teal-tint">API Error</button>
+                </div>
+              </div>
+
+              <!-- Filter Controls Row -->
+              <div class="flex flex-wrap items-center justify-between gap-2.5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <div class="flex items-center gap-1.5">
+                    <label for="filter-start-date" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">From</label>
+                    <input id="filter-start-date" type="date" value="2026-12-01" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-body-sm text-light-on-surface px-2.5 py-1.5 focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                    <label for="filter-end-date" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">To</label>
+                    <input id="filter-end-date" type="date" value="2026-12-14" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-body-sm text-light-on-surface px-2.5 py-1.5 focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                  </div>
+                  <select id="filter-actor" aria-label="Filter by actor" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-body-sm text-light-on-surface px-3 py-1.5 focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                    <option value="ALL">All Actors</option>
+                    <option value="Dr. Elena Vance">Dr. Elena Vance</option>
+                    <option value="M. Patel">M. Patel</option>
+                    <option value="S. Lin">S. Lin</option>
+                    <option value="UNAVAILABLE">Unavailable / System</option>
+                  </select>
+                  <select id="filter-event-type" aria-label="Filter by event type" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-body-sm text-light-on-surface px-3 py-1.5 focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                    <option value="ALL">All Event Types</option>
+                    <option value="STOCK_OVERRIDE">STOCK_OVERRIDE</option>
+                    <option value="USER_ROLE_UPDATED">USER_ROLE_UPDATED</option>
+                    <option value="USER_CREATED">USER_CREATED</option>
+                    <option value="PURCHASE_RECEIVED">PURCHASE_RECEIVED</option>
+                    <option value="SALE_REVERSED">SALE_REVERSED</option>
+                    <option value="RETURN_INSPECTED">RETURN_INSPECTED</option>
+                    <option value="INVENTORY_ADJUSTED">INVENTORY_ADJUSTED</option>
+                    <option value="SUPPLIER_RETURN_CREATED">SUPPLIER_RETURN_CREATED</option>
+                  </select>
+                  <select id="filter-entity-type" aria-label="Filter by entity type" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-body-sm text-light-on-surface px-3 py-1.5 focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                    <option value="ALL">All Entities</option>
+                    <option value="InventoryBatch">InventoryBatch</option>
+                    <option value="User">User</option>
+                    <option value="Purchase">Purchase</option>
+                    <option value="Sale">Sale</option>
+                    <option value="Return">Return</option>
+                  </select>
+                  <select id="audit-sort" aria-label="Sort audit events" class="rounded-md border border-light-outline-variant bg-light-surface-container-low text-body-sm text-light-on-surface px-3 py-1.5 focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                    <option value="newest">Sort: Newest First</option>
+                    <option value="oldest">Sort: Oldest First</option>
+                    <option value="event_asc">Sort: Event Type (A–Z)</option>
+                  </select>
+                </div>
+
+                <button id="clear-filters-btn" type="button" class="px-3 py-1.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint font-label text-label-sm transition-colors duration-state-change">
+                  Clear Filters
+                </button>
+              </div>
+            </div>
+
+            <!-- Loading Skeleton State -->
+            <div id="state-loading" hidden class="p-6 space-y-4">
+              <div class="h-10 rounded-md bg-light-surface-container animate-pulse"></div>
+              <div class="h-12 rounded-md bg-light-surface-container-low animate-pulse"></div>
+              <div class="h-12 rounded-md bg-light-surface-container-low animate-pulse"></div>
+              <div class="h-12 rounded-md bg-light-surface-container-low animate-pulse"></div>
+            </div>
+
+            <!-- Empty State -->
+            <div id="state-empty" hidden class="p-12 text-center space-y-3">
+              <div class="w-12 h-12 rounded-full bg-light-surface-container text-turquoise flex items-center justify-center mx-auto">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">history_toggle_off</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">No Audit Events Recorded</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-md mx-auto" data-design-text-token="body-md">System actions, inventory adjustments, and user access changes will appear here automatically once recorded by the backend.</p>
+            </div>
+
+            <!-- No Results State -->
+            <div id="state-no-results" hidden class="p-12 text-center space-y-3">
+              <div class="w-12 h-12 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center mx-auto">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">search_off</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">No Matching Audit Events</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-md mx-auto" data-design-text-token="body-md">No recorded audit events match your current date range, actor, or event filters.</p>
+              <button id="clear-filters-empty-btn" type="button" class="px-3.5 py-2 rounded-md bg-light-surface-container text-light-on-surface font-label text-label-md hover:bg-teal-tint">Clear Filters</button>
+            </div>
+
+            <!-- API Error State -->
+            <div id="state-error" hidden class="p-12 text-center space-y-3">
+              <div class="w-12 h-12 rounded-full bg-error-container text-on-error-container flex items-center justify-center mx-auto">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">cloud_off</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Unable to Load Audit Logs</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-md mx-auto" data-design-text-token="body-md">The PharmaPulse audit service did not respond. Please retry or check your backend connection.</p>
+              <button id="retry-load-btn" type="button" class="px-3.5 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-md">Retry Request</button>
+            </div>
+
+            <!-- Audit Events Table -->
+            <div id="audit-table-wrap" class="overflow-x-auto">
+              <table data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">
+                    <th scope="col" class="py-3 px-3 font-label text-label-sm" data-design-text-token="label-sm">
+                      <span class="inline-flex items-center gap-1">Timestamp <span class="material-symbols-outlined text-[14px] text-light-primary" aria-hidden="true">arrow_downward</span></span>
+                    </th>
+                    <th scope="col" class="py-3 px-2.5 font-label text-label-sm" data-design-text-token="label-sm">Actor / User</th>
+                    <th scope="col" class="py-3 px-2.5 font-label text-label-sm" data-design-text-token="label-sm">Action / Event Type</th>
+                    <th scope="col" class="py-3 px-2.5 font-label text-label-sm" data-design-text-token="label-sm">Entity Type</th>
+                    <th scope="col" class="py-3 px-2.5 font-label text-label-sm" data-design-text-token="label-sm">Entity Reference</th>
+                    <th scope="col" class="py-3 px-2.5 font-label text-label-sm" data-design-text-token="label-sm">Result</th>
+                    <th scope="col" class="py-3 px-3 font-label text-label-sm text-right" data-design-text-token="label-sm">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="audit-table-body" class="divide-y divide-light-outline-variant">
+
+                  <!-- Row 1: Stock Override -->
+                  <tr class="audit-row hover:bg-light-surface-container-low/70 cursor-pointer transition-colors duration-state-change" data-event-id="EVT-94821">
+                    <td class="py-3 px-3 whitespace-nowrap">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums block" data-design-text-token="mono-md">2026-12-14 07:32:18</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-title text-title-md text-light-on-surface block" data-design-text-token="title-md">Dr. Elena Vance</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">ADMIN</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-mono text-mono-md" data-design-text-token="mono-md">STOCK_OVERRIDE</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">InventoryBatch</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">BATCH-AMX-204</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+                        <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                        <span>Recorded</span>
+                      </span>
+                    </td>
+                    <td class="py-3 px-3 text-right">
+                      <button type="button" data-open-event="EVT-94821" class="font-label text-label-sm text-light-primary hover:underline">View Details</button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 2: User Role Updated (Redacted Fields Preview) -->
+                  <tr class="audit-row hover:bg-light-surface-container-low/70 cursor-pointer transition-colors duration-state-change" data-event-id="EVT-94819">
+                    <td class="py-3 px-3 whitespace-nowrap">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums block" data-design-text-token="mono-md">2026-12-14 07:15:04</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-title text-title-md text-light-on-surface block" data-design-text-token="title-md">Dr. Elena Vance</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">ADMIN</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-primary/10 text-light-primary font-mono text-mono-md" data-design-text-token="mono-md">USER_ROLE_UPDATED</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">User</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">USR-002</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+                        <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                        <span>Recorded</span>
+                      </span>
+                    </td>
+                    <td class="py-3 px-3 text-right">
+                      <button type="button" data-open-event="EVT-94819" class="font-label text-label-sm text-light-primary hover:underline">View Details</button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 3: Purchase Received (Long Metadata Payload Preview) -->
+                  <tr class="audit-row hover:bg-light-surface-container-low/70 cursor-pointer transition-colors duration-state-change" data-event-id="EVT-94812">
+                    <td class="py-3 px-3 whitespace-nowrap">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums block" data-design-text-token="mono-md">2026-12-13 18:10:42</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-title text-title-md text-light-on-surface block" data-design-text-token="title-md">M. Patel</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">MANAGER</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-teal-tint text-on-teal-tint font-mono text-mono-md" data-design-text-token="mono-md">PURCHASE_RECEIVED</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Purchase</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">PO-2026-0418</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+                        <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                        <span>Recorded</span>
+                      </span>
+                    </td>
+                    <td class="py-3 px-3 text-right">
+                      <button type="button" data-open-event="EVT-94812" class="font-label text-label-sm text-light-primary hover:underline">View Details</button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 4: Sale Reversed -->
+                  <tr class="audit-row hover:bg-light-surface-container-low/70 cursor-pointer transition-colors duration-state-change" data-event-id="EVT-94805">
+                    <td class="py-3 px-3 whitespace-nowrap">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums block" data-design-text-token="mono-md">2026-12-13 15:44:09</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-title text-title-md text-light-on-surface block" data-design-text-token="title-md">S. Lin</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">STAFF</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-mono text-mono-md" data-design-text-token="mono-md">SALE_REVERSED</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Sale</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">SAL-2026-1192</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+                        <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                        <span>Recorded</span>
+                      </span>
+                    </td>
+                    <td class="py-3 px-3 text-right">
+                      <button type="button" data-open-event="EVT-94805" class="font-label text-label-sm text-light-primary hover:underline">View Details</button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 5: Return Inspected -->
+                  <tr class="audit-row hover:bg-light-surface-container-low/70 cursor-pointer transition-colors duration-state-change" data-event-id="EVT-94798">
+                    <td class="py-3 px-3 whitespace-nowrap">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums block" data-design-text-token="mono-md">2026-12-13 11:20:51</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-title text-title-md text-light-on-surface block" data-design-text-token="title-md">M. Patel</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">MANAGER</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-teal-tint text-on-teal-tint font-mono text-mono-md" data-design-text-token="mono-md">RETURN_INSPECTED</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Return</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">RET-2026-0084</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+                        <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                        <span>Recorded</span>
+                      </span>
+                    </td>
+                    <td class="py-3 px-3 text-right">
+                      <button type="button" data-open-event="EVT-94798" class="font-label text-label-sm text-light-primary hover:underline">View Details</button>
+                    </td>
+                  </tr>
+
+                  <!-- Row 6: Missing Actor Information -->
+                  <tr class="audit-row hover:bg-light-surface-container-low/70 cursor-pointer transition-colors duration-state-change" data-event-id="EVT-94790">
+                    <td class="py-3 px-3 whitespace-nowrap">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums block" data-design-text-token="mono-md">2026-12-13 02:00:03</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-body text-body-md text-light-on-surface-variant italic block" data-design-text-token="body-md">Unavailable</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Automated / No actor</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-mono text-mono-md" data-design-text-token="mono-md">INVENTORY_ADJUSTED</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">InventoryBatch</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">BATCH-INS-091</span>
+                    </td>
+                    <td class="py-3 px-2.5">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+                        <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                        <span>Recorded</span>
+                      </span>
+                    </td>
+                    <td class="py-3 px-3 text-right">
+                      <button type="button" data-open-event="EVT-94790" class="font-label text-label-sm text-light-primary hover:underline">View Details</button>
+                    </td>
+                  </tr>
+
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Pagination Footer -->
+            <div id="audit-pagination-footer" class="px-4 py-3 border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-light-surface-container-low/40">
+              <div class="flex items-center gap-3">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Showing 1–6 of 1,284 placeholder events</span>
+                <label class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  <span>Rows per page:</span>
+                  <select aria-label="Rows per page" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-sm text-light-on-surface py-1 px-2">
+                    <option selected>10</option>
+                    <option>25</option>
+                    <option>50</option>
+                  </select>
+                </label>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button type="button" aria-label="Previous page" class="w-8 h-8 rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-center text-light-on-surface-variant hover:bg-teal-tint">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                </button>
+                <button type="button" aria-current="page" class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">1</button>
+                <button type="button" class="w-8 h-8 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-on-surface hover:bg-teal-tint tabular-nums">2</button>
+                <button type="button" class="w-8 h-8 rounded-md border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm text-light-on-surface hover:bg-teal-tint tabular-nums">3</button>
+                <button type="button" aria-label="Next page" class="w-8 h-8 rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-center text-light-on-surface-variant hover:bg-teal-tint">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Access & Integrity Information Panel -->
+          <section aria-label="Audit Access and Integrity Policy" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-md bg-teal-tint text-on-teal-tint flex items-center justify-center shrink-0 mt-0.5">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+                </div>
+                <div class="space-y-1">
+                  <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Audit Integrity &amp; Read-Only Policy</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant max-w-3xl text-pretty" data-design-text-token="body-sm">
+                    Audit records are recorded by the PharmaPulse backend for accountability and traceability. Audit history is immutable—users cannot edit, redact, or delete audit events through this interface. Sensitive credentials and tokens are redacted at the API layer, and access is governed by backend permissions. Sample entries shown above are illustrative placeholders.
+                  </p>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">lock</span>
+                <span>Read-Only Console</span>
+              </span>
+            </div>
+          </section>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Event Detail Slide-Over Drawer -->
+  <div id="event-drawer-backdrop" hidden class="fixed inset-0 bg-light-on-surface/40 z-40"></div>
+  <aside id="event-detail-drawer" hidden aria-label="Audit Event Details" class="fixed top-0 right-0 z-50 min-h-[1024px] w-full max-w-lg bg-light-surface-container-lowest border-l border-light-outline-variant shadow-xl flex flex-col justify-between overflow-y-auto" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="p-6 space-y-5">
+      <div class="flex items-start justify-between gap-3 pb-4 border-b border-light-outline-variant">
+        <div>
+          <span class="font-label text-label-sm text-turquoise block" data-design-text-token="label-sm">Audit Record</span>
+          <h2 id="drawer-event-id" class="font-headline text-headline-md text-light-on-surface mt-0.5 tabular-nums" data-design-text-token="headline-md">EVT-94821</h2>
+        </div>
+        <button id="close-event-drawer" type="button" aria-label="Close event drawer" class="w-8 h-8 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Event Summary Header -->
+      <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant space-y-2">
+        <div class="flex items-center justify-between gap-2">
+          <span id="drawer-event-type" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-mono text-mono-md" data-design-text-token="mono-md">STOCK_OVERRIDE</span>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+            <span>Recorded</span>
+          </span>
+        </div>
+        <p id="drawer-event-summary" class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">FEFO batch allocation override recorded during dispensing.</p>
+      </div>
+
+      <!-- Core Attributes Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left">
+        <div class="p-3 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Timestamp</span>
+          <span id="drawer-timestamp" class="font-mono text-mono-md text-light-on-surface tabular-nums block mt-0.5" data-design-text-token="mono-md">2026-12-14 07:32:18</span>
+        </div>
+        <div class="p-3 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Actor Identity</span>
+          <span id="drawer-actor" class="font-title text-title-md text-light-on-surface block mt-0.5" data-design-text-token="title-md">Dr. Elena Vance (ADMIN)</span>
+        </div>
+        <div class="p-3 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Entity Type</span>
+          <span id="drawer-entity-type" class="font-body text-body-md text-light-on-surface block mt-0.5" data-design-text-token="body-md">InventoryBatch</span>
+        </div>
+        <div class="p-3 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Entity Reference</span>
+          <span id="drawer-entity-ref" class="font-mono text-mono-md text-light-primary tabular-nums block mt-0.5" data-design-text-token="mono-md">BATCH-AMX-204</span>
+        </div>
+      </div>
+
+      <!-- Structured Metadata Payload -->
+      <div class="space-y-2.5">
+        <div class="flex items-center justify-between">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Recorded Metadata</span>
+          <span id="drawer-redaction-badge" hidden class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">
+            <span class="material-symbols-outlined text-[13px]" aria-hidden="true">visibility_off</span>
+            <span>Redacted by Backend</span>
+          </span>
+        </div>
+
+        <div id="drawer-kv-list" class="divide-y divide-light-outline-variant border border-light-outline-variant rounded-md bg-light-surface-container-low">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div>
+          <span class="font-label text-label-sm text-light-on-surface-variant block mb-1.5" data-design-text-token="label-sm">Raw Event Payload (JSON)</span>
+          <pre id="drawer-json-payload" class="p-3 rounded-md bg-light-surface-container text-light-on-surface font-mono text-mono-md overflow-x-auto max-h-56 overflow-y-auto border border-light-outline-variant"></pre>
+        </div>
+      </div>
+    </div>
+
+    <!-- Read-Only Footer -->
+    <div class="p-4 border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2 text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock</span>
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">Immutable event · Read-only</span>
+      </div>
+      <button id="drawer-done-btn" type="button" class="px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md">Close</button>
+    </div>
+  </aside>
+
+  <script>
+    (function () {
+      const EVENTS = {
+        'EVT-94821': {
+          id: 'EVT-94821',
+          timestamp: '2026-12-14 07:32:18',
+          actor: 'Dr. Elena Vance (ADMIN)',
+          eventType: 'STOCK_OVERRIDE',
+          badgeClass: 'bg-warning-container text-on-warning-container',
+          entityType: 'InventoryBatch',
+          entityRef: 'BATCH-AMX-204',
+          summary: 'Manual FEFO override recorded with clinical reason for Amoxicillin 500mg dispensing.',
+          redacted: false,
+          kv: [
+            ['Medicine', 'Amoxicillin 500mg Capsules'],
+            ['Override Reason', 'Prescriber requested sealed outer pack'],
+            ['Quantity Allocated', '30 units'],
+            ['Before / After', 'Unavailable (Not recorded by event)']
+          ],
+          json: {
+            event_id: 'EVT-94821',
+            event_type: 'STOCK_OVERRIDE',
+            entity_type: 'InventoryBatch',
+            entity_ref: 'BATCH-AMX-204',
+            reason: 'Prescriber requested sealed outer pack',
+            quantity: 30
+          }
+        },
+        'EVT-94819': {
+          id: 'EVT-94819',
+          timestamp: '2026-12-14 07:15:04',
+          actor: 'Dr. Elena Vance (ADMIN)',
+          eventType: 'USER_ROLE_UPDATED',
+          badgeClass: 'bg-light-primary/10 text-light-primary',
+          entityType: 'User',
+          entityRef: 'USR-002',
+          summary: 'Staff account role updated. Sensitive authentication fields are redacted by the backend.',
+          redacted: true,
+          kv: [
+            ['Target Account', 'M. Patel (m.patel@stjude-rx.example)'],
+            ['Assigned Role', 'MANAGER'],
+            ['Password Hash', '[REDACTED — Backend Policy]'],
+            ['Session Token', '[REDACTED — Backend Policy]']
+          ],
+          json: {
+            event_id: 'EVT-94819',
+            event_type: 'USER_ROLE_UPDATED',
+            entity_type: 'User',
+            entity_ref: 'USR-002',
+            role: 'MANAGER',
+            password_hash: '[REDACTED]',
+            refresh_token: '[REDACTED]'
+          }
+        },
+        'EVT-94812': {
+          id: 'EVT-94812',
+          timestamp: '2026-12-13 18:10:42',
+          actor: 'M. Patel (MANAGER)',
+          eventType: 'PURCHASE_RECEIVED',
+          badgeClass: 'bg-teal-tint text-on-teal-tint',
+          entityType: 'Purchase',
+          entityRef: 'PO-2026-0418',
+          summary: 'Supplier purchase receipt posted with multi-batch stock intake metadata.',
+          redacted: false,
+          kv: [
+            ['Supplier', 'MedCore Distributors'],
+            ['Line Items Received', '4 batches'],
+            ['Notes', '"" (Empty)'],
+            ['Intake Status', 'RECEIVED']
+          ],
+          json: {
+            event_id: 'EVT-94812',
+            event_type: 'PURCHASE_RECEIVED',
+            entity_type: 'Purchase',
+            entity_ref: 'PO-2026-0418',
+            supplier_code: 'SUP-014',
+            batches: [
+              { batch_no: 'BATCH-MET-112', medicine_code: 'MED-004', qty: 240, expiry: '2027-08-31' },
+              { batch_no: 'BATCH-LIS-088', medicine_code: 'MED-011', qty: 180, expiry: '2027-11-15' },
+              { batch_no: 'BATCH-ATR-301', medicine_code: 'MED-019', qty: 120, expiry: '2028-01-30' },
+              { batch_no: 'BATCH-OMZ-509', medicine_code: 'MED-022', qty: 300, expiry: '2027-06-20' }
+            ],
+            notes: ''
+          }
+        },
+        'EVT-94805': {
+          id: 'EVT-94805',
+          timestamp: '2026-12-13 15:44:09',
+          actor: 'S. Lin (STAFF)',
+          eventType: 'SALE_REVERSED',
+          badgeClass: 'bg-error-container text-on-error-container',
+          entityType: 'Sale',
+          entityRef: 'SAL-2026-1192',
+          summary: 'Dispensed sale reversed prior to patient pickup; stock returned to sellable pool.',
+          redacted: false,
+          kv: [
+            ['Sale Reference', 'SAL-2026-1192'],
+            ['Reversal Reason', 'Prescription cancelled by prescriber'],
+            ['Restocked Units', '14 units']
+          ],
+          json: {
+            event_id: 'EVT-94805',
+            event_type: 'SALE_REVERSED',
+            entity_type: 'Sale',
+            entity_ref: 'SAL-2026-1192',
+            reason: 'Prescription cancelled by prescriber'
+          }
+        },
+        'EVT-94798': {
+          id: 'EVT-94798',
+          timestamp: '2026-12-13 11:20:51',
+          actor: 'M. Patel (MANAGER)',
+          eventType: 'RETURN_INSPECTED',
+          badgeClass: 'bg-teal-tint text-on-teal-tint',
+          entityType: 'Return',
+          entityRef: 'RET-2026-0084',
+          summary: 'Customer return inspected and disposition recorded.',
+          redacted: false,
+          kv: [
+            ['Return Reference', 'RET-2026-0084'],
+            ['Disposition', 'QUARANTINED'],
+            ['Inspector', 'M. Patel']
+          ],
+          json: {
+            event_id: 'EVT-94798',
+            event_type: 'RETURN_INSPECTED',
+            entity_type: 'Return',
+            entity_ref: 'RET-2026-0084',
+            disposition: 'QUARANTINED'
+          }
+        },
+        'EVT-94790': {
+          id: 'EVT-94790',
+          timestamp: '2026-12-13 02:00:03',
+          actor: 'Unavailable (Not recorded by event)',
+          eventType: 'INVENTORY_ADJUSTED',
+          badgeClass: 'bg-light-surface-container text-light-on-surface-variant',
+          entityType: 'InventoryBatch',
+          entityRef: 'BATCH-INS-091',
+          summary: 'Scheduled expiry reconciliation flagged batch status. Actor identity was not attached to this system event.',
+          redacted: false,
+          kv: [
+            ['Actor Identity', 'Unavailable'],
+            ['Batch Number', 'BATCH-INS-091'],
+            ['Adjustment Type', 'Status check']
+          ],
+          json: {
+            event_id: 'EVT-94790',
+            event_type: 'INVENTORY_ADJUSTED',
+            actor_id: null,
+            entity_type: 'InventoryBatch',
+            entity_ref: 'BATCH-INS-091'
+          }
+        }
+      };
+
+      // Sidebar & Header Interactions
+      const sidebar = document.getElementById('sidebar');
+      const sidebarBackdrop = document.getElementById('sidebar-backdrop');
+      const openMobileBtn = document.getElementById('sidebar-open-mobile');
+      const closeMobileBtn = document.getElementById('sidebar-close-mobile');
+      const collapseBtn = document.getElementById('sidebar-collapse-btn');
+      const collapseIcon = document.getElementById('sidebar-collapse-icon');
+
+      if (openMobileBtn) {
+        openMobileBtn.addEventListener('click', () => {
+          sidebar.classList.remove('-translate-x-full');
+          sidebarBackdrop.classList.remove('hidden');
+        });
+      }
+      function closeMobileSidebar() {
+        sidebar.classList.add('-translate-x-full');
+        sidebarBackdrop.classList.add('hidden');
+      }
+      if (closeMobileBtn) closeMobileBtn.addEventListener('click', closeMobileSidebar);
+      if (sidebarBackdrop) sidebarBackdrop.addEventListener('click', closeMobileSidebar);
+      if (collapseBtn) {
+        collapseBtn.addEventListener('click', () => {
+          const isCollapsed = sidebar.classList.toggle('w-[76px]');
+          sidebar.classList.toggle('w-[260px]', !isCollapsed);
+          document.querySelectorAll('.sidebar-label').forEach(el => el.classList.toggle('hidden', isCollapsed));
+          collapseIcon.textContent = isCollapsed ? 'dock_to_left' : 'dock_to_right';
+        });
+      }
+
+      // Popovers
+      const notifBtn = document.getElementById('notifications-btn');
+      const notifPop = document.getElementById('notifications-popover');
+      const profileBtn = document.getElementById('profile-btn');
+      const profileMenu = document.getElementById('profile-menu');
+      if (notifBtn && notifPop) {
+        notifBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          notifPop.hidden = !notifPop.hidden;
+          if (profileMenu) profileMenu.hidden = true;
+        });
+      }
+      if (profileBtn && profileMenu) {
+        profileBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          profileMenu.hidden = !profileMenu.hidden;
+          if (notifPop) notifPop.hidden = true;
+        });
+      }
+      document.addEventListener('click', () => {
+        if (notifPop) notifPop.hidden = true;
+        if (profileMenu) profileMenu.hidden = true;
+      });
+
+      // Role Preview
+      const roleSelect = document.getElementById('role-select');
+      const restrictedSection = document.getElementById('restricted-access-section');
+      const consoleContent = document.getElementById('audit-console-content');
+      if (roleSelect) {
+        roleSelect.addEventListener('change', () => {
+          const role = roleSelect.value;
+          const isRestricted = role === 'STAFF' || role === 'MANAGER';
+          restrictedSection.hidden = !isRestricted;
+          consoleContent.hidden = isRestricted;
+        });
+      }
+
+      // Refresh Feedback
+      const refreshBtn = document.getElementById('refresh-audit-btn');
+      const feedbackBanner = document.getElementById('audit-feedback-banner');
+      const dismissFeedback = document.getElementById('dismiss-audit-feedback');
+      if (refreshBtn && feedbackBanner) {
+        refreshBtn.addEventListener('click', () => {
+          feedbackBanner.hidden = false;
+        });
+      }
+      if (dismissFeedback && feedbackBanner) {
+        dismissFeedback.addEventListener('click', () => {
+          feedbackBanner.hidden = true;
+        });
+      }
+
+      // View States
+      const viewBtns = document.querySelectorAll('.view-state-btn');
+      const stateLoading = document.getElementById('state-loading');
+      const stateEmpty = document.getElementById('state-empty');
+      const stateNoResults = document.getElementById('state-no-results');
+      const stateError = document.getElementById('state-error');
+      const tableWrap = document.getElementById('audit-table-wrap');
+      const paginationFooter = document.getElementById('audit-pagination-footer');
+
+      function setViewState(state) {
+        viewBtns.forEach(btn => {
+          const active = btn.dataset.viewState === state;
+          btn.classList.toggle('bg-light-primary', active);
+          btn.classList.toggle('text-light-on-primary', active);
+          btn.classList.toggle('bg-light-surface-container', !active);
+          btn.classList.toggle('text-light-on-surface-variant', !active);
+        });
+        stateLoading.hidden = state !== 'loading';
+        stateEmpty.hidden = state !== 'empty';
+        stateNoResults.hidden = state !== 'no-results';
+        stateError.hidden = state !== 'error';
+        tableWrap.hidden = state !== 'data';
+        paginationFooter.hidden = state !== 'data';
+      }
+
+      viewBtns.forEach(btn => {
+        btn.addEventListener('click', () => setViewState(btn.dataset.viewState));
+      });
+
+      const clearBtn = document.getElementById('clear-filters-btn');
+      const clearEmptyBtn = document.getElementById('clear-filters-empty-btn');
+      const retryBtn = document.getElementById('retry-load-btn');
+      function resetFilters() {
+        document.getElementById('audit-search-input').value = '';
+        document.getElementById('filter-actor').value = 'ALL';
+        document.getElementById('filter-event-type').value = 'ALL';
+        document.getElementById('filter-entity-type').value = 'ALL';
+        setViewState('data');
+      }
+      if (clearBtn) clearBtn.addEventListener('click', resetFilters);
+      if (clearEmptyBtn) clearEmptyBtn.addEventListener('click', resetFilters);
+      if (retryBtn) retryBtn.addEventListener('click', () => setViewState('data'));
+
+      // Event Detail Drawer
+      const drawer = document.getElementById('event-detail-drawer');
+      const drawerBackdrop = document.getElementById('event-drawer-backdrop');
+      const closeDrawerBtn = document.getElementById('close-event-drawer');
+      const doneDrawerBtn = document.getElementById('drawer-done-btn');
+
+      function openEventDrawer(eventId) {
+        const ev = EVENTS[eventId];
+        if (!ev) return;
+        document.getElementById('drawer-event-id').textContent = ev.id;
+        const typeBadge = document.getElementById('drawer-event-type');
+        typeBadge.textContent = ev.eventType;
+        typeBadge.className = 'inline-flex items-center px-2.5 py-0.5 rounded-full font-mono text-mono-md ' + ev.badgeClass;
+        document.getElementById('drawer-event-summary').textContent = ev.summary;
+        document.getElementById('drawer-timestamp').textContent = ev.timestamp;
+        document.getElementById('drawer-actor').textContent = ev.actor;
+        document.getElementById('drawer-entity-type').textContent = ev.entityType;
+        document.getElementById('drawer-entity-ref').textContent = ev.entityRef;
+        document.getElementById('drawer-redaction-badge').hidden = !ev.redacted;
+
+        const kvList = document.getElementById('drawer-kv-list');
+        kvList.innerHTML = '';
+        ev.kv.forEach(([k, v]) => {
+          const row = document.createElement('div');
+          row.className = 'flex items-start justify-between gap-4 px-3 py-2';
+          const keyEl = document.createElement('span');
+          keyEl.className = 'font-label text-label-sm text-light-on-surface-variant shrink-0';
+          keyEl.textContent = k;
+          const valEl = document.createElement('span');
+          valEl.className = 'font-body text-body-sm text-light-on-surface text-right break-words';
+          valEl.textContent = v;
+          row.appendChild(keyEl);
+          row.appendChild(valEl);
+          kvList.appendChild(row);
+        });
+
+        document.getElementById('drawer-json-payload').textContent = JSON.stringify(ev.json, null, 2);
+        drawer.hidden = false;
+        drawerBackdrop.hidden = false;
+      }
+
+      function closeEventDrawer() {
+        drawer.hidden = true;
+        drawerBackdrop.hidden = true;
+      }
+
+      document.querySelectorAll('.audit-row').forEach(row => {
+        row.addEventListener('click', () => openEventDrawer(row.dataset.eventId));
+      });
+      document.querySelectorAll('[data-open-event]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          openEventDrawer(btn.dataset.openEvent);
+        });
+      });
+      if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeEventDrawer);
+      if (doneDrawerBtn) doneDrawerBtn.addEventListener('click', closeEventDrawer);
+      if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeEventDrawer);
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,841 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — PharmaPulse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'turquoise': '#147D87',
+        'on-turquoise': '#FFFFFF',
+        'teal-tint': '#E6F2F4',
+        'on-teal-tint': '#0E4D55',
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#92400E',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+        'light-primary': '#0E4D55',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00353B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4E6265',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CEE4E7',
+        'light-on-secondary-container': '#104E56',
+        'light-background': '#EDF3F6',
+        'light-on-background': '#132428',
+        'light-surface': '#EDF3F6',
+        'light-on-surface': '#132428',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F9FA',
+        'light-surface-container': '#E6EFF3',
+        'light-surface-container-high': '#DCE7EC',
+        'light-on-surface-variant': '#52656B',
+        'light-outline': '#627177',
+        'light-outline-variant': '#D5E1E6',
+        'dark-primary': '#99D0D9',
+        'dark-on-primary': '#00363D',
+        'dark-primary-container': '#0E4D55',
+        'dark-on-primary-container': '#E0F4F7',
+        'dark-secondary': '#B5CACE',
+        'dark-on-secondary': '#203337',
+        'dark-secondary-container': '#374A4D',
+        'dark-on-secondary-container': '#D1E6EA',
+        'dark-background': '#111617',
+        'dark-on-background': '#E4ECEE',
+        'dark-surface': '#111617',
+        'dark-on-surface': '#E4ECEE',
+        'dark-surface-container-lowest': '#181E20',
+        'dark-surface-container-low': '#1E2527',
+        'dark-surface-container': '#242D30',
+        'dark-surface-container-high': '#2C3639',
+        'dark-on-surface-variant': '#A8B8BD',
+        'dark-outline': '#7C8E94',
+        'dark-outline-variant': '#334044',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    dialog::backdrop { background-color: rgba(19, 36, 40, 0.4); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div id="app-shell" class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Mobile / Tablet Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-light-on-surface/40 z-30 hidden lg:hidden" aria-hidden="true"></div>
+
+    <!-- Fixed Collapsible Left Sidebar (Verbatim Shell) -->
+    <aside id="sidebar" aria-label="Primary Navigation" class="fixed lg:sticky top-0 left-0 z-40 min-h-[1024px] w-[260px] bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between transition-transform duration-surface-enter ease-surface-enter -translate-x-full lg:translate-x-0 shrink-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col">
+        <!-- Brand Header -->
+        <div class="h-16 px-5 flex items-center justify-between border-b border-light-outline-variant">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 min-w-0">
+            <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_pharmacy</span>
+            </div>
+            <div class="sidebar-label min-w-0">
+              <span class="font-headline text-title-lg text-light-on-surface block leading-tight" data-design-text-token="title-lg">PharmaPulse</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant block leading-tight" data-design-text-token="body-sm">Stock &amp; Expiry</span>
+            </div>
+          </a>
+          <button id="sidebar-close-mobile" type="button" aria-label="Close navigation menu" class="lg:hidden w-8 h-8 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Navigation List -->
+        <nav class="p-3 space-y-1 overflow-y-auto">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Dashboard</span>
+          </a>
+          <a href="../medicines/Medicines.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">medication</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Medicines</span>
+          </a>
+          <a href="../inventory-batches/InventoryBatches.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">inventory_2</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Inventory &amp; Batches</span>
+          </a>
+          <a href="../suppliers/Suppliers.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">local_shipping</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Suppliers</span>
+          </a>
+          <a href="../purchases/Purchases.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">receipt_long</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Purchases</span>
+          </a>
+          <a href="../sales/Sales.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">point_of_sale</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Sales</span>
+          </a>
+          <a href="../returns/Returns.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">assignment_return</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Returns</span>
+          </a>
+          <a href="../expiry-monitoring/ExpiryMonitoring.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">event_busy</span>
+              <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Expiry Monitoring</span>
+            </span>
+            <span data-component-id="badge-numeric-expiry" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-error-container text-on-error-container tabular-nums shrink-0">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">14</span>
+            </span>
+          </a>
+          <a href="../low-stock/LowStock.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">production_quantity_limits</span>
+              <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Low Stock</span>
+            </span>
+            <span data-component-id="badge-numeric-lowstock" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-warning-container text-on-warning-container tabular-nums shrink-0">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">8</span>
+            </span>
+          </a>
+          <a href="../reports/Reports.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">summarize</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Reports</span>
+          </a>
+
+          <div class="my-2 border-t border-light-outline-variant"></div>
+
+          <a href="../users-access/UsersAccess.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">admin_panel_settings</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Users &amp; Access</span>
+          </a>
+          <a href="../audit-logs/AuditLogs.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">history</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Audit Logs</span>
+          </a>
+          <a href="#settings" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-md bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">settings</span>
+            <span class="sidebar-label font-label text-label-lg truncate" data-design-text-token="label-lg">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer: Collapse Toggle & Branch Badge -->
+      <div class="p-3 border-t border-light-outline-variant space-y-2">
+        <div class="sidebar-label px-3 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Active Dispensary</span>
+          <span class="font-title text-title-md text-light-on-surface block truncate" data-design-text-token="title-md">St. Jude Central Rx</span>
+        </div>
+        <button id="sidebar-collapse-btn" type="button" aria-label="Collapse sidebar" class="hidden lg:flex w-full items-center justify-center gap-2 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change">
+          <span id="sidebar-collapse-icon" class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">dock_to_right</span>
+          <span class="sidebar-label font-label text-label-md" data-design-text-token="label-md">Collapse Sidebar</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Sticky Top Navigation Bar (Verbatim Shell) -->
+      <header class="sticky top-0 z-20 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 sm:px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 flex-1 min-w-0">
+          <button id="sidebar-open-mobile" type="button" aria-label="Open navigation menu" class="lg:hidden w-9 h-9 rounded-md border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+
+          <!-- Global Search Control -->
+          <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-full max-w-md">
+            <span class="material-symbols-outlined text-[18px] text-turquoise absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input id="global-search" type="search" aria-label="Search medicines, batch lots, or suppliers" placeholder="Search medicine, batch lot #, or NDC..." class="w-full pl-10 pr-4 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+          </form>
+        </div>
+
+        <!-- Top Right Utilities: Notifications & Profile -->
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="relative">
+            <button id="notifications-btn" type="button" aria-label="Notifications (3 unread)" aria-expanded="false" aria-controls="notifications-popover" class="relative w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Unread notifications" class="absolute top-2 right-2.5 w-2.5 h-2.5 rounded-full bg-success ring-2 ring-light-surface-container-lowest"></span>
+            </button>
+            <div id="notifications-popover" hidden class="absolute right-0 mt-2 w-80 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-lg p-4 z-30">
+              <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-light-outline-variant">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Expiry &amp; Stock Alerts</span>
+                <span class="font-label text-label-sm text-turquoise" data-design-text-token="label-sm">3 New</span>
+              </div>
+              <ul class="space-y-2.5">
+                <li class="p-2.5 rounded-md bg-warning-container text-on-warning-container">
+                  <span class="font-label text-label-sm block" data-design-text-token="label-sm">Expiry Thresholds · Active</span>
+                  <span class="font-body text-body-sm block" data-design-text-token="body-sm">Urgent 7d · Warning 30d · Upcoming 90d.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="h-6 w-px bg-light-outline-variant hidden sm:block"></div>
+
+          <div class="relative">
+            <button id="profile-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="profile-menu" class="flex items-center gap-2.5 p-1 pr-2.5 rounded-full hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA26QK6R6PPnY9d8jV4dqjbTR9dKNbpJ4yvNnZS-s5h752fX7ErzG672gh3lsMQKYwlsz0VsFTTtS3jooCeVk9oIR2-aEoGMGoqDqXzzX7fuHqFGpXOJ1ohmdwc1dhHb_e5is48wlMPq-x495nJTTrmiTkJnfo207XFDnZvLC7w6Wwa4n0r1Cj6Sj8-U4fKr9j2yCaIptv9RGgKcTe4clYTCLLECh5HFoVa-nZcxERBymLSoxDYWS92YLLXFw" alt="Dr. Elena Vance" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="hidden sm:block text-left">
+                <span class="font-title text-title-md text-light-on-surface block leading-tight" data-design-text-token="title-md">Dr. Elena Vance</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant block leading-tight" data-design-text-token="body-sm">Chief Pharmacist</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant hidden sm:inline-block" aria-hidden="true">expand_more</span>
+            </button>
+            <ul id="profile-menu" role="menu" hidden class="absolute right-0 mt-2 w-52 py-1.5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg z-30">
+              <li role="menuitem" class="flex items-center gap-2.5 px-3.5 py-2 text-light-on-surface hover:bg-teal-tint cursor-pointer">
+                <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">person</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Pharmacist Profile</span>
+              </li>
+              <li role="menuitem" class="flex items-center gap-2.5 px-3.5 py-2 text-light-on-surface hover:bg-teal-tint cursor-pointer">
+                <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">tune</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Dispensary Settings</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 p-4 sm:p-6 max-w-[1440px] w-full mx-auto space-y-6">
+
+        <!-- Breadcrumb Navigation -->
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-light-on-surface-variant">
+          <a href="../dashboard/Dashboard.html" class="inline-flex items-center gap-1 hover:text-turquoise transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">dashboard</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Dashboard</span>
+          </a>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+          <span class="font-label text-label-sm text-light-on-surface" aria-current="page" data-design-text-token="label-sm">Settings</span>
+        </nav>
+
+        <!-- Page Header -->
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Settings</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Configure pharmacy information and operational preferences.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">View As:</span>
+              <select id="role-select" aria-label="Preview role view" class="py-0.5 pl-1 pr-6 border-0 bg-transparent font-label text-label-sm text-light-primary focus:ring-0">
+                <option value="ADMIN">ADMIN</option>
+                <option value="MANAGER">MANAGER (Read-only)</option>
+                <option value="AUDITOR">AUDITOR (Read-only)</option>
+                <option value="STAFF">STAFF (Restricted)</option>
+              </select>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Settings state preview">
+              <button type="button" data-view-state="data" class="view-state-btn px-2.5 py-1.5 rounded-md font-label text-label-sm bg-light-primary text-light-on-primary">Settings</button>
+              <button type="button" data-view-state="loading" class="view-state-btn px-2.5 py-1.5 rounded-md font-label text-label-sm bg-light-surface-container text-light-on-surface-variant hover:bg-teal-tint">Loading</button>
+              <button type="button" data-view-state="error" class="view-state-btn px-2.5 py-1.5 rounded-md font-label text-label-sm bg-light-surface-container text-light-on-surface-variant hover:bg-teal-tint">API Error</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Unsaved Changes Banner -->
+        <div id="unsaved-banner" hidden role="status" class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-4 py-3 rounded-md bg-warning-container text-on-warning-container border border-light-outline-variant">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">edit_note</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">You have unsaved changes in Pharmacy Settings. Save or discard before leaving.</span>
+          </div>
+        </div>
+
+        <!-- Success Feedback Banner -->
+        <div id="settings-feedback-banner" hidden role="status" class="flex items-center justify-between gap-3 px-4 py-3 rounded-md bg-success-container text-on-success-container border border-light-outline-variant">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+            <span id="settings-feedback-text" class="font-label text-label-md" data-design-text-token="label-md">Pharmacy settings updated successfully.</span>
+          </div>
+          <button id="dismiss-settings-feedback" type="button" aria-label="Dismiss message" class="p-1 rounded hover:bg-light-surface-container-lowest/40">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Read-Only Notice Banner (MANAGER / AUDITOR) -->
+        <div id="readonly-banner" hidden role="status" class="flex items-center gap-2.5 px-4 py-3 rounded-md bg-teal-tint text-on-teal-tint border border-light-outline-variant">
+          <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">visibility</span>
+          <span id="readonly-banner-text" class="font-label text-label-md" data-design-text-token="label-md">Read-only view: Your current role cannot modify pharmacy settings.</span>
+        </div>
+
+        <!-- Restricted Access State (STAFF) -->
+        <section id="restricted-access-section" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-10 text-center space-y-3">
+          <div class="w-12 h-12 rounded-full bg-warning-container text-on-warning-container flex items-center justify-center mx-auto">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">gpp_maybe</span>
+          </div>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Settings Access Restricted</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-lg mx-auto" data-design-text-token="body-md">
+            Staff accounts do not have permission to view or modify pharmacy configuration. Contact an Administrator if threshold or profile updates are required.
+          </p>
+        </section>
+
+        <!-- Loading Skeleton State -->
+        <div id="state-loading" hidden class="space-y-4">
+          <div class="h-36 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant animate-pulse"></div>
+          <div class="h-52 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant animate-pulse"></div>
+        </div>
+
+        <!-- API Error State -->
+        <div id="state-error" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-12 text-center space-y-3">
+          <div class="w-12 h-12 rounded-full bg-error-container text-on-error-container flex items-center justify-center mx-auto">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">cloud_off</span>
+          </div>
+          <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Unable to Load Pharmacy Settings</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md mx-auto" data-design-text-token="body-md">The PharmaPulse configuration service did not respond. Please retry or verify your backend connection.</p>
+          <button id="retry-load-btn" type="button" class="px-4 py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-md">Retry Request</button>
+        </div>
+
+        <!-- Settings Two-Column Workspace -->
+        <div id="settings-workspace" class="grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-6 items-start">
+
+          <!-- Left Section Navigation -->
+          <nav aria-label="Settings Sections" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-2.5 space-y-1 lg:sticky lg:top-20">
+            <a href="#section-profile" class="settings-nav-link flex items-center gap-2.5 px-3 py-2.5 rounded-md bg-teal-tint text-on-teal-tint font-label text-label-md" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">storefront</span>
+              <span>Pharmacy Profile</span>
+            </a>
+            <a href="#section-expiry" class="settings-nav-link flex items-center gap-2.5 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-body text-body-md" data-design-text-token="body-md">
+              <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">event_available</span>
+              <span>Inventory &amp; Expiry</span>
+            </a>
+            <a href="#section-account" class="settings-nav-link flex items-center gap-2.5 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-body text-body-md" data-design-text-token="body-md">
+              <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">badge</span>
+              <span>Account &amp; Security</span>
+            </a>
+            <a href="#section-system" class="settings-nav-link flex items-center gap-2.5 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-body text-body-md" data-design-text-token="body-md">
+              <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">dns</span>
+              <span>System Information</span>
+            </a>
+          </nav>
+
+          <!-- Right Settings Panels -->
+          <div class="space-y-6">
+
+            <!-- 1. Pharmacy Profile -->
+            <section id="section-profile" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+              <div class="px-6 py-4 border-b border-light-outline-variant flex items-center justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pharmacy Profile</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">Core dispensary details stored in the PharmacySettings record.</p>
+                </div>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Editable by ADMIN</span>
+              </div>
+
+              <form id="profile-form" class="p-6 space-y-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div>
+                    <label for="pharmacy-name" class="font-label text-label-md text-light-on-surface block mb-1.5" data-design-text-token="label-md">Pharmacy Name <span class="text-error">*</span></label>
+                    <input id="pharmacy-name" type="text" value="St. Jude Central Rx" class="profile-input w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 text-body-md text-light-on-surface focus:bg-light-surface-container-lowest focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                    <p id="err-pharmacy-name" hidden class="font-body text-body-sm text-error mt-1" data-design-text-token="body-sm">Pharmacy name is required.</p>
+                  </div>
+                  <div>
+                    <label for="pharmacy-contact" class="font-label text-label-md text-light-on-surface block mb-1.5" data-design-text-token="label-md">Business Contact <span class="text-error">*</span></label>
+                    <input id="pharmacy-contact" type="text" value="+1 (555) 234-8910 · ops@stjude-rx.example" class="profile-input w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 text-body-md text-light-on-surface focus:bg-light-surface-container-lowest focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                    <p id="err-pharmacy-contact" hidden class="font-body text-body-sm text-error mt-1" data-design-text-token="body-sm">Business contact information is required.</p>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="pharmacy-address" class="font-label text-label-md text-light-on-surface block mb-1.5" data-design-text-token="label-md">Dispensary Address</label>
+                  <input id="pharmacy-address" type="text" value="410 Medical Plaza, Suite 120, Boston, MA 02115" class="profile-input w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-3 py-2 text-body-md text-light-on-surface focus:bg-light-surface-container-lowest focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                </div>
+
+                <div id="profile-actions" class="pt-2 flex items-center justify-end gap-2.5 border-t border-light-outline-variant">
+                  <button id="cancel-profile-btn" type="button" class="px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md">Cancel</button>
+                  <button id="save-profile-btn" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-4 py-2 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">Save Profile</button>
+                </div>
+              </form>
+            </section>
+
+            <!-- 2. Inventory & Expiry Configuration -->
+            <section id="section-expiry" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+              <div class="px-6 py-4 border-b border-light-outline-variant flex items-center justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Inventory &amp; Expiry Configuration</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">Centralized backend thresholds used by Expiry Monitoring and Reports.</p>
+                </div>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-teal-tint text-on-teal-tint font-label text-label-sm" data-design-text-token="label-sm">Backend Authoritative</span>
+              </div>
+
+              <form id="expiry-form" class="p-6 space-y-5">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                    <label for="urgent-days" class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Urgent Threshold (Days)</label>
+                    <div class="flex items-center gap-2 mt-2">
+                      <input id="urgent-days" type="number" min="1" value="7" class="expiry-input w-24 rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-mono text-mono-md text-light-on-surface tabular-nums focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Default: 7</span>
+                    </div>
+                  </div>
+
+                  <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                    <label for="warning-days" class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Warning Threshold (Days)</label>
+                    <div class="flex items-center gap-2 mt-2">
+                      <input id="warning-days" type="number" min="2" value="30" class="expiry-input w-24 rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-mono text-mono-md text-light-on-surface tabular-nums focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Default: 30</span>
+                    </div>
+                  </div>
+
+                  <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                    <label for="upcoming-days" class="font-label text-label-md text-light-on-surface block" data-design-text-token="label-md">Upcoming Threshold (Days)</label>
+                    <div class="flex items-center gap-2 mt-2">
+                      <input id="upcoming-days" type="number" min="3" value="90" class="expiry-input w-24 rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-mono text-mono-md text-light-on-surface tabular-nums focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Default: 90</span>
+                    </div>
+                  </div>
+                </div>
+
+                <p id="err-thresholds" hidden class="font-body text-body-sm text-error" data-design-text-token="body-sm">Thresholds must be positive integers in strict ascending order: Urgent &lt; Warning &lt; Upcoming.</p>
+
+                <!-- Classification Rule Summary -->
+                <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant space-y-2">
+                  <span class="font-title text-title-md text-light-on-surface block" data-design-text-token="title-md">Expiry Classification Rules</span>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-left">
+                    <div class="flex items-center gap-2">
+                      <span class="inline-flex px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm" data-design-text-token="label-sm">Expired</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Expiry date earlier than business date</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <span class="inline-flex px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">Urgent</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Within urgent threshold (today&#39;s expiry is URGENT)</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <span class="inline-flex px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">Warning</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">After urgent through warning threshold</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <span class="inline-flex px-2 py-0.5 rounded-full bg-teal-tint text-on-teal-tint font-label text-label-sm" data-design-text-token="label-sm">Upcoming</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">After warning through upcoming threshold</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="expiry-actions" class="pt-2 flex items-center justify-between gap-3 border-t border-light-outline-variant">
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Changes update Expiry Monitoring and Reports immediately after confirmation.</span>
+                  <div class="flex items-center gap-2.5 shrink-0">
+                    <button id="cancel-expiry-btn" type="button" class="px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md">Reset</button>
+                    <button id="save-expiry-btn" type="submit" class="px-4 py-2 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">Save Thresholds</button>
+                  </div>
+                </div>
+              </form>
+            </section>
+
+            <!-- 3. Account & Security Information -->
+            <section id="section-account" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+              <div class="px-6 py-4 border-b border-light-outline-variant flex items-center justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Account &amp; Security Information</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">Read-only summary of your current authenticated session.</p>
+                </div>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-[13px]" aria-hidden="true">lock</span>
+                  <span>Read-Only</span>
+                </span>
+              </div>
+
+              <div class="p-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Logged-in User</span>
+                  <span class="font-title text-title-md text-light-on-surface block mt-0.5" data-design-text-token="title-md">Dr. Elena Vance</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">elena.vance@stjude-rx.example</span>
+                </div>
+                <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Assigned Role</span>
+                  <span id="account-role-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm mt-1" data-design-text-token="label-sm">ADMIN</span>
+                </div>
+                <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Account Status</span>
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm mt-1" data-design-text-token="label-sm">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span>Active</span>
+                  </span>
+                </div>
+                <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Session State</span>
+                  <span class="font-body text-body-md text-light-on-surface block mt-0.5" data-design-text-token="body-md">Authenticated</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Managed by backend API</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- 4. System Information -->
+            <section id="section-system" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+              <div class="px-6 py-4 border-b border-light-outline-variant flex items-center justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">System Information</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">Fixed runtime environment details (non-editable).</p>
+                </div>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Fixed Metadata</span>
+              </div>
+
+              <div class="p-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Application Name</span>
+                  <span class="font-title text-title-md text-light-on-surface block mt-0.5" data-design-text-token="title-md">PharmaPulse</span>
+                </div>
+                <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Backend Technology</span>
+                  <span class="font-title text-title-md text-light-on-surface block mt-0.5" data-design-text-token="title-md">FastAPI</span>
+                </div>
+                <div class="p-3.5 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Database</span>
+                  <span class="font-title text-title-md text-light-on-surface block mt-0.5" data-design-text-token="title-md">SQLite (Demo Environment)</span>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Save Expiry Thresholds Confirmation Modal -->
+  <dialog id="confirm-thresholds-modal" aria-labelledby="confirm-modal-title" class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-0 w-full max-w-md shadow-xl">
+    <div class="p-6 space-y-4">
+      <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-full bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tune</span>
+        </div>
+        <div>
+          <h3 id="confirm-modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Update Expiry Thresholds?</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty" data-design-text-token="body-md">
+            Updating centralized expiry thresholds will immediately recalculate Urgent, Warning, and Upcoming classifications across Expiry Monitoring and Reports.
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center justify-end gap-2.5 pt-2">
+        <button id="cancel-confirm-modal" type="button" class="px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md">Cancel</button>
+        <button id="proceed-confirm-modal" type="button" class="px-4 py-2 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">Confirm Save</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      // Sidebar & Header Interactions
+      const sidebar = document.getElementById('sidebar');
+      const sidebarBackdrop = document.getElementById('sidebar-backdrop');
+      const openMobileBtn = document.getElementById('sidebar-open-mobile');
+      const closeMobileBtn = document.getElementById('sidebar-close-mobile');
+      const collapseBtn = document.getElementById('sidebar-collapse-btn');
+      const collapseIcon = document.getElementById('sidebar-collapse-icon');
+
+      if (openMobileBtn) {
+        openMobileBtn.addEventListener('click', () => {
+          sidebar.classList.remove('-translate-x-full');
+          sidebarBackdrop.classList.remove('hidden');
+        });
+      }
+      function closeMobileSidebar() {
+        sidebar.classList.add('-translate-x-full');
+        sidebarBackdrop.classList.add('hidden');
+      }
+      if (closeMobileBtn) closeMobileBtn.addEventListener('click', closeMobileSidebar);
+      if (sidebarBackdrop) sidebarBackdrop.addEventListener('click', closeMobileSidebar);
+      if (collapseBtn) {
+        collapseBtn.addEventListener('click', () => {
+          const isCollapsed = sidebar.classList.toggle('w-[76px]');
+          sidebar.classList.toggle('w-[260px]', !isCollapsed);
+          document.querySelectorAll('.sidebar-label').forEach(el => el.classList.toggle('hidden', isCollapsed));
+          collapseIcon.textContent = isCollapsed ? 'dock_to_left' : 'dock_to_right';
+        });
+      }
+
+      // Popovers
+      const notifBtn = document.getElementById('notifications-btn');
+      const notifPop = document.getElementById('notifications-popover');
+      const profileBtn = document.getElementById('profile-btn');
+      const profileMenu = document.getElementById('profile-menu');
+      if (notifBtn && notifPop) {
+        notifBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          notifPop.hidden = !notifPop.hidden;
+          if (profileMenu) profileMenu.hidden = true;
+        });
+      }
+      if (profileBtn && profileMenu) {
+        profileBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          profileMenu.hidden = !profileMenu.hidden;
+          if (notifPop) notifPop.hidden = true;
+        });
+      }
+      document.addEventListener('click', () => {
+        if (notifPop) notifPop.hidden = true;
+        if (profileMenu) profileMenu.hidden = true;
+      });
+
+      // Role & View States
+      const roleSelect = document.getElementById('role-select');
+      const restrictedSection = document.getElementById('restricted-access-section');
+      const readonlyBanner = document.getElementById('readonly-banner');
+      const settingsWorkspace = document.getElementById('settings-workspace');
+      const stateLoading = document.getElementById('state-loading');
+      const stateError = document.getElementById('state-error');
+      const viewBtns = document.querySelectorAll('.view-state-btn');
+      const profileInputs = document.querySelectorAll('.profile-input');
+      const expiryInputs = document.querySelectorAll('.expiry-input');
+      const profileActions = document.getElementById('profile-actions');
+      const expiryActions = document.getElementById('expiry-actions');
+      const accountRoleBadge = document.getElementById('account-role-badge');
+
+      let currentViewState = 'data';
+
+      function applyRoleAndState() {
+        const role = roleSelect ? roleSelect.value : 'ADMIN';
+        if (accountRoleBadge) accountRoleBadge.textContent = role;
+
+        const isRestricted = role === 'STAFF';
+        const isReadOnly = role === 'MANAGER' || role === 'AUDITOR';
+
+        restrictedSection.hidden = !isRestricted;
+        readonlyBanner.hidden = !isReadOnly || currentViewState !== 'data';
+
+        stateLoading.hidden = isRestricted || currentViewState !== 'loading';
+        stateError.hidden = isRestricted || currentViewState !== 'error';
+        settingsWorkspace.hidden = isRestricted || currentViewState !== 'data';
+
+        profileInputs.forEach(i => { i.disabled = isReadOnly; });
+        expiryInputs.forEach(i => { i.disabled = isReadOnly; });
+        profileActions.hidden = isReadOnly;
+        expiryActions.hidden = isReadOnly;
+      }
+
+      if (roleSelect) {
+        roleSelect.addEventListener('change', applyRoleAndState);
+      }
+
+      viewBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentViewState = btn.dataset.viewState;
+          viewBtns.forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('bg-light-primary', active);
+            b.classList.toggle('text-light-on-primary', active);
+            b.classList.toggle('bg-light-surface-container', !active);
+            b.classList.toggle('text-light-on-surface-variant', !active);
+          });
+          applyRoleAndState();
+        });
+      });
+
+      const retryBtn = document.getElementById('retry-load-btn');
+      if (retryBtn) {
+        retryBtn.addEventListener('click', () => {
+          currentViewState = 'data';
+          viewBtns.forEach(b => {
+            const active = b.dataset.viewState === 'data';
+            b.classList.toggle('bg-light-primary', active);
+            b.classList.toggle('text-light-on-primary', active);
+            b.classList.toggle('bg-light-surface-container', !active);
+            b.classList.toggle('text-light-on-surface-variant', !active);
+          });
+          applyRoleAndState();
+        });
+      }
+
+      // Unsaved Changes & Form Validation
+      const unsavedBanner = document.getElementById('unsaved-banner');
+      const feedbackBanner = document.getElementById('settings-feedback-banner');
+      const feedbackText = document.getElementById('settings-feedback-text');
+      const dismissFeedback = document.getElementById('dismiss-settings-feedback');
+
+      [...profileInputs, ...expiryInputs].forEach(input => {
+        input.addEventListener('input', () => {
+          unsavedBanner.hidden = false;
+          feedbackBanner.hidden = true;
+        });
+      });
+
+      if (dismissFeedback) {
+        dismissFeedback.addEventListener('click', () => { feedbackBanner.hidden = true; });
+      }
+
+      // Profile Form
+      const profileForm = document.getElementById('profile-form');
+      const cancelProfileBtn = document.getElementById('cancel-profile-btn');
+      if (profileForm) {
+        profileForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('pharmacy-name').value.trim();
+          const contact = document.getElementById('pharmacy-contact').value.trim();
+          document.getElementById('err-pharmacy-name').hidden = !!name;
+          document.getElementById('err-pharmacy-contact').hidden = !!contact;
+          if (!name || !contact) return;
+          unsavedBanner.hidden = true;
+          feedbackText.textContent = 'Pharmacy profile saved.';
+          feedbackBanner.hidden = false;
+        });
+      }
+      if (cancelProfileBtn) {
+        cancelProfileBtn.addEventListener('click', () => {
+          document.getElementById('pharmacy-name').value = 'St. Jude Central Rx';
+          document.getElementById('pharmacy-contact').value = '+1 (555) 234-8910 · ops@stjude-rx.example';
+          document.getElementById('pharmacy-address').value = '410 Medical Plaza, Suite 120, Boston, MA 02115';
+          document.getElementById('err-pharmacy-name').hidden = true;
+          document.getElementById('err-pharmacy-contact').hidden = true;
+          unsavedBanner.hidden = true;
+        });
+      }
+
+      // Expiry Thresholds Form + Confirmation Modal
+      const expiryForm = document.getElementById('expiry-form');
+      const cancelExpiryBtn = document.getElementById('cancel-expiry-btn');
+      const confirmModal = document.getElementById('confirm-thresholds-modal');
+      const cancelConfirmModal = document.getElementById('cancel-confirm-modal');
+      const proceedConfirmModal = document.getElementById('proceed-confirm-modal');
+
+      if (expiryForm) {
+        expiryForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const u = parseInt(document.getElementById('urgent-days').value, 10);
+          const w = parseInt(document.getElementById('warning-days').value, 10);
+          const up = parseInt(document.getElementById('upcoming-days').value, 10);
+          const valid = Number.isInteger(u) && Number.isInteger(w) && Number.isInteger(up) && u > 0 && u < w && w < up;
+          document.getElementById('err-thresholds').hidden = valid;
+          if (!valid) return;
+          confirmModal.showModal();
+        });
+      }
+      if (cancelExpiryBtn) {
+        cancelExpiryBtn.addEventListener('click', () => {
+          document.getElementById('urgent-days').value = 7;
+          document.getElementById('warning-days').value = 30;
+          document.getElementById('upcoming-days').value = 90;
+          document.getElementById('err-thresholds').hidden = true;
+          unsavedBanner.hidden = true;
+        });
+      }
+      if (cancelConfirmModal) cancelConfirmModal.addEventListener('click', () => confirmModal.close());
+      if (proceedConfirmModal) {
+        proceedConfirmModal.addEventListener('click', () => {
+          confirmModal.close();
+          unsavedBanner.hidden = true;
+          feedbackText.textContent = 'Expiry thresholds updated in PharmacySettings.';
+          feedbackBanner.hidden = false;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

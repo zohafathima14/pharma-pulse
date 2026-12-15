@@ -1,0 +1,37 @@
+{
+  "dataset_id": "sinhal/indian-pharma-dataset-2026-augast",
+  "dataset_name": "PharmaLens Indian Medicine Catalog",
+  "dataset_url": "https://huggingface.co/datasets/sinhal/indian-pharma-dataset-2026-augast",
+  "license": "MIT",
+  "extracted_at_utc": "2026-12-15T09:55:51.017492+00:00",
+  "total_source_dataset_rows": 195605,
+  "sampled_source_rows": 2600,
+  "valid_unique_candidates": 877,
+  "selected_medicine_count": 400,
+  "distinct_categories_selected": 27,
+  "distinct_manufacturers_selected": 75,
+  "unit_distribution": {
+    "vial": 87,
+    "pack": 40,
+    "strip": 243,
+    "bottle": 18,
+    "tube": 12
+  },
+  "rejections": {
+    "invalid_or_missing_price": 196,
+    "duplicate_product_name": 1527
+  },
+  "field_mapping": {
+    "product_name": "Medicine.name (whitespace normalized, <= 200 chars)",
+    "salt_composition": "Medicine.generic_name (whitespace normalized, <= 200 chars)",
+    "manufacturer": "Medicine.manufacturer (whitespace normalized, <= 150 chars)",
+    "category": "Medicine.category (whitespace normalized, <= 100 chars)",
+    "price": "Reference mrp_inr used for purchase unit_cost / sale unit_price / Batch.selling_price"
+  },
+  "unsupported_source_fields_excluded": [
+    "description",
+    "side_effects",
+    "drug_interactions",
+    "layer1_reviews"
+  ]
+}

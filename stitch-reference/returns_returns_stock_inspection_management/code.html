@@ -1,0 +1,1210 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Returns &amp; Inspections — PharmaPulse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'turquoise': '#147D87',
+        'on-turquoise': '#FFFFFF',
+        'teal-tint': '#E6F2F4',
+        'on-teal-tint': '#0E4D55',
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#92400E',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+        'light-primary': '#0E4D55',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00353B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4E6265',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CEE4E7',
+        'light-on-secondary-container': '#104E56',
+        'light-background': '#EDF3F6',
+        'light-on-background': '#132428',
+        'light-surface': '#EDF3F6',
+        'light-on-surface': '#132428',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F9FA',
+        'light-surface-container': '#E6EFF3',
+        'light-surface-container-high': '#DCE7EC',
+        'light-on-surface-variant': '#52656B',
+        'light-outline': '#627177',
+        'light-outline-variant': '#D5E1E6',
+        'dark-primary': '#99D0D9',
+        'dark-on-primary': '#00363D',
+        'dark-primary-container': '#0E4D55',
+        'dark-on-primary-container': '#E0F4F7',
+        'dark-secondary': '#B5CACE',
+        'dark-on-secondary': '#203337',
+        'dark-secondary-container': '#374A4D',
+        'dark-on-secondary-container': '#D1E6EA',
+        'dark-background': '#111617',
+        'dark-on-background': '#E4ECEE',
+        'dark-surface': '#111617',
+        'dark-on-surface': '#E4ECEE',
+        'dark-surface-container-lowest': '#181E20',
+        'dark-surface-container-low': '#1E2527',
+        'dark-surface-container': '#242D30',
+        'dark-surface-container-high': '#2C3639',
+        'dark-on-surface-variant': '#A8B8BD',
+        'dark-outline': '#7C8E94',
+        'dark-outline-variant': '#334044',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    dialog::backdrop { background-color: rgba(19, 36, 40, 0.4); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div id="app-shell" class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Mobile / Tablet Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-light-on-surface/40 z-30 hidden lg:hidden" aria-hidden="true"></div>
+
+    <!-- Fixed Collapsible Left Sidebar (Verbatim Shell) -->
+    <aside id="sidebar" aria-label="Primary Navigation" class="fixed lg:sticky top-0 left-0 z-40 min-h-[1024px] w-[260px] bg-light-surface-container-lowest border-r border-light-outline-variant flex flex-col justify-between transition-transform duration-surface-enter ease-surface-enter -translate-x-full lg:translate-x-0 shrink-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col">
+        <!-- Brand Header -->
+        <div class="h-16 px-5 flex items-center justify-between border-b border-light-outline-variant">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 min-w-0">
+            <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_pharmacy</span>
+            </div>
+            <div class="sidebar-label min-w-0">
+              <span class="font-headline text-title-lg text-light-on-surface block leading-tight" data-design-text-token="title-lg">PharmaPulse</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant block leading-tight" data-design-text-token="body-sm">Stock &amp; Expiry</span>
+            </div>
+          </a>
+          <button id="sidebar-close-mobile" type="button" aria-label="Close navigation menu" class="lg:hidden w-8 h-8 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Navigation List -->
+        <nav class="p-3 space-y-1 overflow-y-auto">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Dashboard</span>
+          </a>
+          <a href="../medicines/Medicines.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">medication</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Medicines</span>
+          </a>
+          <a href="../inventory-batches/InventoryBatches.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">inventory_2</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Inventory &amp; Batches</span>
+          </a>
+          <a href="../suppliers/Suppliers.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">local_shipping</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Suppliers</span>
+          </a>
+          <a href="../purchases/Purchases.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">receipt_long</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Purchases</span>
+          </a>
+          <a href="../sales/Sales.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">point_of_sale</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Sales</span>
+          </a>
+          <a href="#returns" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-md bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">assignment_return</span>
+            <span class="sidebar-label font-label text-label-lg truncate" data-design-text-token="label-lg">Returns</span>
+          </a>
+          <a href="../expiry-monitoring/ExpiryMonitoring.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">event_busy</span>
+              <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Expiry Monitoring</span>
+            </span>
+            <span data-component-id="badge-numeric-expiry" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-error-container text-on-error-container tabular-nums shrink-0">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">14</span>
+            </span>
+          </a>
+          <a href="../low-stock/LowStock.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="flex items-center gap-3 min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">production_quantity_limits</span>
+              <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Low Stock</span>
+            </span>
+            <span data-component-id="badge-numeric-lowstock" data-component-type="badge" data-component-variant="numeric" role="status" class="sidebar-label inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-warning-container text-on-warning-container tabular-nums shrink-0">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">8</span>
+            </span>
+          </a>
+          <a href="../reports/Reports.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">summarize</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Reports</span>
+          </a>
+
+          <div class="my-2 border-t border-light-outline-variant"></div>
+
+          <a href="../users-access/UsersAccess.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">admin_panel_settings</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Users &amp; Access</span>
+          </a>
+          <a href="../audit-logs/AuditLogs.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">history</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Audit Logs</span>
+          </a>
+          <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-turquoise shrink-0" aria-hidden="true">settings</span>
+            <span class="sidebar-label font-body text-body-md truncate" data-design-text-token="body-md">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer: Collapse Toggle & Branch Badge -->
+      <div class="p-3 border-t border-light-outline-variant space-y-2">
+        <div class="sidebar-label px-3 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Active Dispensary</span>
+          <span class="font-title text-title-md text-light-on-surface block truncate" data-design-text-token="title-md">St. Jude Central Rx</span>
+        </div>
+        <button id="sidebar-collapse-btn" type="button" aria-label="Collapse sidebar" class="hidden lg:flex w-full items-center justify-center gap-2 px-3 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change">
+          <span id="sidebar-collapse-icon" class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">dock_to_right</span>
+          <span class="sidebar-label font-label text-label-md" data-design-text-token="label-md">Collapse Sidebar</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Sticky Top Navigation Bar (Verbatim Shell) -->
+      <header class="sticky top-0 z-20 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 sm:px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 flex-1 min-w-0">
+          <button id="sidebar-open-mobile" type="button" aria-label="Open navigation menu" class="lg:hidden w-9 h-9 rounded-md border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+
+          <!-- Global Search Control -->
+          <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-full max-w-md">
+            <span class="material-symbols-outlined text-[18px] text-turquoise absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input id="global-search" type="search" aria-label="Search medicines, batch lots, or suppliers" placeholder="Search medicine, batch lot #, or NDC..." class="w-full pl-10 pr-4 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+          </form>
+        </div>
+
+        <!-- Top Right Utilities: Notifications & Profile -->
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="relative">
+            <button id="notifications-btn" type="button" aria-label="Notifications (3 unread)" aria-expanded="false" aria-controls="notifications-popover" class="relative w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-teal-tint hover:text-on-teal-tint transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Unread notifications" class="absolute top-2 right-2.5 w-2.5 h-2.5 rounded-full bg-success ring-2 ring-light-surface-container-lowest"></span>
+            </button>
+            <div id="notifications-popover" hidden class="absolute right-0 mt-2 w-80 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-lg p-4 z-30">
+              <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-light-outline-variant">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Expiry &amp; Stock Alerts</span>
+                <span class="font-label text-label-sm text-turquoise" data-design-text-token="label-sm">3 New</span>
+              </div>
+              <ul class="space-y-2.5">
+                <li class="p-2.5 rounded-md bg-warning-container text-on-warning-container">
+                  <span class="font-label text-label-sm block" data-design-text-token="label-sm">Quarantine Inspection · RET-C-0104</span>
+                  <span class="font-body text-body-sm block" data-design-text-token="body-sm">Azithromycin 250mg (10 units) awaiting ADMIN/MANAGER review.</span>
+                </li>
+                <li class="p-2.5 rounded-md bg-error-container text-on-error-container">
+                  <span class="font-label text-label-sm block" data-design-text-token="label-sm">Expired Return · RET-C-0103</span>
+                  <span class="font-body text-body-sm block" data-design-text-token="body-sm">LOT-CEF-1092 cannot be released to sellable.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="h-6 w-px bg-light-outline-variant hidden sm:block"></div>
+
+          <div class="relative">
+            <button id="profile-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="profile-menu" class="flex items-center gap-2.5 p-1 pr-2.5 rounded-full hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA26QK6R6PPnY9d8jV4dqjbTR9dKNbpJ4yvNnZS-s5h752fX7ErzG672gh3lsMQKYwlsz0VsFTTtS3jooCeVk9oIR2-aEoGMGoqDqXzzX7fuHqFGpXOJ1ohmdwc1dhHb_e5is48wlMPq-x495nJTTrmiTkJnfo207XFDnZvLC7w6Wwa4n0r1Cj6Sj8-U4fKr9j2yCaIptv9RGgKcTe4clYTCLLECh5HFoVa-nZcxERBymLSoxDYWS92YLLXFw" alt="Dr. Elena Vance" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="hidden sm:block text-left">
+                <span class="font-title text-title-md text-light-on-surface block leading-tight" data-design-text-token="title-md">Dr. Elena Vance</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant block leading-tight" data-design-text-token="body-sm">Chief Pharmacist</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant hidden sm:inline-block" aria-hidden="true">expand_more</span>
+            </button>
+            <ul id="profile-menu" role="menu" hidden class="absolute right-0 mt-2 w-52 py-1.5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg z-30">
+              <li role="menuitem" class="flex items-center gap-2.5 px-3.5 py-2 text-light-on-surface hover:bg-teal-tint cursor-pointer">
+                <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">person</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Pharmacist Profile</span>
+              </li>
+              <li role="menuitem" class="flex items-center gap-2.5 px-3.5 py-2 text-light-on-surface hover:bg-teal-tint cursor-pointer">
+                <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">tune</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Dispensary Settings</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 p-4 sm:p-6 max-w-[1440px] w-full mx-auto space-y-6">
+
+        <!-- Breadcrumb Navigation -->
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-light-on-surface-variant">
+          <a href="../dashboard/Dashboard.html" class="inline-flex items-center gap-1 hover:text-turquoise transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">dashboard</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">Dashboard</span>
+          </a>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+          <span class="font-label text-label-sm text-light-on-surface" aria-current="page" data-design-text-token="label-sm">Returns</span>
+        </nav>
+
+        <!-- Page Header -->
+        <div class="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Returns &amp; Inspections</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Manage customer returns, inspect returned stock, and process supplier returns.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Role:</span>
+              <select id="role-select" aria-label="Preview role permissions" class="py-0.5 pl-1 pr-6 border-0 bg-transparent font-label text-label-sm text-light-primary focus:ring-0">
+                <option value="ADMIN">ADMIN</option>
+                <option value="MANAGER">MANAGER</option>
+                <option value="STAFF">STAFF</option>
+                <option value="AUDITOR">AUDITOR</option>
+              </select>
+            </div>
+            <button id="open-sup-return-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change shrink-0">
+              <span class="material-symbols-outlined text-[18px] text-turquoise" aria-hidden="true">add</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Supplier Return</span>
+            </button>
+            <button id="open-cust-return-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Customer Return</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Feedback Banner -->
+        <div id="return-feedback-banner" hidden role="status" class="flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-md bg-success-container text-on-success-container border border-light-outline-variant">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+            <span id="return-feedback-text" class="font-label text-label-md" data-design-text-token="label-md">Inspection decision recorded.</span>
+          </div>
+          <button id="dismiss-return-feedback" type="button" aria-label="Dismiss message" class="p-1 rounded hover:bg-light-surface-container-lowest/40">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- 4 Summary KPI Cards -->
+        <section aria-label="Returns Summary Metrics" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 shadow-sm flex flex-col justify-between gap-4">
+            <header class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <h2 class="font-label text-label-md text-light-on-surface-variant truncate" data-design-text-token="label-md">Total Customer Returns</h2>
+                <p class="font-headline text-display-lg text-light-on-surface tabular-nums mt-1" data-design-text-token="display-lg">26</p>
+              </div>
+              <div class="w-11 h-11 rounded-md bg-teal-tint text-turquoise flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">assignment_return</span>
+              </div>
+            </header>
+            <div class="flex items-center justify-between gap-2 pt-2.5 border-t border-light-outline-variant">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Linked to sales</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Returns</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 shadow-sm flex flex-col justify-between gap-4">
+            <header class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <h2 class="font-label text-label-md text-light-on-surface-variant truncate" data-design-text-token="label-md">Pending Inspection</h2>
+                <p class="font-headline text-display-lg text-warning tabular-nums mt-1" data-design-text-token="display-lg">4</p>
+              </div>
+              <div class="w-11 h-11 rounded-md bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">science</span>
+              </div>
+            </header>
+            <div class="flex items-center justify-between gap-2 pt-2.5 border-t border-light-outline-variant">
+              <span class="font-label text-label-sm text-warning" data-design-text-token="label-sm">In quarantine</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Awaiting</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 shadow-sm flex flex-col justify-between gap-4">
+            <header class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <h2 class="font-label text-label-md text-light-on-surface-variant truncate" data-design-text-token="label-md">Approved / Restocked</h2>
+                <p class="font-headline text-display-lg text-success tabular-nums mt-1" data-design-text-token="display-lg">17</p>
+              </div>
+              <div class="w-11 h-11 rounded-md bg-success-container text-on-success-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">verified</span>
+              </div>
+            </header>
+            <div class="flex items-center justify-between gap-2 pt-2.5 border-t border-light-outline-variant">
+              <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">Released to sellable</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Restocked</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 shadow-sm flex flex-col justify-between gap-4">
+            <header class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <h2 class="font-label text-label-md text-light-on-surface-variant truncate" data-design-text-token="label-md">Supplier Returns</h2>
+                <p class="font-headline text-display-lg text-light-on-surface tabular-nums mt-1" data-design-text-token="display-lg">9</p>
+              </div>
+              <div class="w-11 h-11 rounded-md bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_shipping</span>
+              </div>
+            </header>
+            <div class="flex items-center justify-between gap-2 pt-2.5 border-t border-light-outline-variant">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Linked to purchases</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vendor</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Returns Directory Table Card -->
+        <section aria-label="Returns Directory Table" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-sm overflow-hidden">
+
+          <!-- Search, Filter & View State Toolbar -->
+          <div class="p-4 sm:p-5 border-b border-light-outline-variant space-y-3">
+            <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-3">
+              <div class="relative flex-1 max-w-md">
+                <span class="material-symbols-outlined text-[18px] text-turquoise absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+                <input id="return-search" type="search" aria-label="Search by return reference, original sale or purchase reference, or medicine" placeholder="Search return ref, sale/purchase ref, or medicine..." class="w-full pl-10 pr-4 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-turquoise focus:ring-1 focus:ring-turquoise outline-none">
+              </div>
+
+              <!-- View State Switcher -->
+              <div class="inline-flex flex-wrap items-center rounded-md bg-light-surface-container-low border border-light-outline-variant p-0.5 self-start xl:self-auto" role="group" aria-label="Returns view state">
+                <button type="button" data-view-state="loaded" class="state-toggle-btn px-2.5 py-1 rounded bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Returns</button>
+                <button type="button" data-view-state="loading" class="state-toggle-btn px-2.5 py-1 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Loading</button>
+                <button type="button" data-view-state="empty-list" class="state-toggle-btn px-2.5 py-1 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Empty</button>
+                <button type="button" data-view-state="no-results" class="state-toggle-btn px-2.5 py-1 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">No Results</button>
+                <button type="button" data-view-state="error" class="state-toggle-btn px-2.5 py-1 rounded text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">API Error</button>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2.5">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <select id="filter-type" aria-label="Filter by return type" class="py-1.5 pl-3 pr-8 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-sm text-light-on-surface">
+                  <option value="ALL">All Return Types</option>
+                  <option value="Customer Return">Customer Return</option>
+                  <option value="Supplier Return">Supplier Return</option>
+                </select>
+
+                <select id="filter-status" aria-label="Filter by return status" class="py-1.5 pl-3 pr-8 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-sm text-light-on-surface">
+                  <option value="ALL">All Statuses</option>
+                  <option value="Pending Inspection">Pending Inspection</option>
+                  <option value="Released to Sellable">Released to Sellable</option>
+                  <option value="Marked Damaged">Marked Damaged</option>
+                  <option value="Disposed / Write-off">Disposed / Write-off</option>
+                  <option value="Returned to Supplier">Returned to Supplier</option>
+                </select>
+
+                <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="material-symbols-outlined text-[16px] text-turquoise" aria-hidden="true">date_range</span>
+                  <span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">Dec 01 – Dec 14, 2026</span>
+                </div>
+
+                <select id="sort-select" aria-label="Sort returns" class="py-1.5 pl-3 pr-8 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-sm text-light-on-surface">
+                  <option value="date-desc">Sort: Return Date (Newest)</option>
+                  <option value="date-asc">Sort: Return Date (Oldest)</option>
+                  <option value="qty-desc">Sort: Returned Qty (High–Low)</option>
+                </select>
+              </div>
+
+              <!-- Quick Inspection Preview Triggers -->
+              <div class="flex flex-wrap items-center gap-2">
+                <button id="preview-inspect-btn" type="button" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Preview Inspection</button>
+                <button id="preview-expired-inspect-btn" type="button" class="px-2.5 py-1 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Preview Expired Block</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- STATE 1: Loaded Returns Directory Table -->
+          <div id="state-loaded">
+            <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <th scope="col" class="py-3 px-3 text-light-on-surface-variant"><span class="font-label text-label-sm" data-design-text-token="label-sm">Return Ref</span></th>
+                    <th scope="col" class="py-3 px-2 text-light-on-surface-variant"><span class="font-label text-label-sm" data-design-text-token="label-sm">Return Type</span></th>
+                    <th scope="col" class="py-3 px-2 text-light-on-surface-variant"><span class="font-label text-label-sm" data-design-text-token="label-sm">Original Ref</span></th>
+                    <th scope="col" class="py-3 px-2 text-light-on-surface-variant"><span class="font-label text-label-sm" data-design-text-token="label-sm">Medicine / Items</span></th>
+                    <th scope="col" class="py-3 px-2 text-right text-light-on-surface-variant"><span class="font-label text-label-sm" data-design-text-token="label-sm">Qty</span></th>
+                    <th scope="col" aria-sort="descending" class="py-3 px-2 text-light-on-surface">
+                      <span class="inline-flex items-center gap-1 font-label text-label-sm" data-design-text-token="label-sm">
+                        Return Date
+                        <span class="material-symbols-outlined text-[14px] text-turquoise" aria-hidden="true">arrow_downward</span>
+                      </span>
+                    </th>
+                    <th scope="col" class="py-3 px-2 text-light-on-surface-variant"><span class="font-label text-label-sm" data-design-text-token="label-sm">Status</span></th>
+                    <th scope="col" class="py-3 px-3 text-right text-light-on-surface-variant"><span class="font-label text-label-sm" data-design-text-token="label-sm">Actions</span></th>
+                  </tr>
+                </thead>
+                <tbody id="return-tbody" class="divide-y divide-light-outline-variant">
+                  <!-- Customer Return: Pending Inspection (In Quarantine) -->
+                  <tr class="return-row hover:bg-teal-tint/40 transition-colors duration-state-change cursor-pointer" data-ref="RET-C-0104" data-type="Customer Return" data-orig="SAL-2026-0911" data-supplier="—" data-med="Azithromycin 250mg" data-batch="LOT-AZI-4418" data-expiry="2027-01-05" data-expired="false" data-qty="10" data-date="2026-12-14" data-status="Pending Inspection" data-reason="Unopened blister packs returned by patient; quarantined for pharmacist inspection." data-adj="$64.00" data-audit="Created Dec 14, 2026 · Stock placed in QUARANTINE">
+                    <td class="py-3.5 px-3"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">RET-C-0104</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center px-2 py-0.5 rounded bg-teal-tint text-on-teal-tint font-label text-label-sm" data-design-text-token="label-sm">Customer Return</span>
+                    </td>
+                    <td class="py-3.5 px-2"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">SAL-2026-0911</span></td>
+                    <td class="py-3.5 px-2"><span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Azithromycin 250mg</span></td>
+                    <td class="py-3.5 px-2 text-right"><span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">10</span></td>
+                    <td class="py-3.5 px-2"><span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">2026-12-14</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container">
+                        <span class="w-1.5 h-1.5 rounded-full bg-warning" aria-hidden="true"></span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Pending Inspection</span>
+                      </span>
+                    </td>
+                    <td class="py-3.5 px-3 text-right">
+                      <div class="inline-flex items-center gap-2">
+                        <button type="button" class="view-btn text-turquoise hover:underline font-label text-label-sm" data-design-text-token="label-sm">View</button>
+                        <button type="button" class="inspect-action text-light-primary hover:underline font-label text-label-sm" data-design-text-token="label-sm">Inspect</button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Customer Return: Pending Inspection (Expired Batch) -->
+                  <tr class="return-row hover:bg-teal-tint/40 transition-colors duration-state-change cursor-pointer" data-ref="RET-C-0103" data-type="Customer Return" data-orig="SAL-2026-0884" data-supplier="—" data-med="Ceftriaxone 1g Vial" data-batch="LOT-CEF-1092" data-expiry="2026-12-11" data-expired="true" data-qty="4" data-date="2026-12-13" data-status="Pending Inspection" data-reason="Expired batch returned; cannot be released to sellable." data-adj="$50.00" data-audit="Created Dec 13, 2026 · Stock placed in QUARANTINE (Expired)">
+                    <td class="py-3.5 px-3"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">RET-C-0103</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center px-2 py-0.5 rounded bg-teal-tint text-on-teal-tint font-label text-label-sm" data-design-text-token="label-sm">Customer Return</span>
+                    </td>
+                    <td class="py-3.5 px-2"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">SAL-2026-0884</span></td>
+                    <td class="py-3.5 px-2"><span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ceftriaxone 1g Vial</span></td>
+                    <td class="py-3.5 px-2 text-right"><span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">4</span></td>
+                    <td class="py-3.5 px-2"><span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">2026-12-13</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container">
+                        <span class="w-1.5 h-1.5 rounded-full bg-warning" aria-hidden="true"></span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Pending Inspection</span>
+                      </span>
+                    </td>
+                    <td class="py-3.5 px-3 text-right">
+                      <div class="inline-flex items-center gap-2">
+                        <button type="button" class="view-btn text-turquoise hover:underline font-label text-label-sm" data-design-text-token="label-sm">View</button>
+                        <button type="button" class="inspect-action text-light-primary hover:underline font-label text-label-sm" data-design-text-token="label-sm">Inspect</button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Customer Return: Released to Sellable -->
+                  <tr class="return-row hover:bg-teal-tint/40 transition-colors duration-state-change cursor-pointer" data-ref="RET-C-0102" data-type="Customer Return" data-orig="SAL-2026-0908" data-supplier="—" data-med="Amoxicillin 500mg" data-batch="LOT-AMX-2041" data-expiry="2026-12-21" data-expired="false" data-qty="15" data-date="2026-12-12" data-status="Released to Sellable" data-reason="Intact tamper-evident seal verified by Dr. Elena Vance." data-adj="$63.00" data-audit="Inspected &amp; Released to Sellable Dec 12, 2026 by Dr. Elena Vance">
+                    <td class="py-3.5 px-3"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">RET-C-0102</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center px-2 py-0.5 rounded bg-teal-tint text-on-teal-tint font-label text-label-sm" data-design-text-token="label-sm">Customer Return</span>
+                    </td>
+                    <td class="py-3.5 px-2"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">SAL-2026-0908</span></td>
+                    <td class="py-3.5 px-2"><span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Amoxicillin 500mg</span></td>
+                    <td class="py-3.5 px-2 text-right"><span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">15</span></td>
+                    <td class="py-3.5 px-2"><span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">2026-12-12</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-container text-on-success-container">
+                        <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Released to Sellable</span>
+                      </span>
+                    </td>
+                    <td class="py-3.5 px-3 text-right">
+                      <button type="button" class="view-btn text-turquoise hover:underline font-label text-label-sm" data-design-text-token="label-sm">View</button>
+                    </td>
+                  </tr>
+
+                  <!-- Customer Return: Marked Damaged -->
+                  <tr class="return-row hover:bg-teal-tint/40 transition-colors duration-state-change cursor-pointer" data-ref="RET-C-0101" data-type="Customer Return" data-orig="SAL-2026-0895" data-supplier="—" data-med="Insulin Glargine" data-batch="LOT-INS-8810" data-expiry="2027-08-14" data-expired="false" data-qty="2" data-date="2026-12-10" data-status="Marked Damaged" data-reason="Cold-chain excursion suspected outside dispensary; moved to blocked stock." data-adj="$42.00" data-audit="Marked Damaged (Blocked) Dec 10, 2026 by M. Patel">
+                    <td class="py-3.5 px-3"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">RET-C-0101</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center px-2 py-0.5 rounded bg-teal-tint text-on-teal-tint font-label text-label-sm" data-design-text-token="label-sm">Customer Return</span>
+                    </td>
+                    <td class="py-3.5 px-2"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">SAL-2026-0895</span></td>
+                    <td class="py-3.5 px-2"><span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Insulin Glargine</span></td>
+                    <td class="py-3.5 px-2 text-right"><span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">2</span></td>
+                    <td class="py-3.5 px-2"><span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">2026-12-10</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-error-container text-on-error-container">
+                        <span class="w-1.5 h-1.5 rounded-full bg-error" aria-hidden="true"></span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Marked Damaged</span>
+                      </span>
+                    </td>
+                    <td class="py-3.5 px-3 text-right">
+                      <button type="button" class="view-btn text-turquoise hover:underline font-label text-label-sm" data-design-text-token="label-sm">View</button>
+                    </td>
+                  </tr>
+
+                  <!-- Customer Return: Disposed / Write-off -->
+                  <tr class="return-row hover:bg-teal-tint/40 transition-colors duration-state-change cursor-pointer" data-ref="RET-C-0099" data-type="Customer Return" data-orig="SAL-2026-0872" data-supplier="—" data-med="Metformin 500mg" data-batch="LOT-MET-4102" data-expiry="2027-03-18" data-expired="false" data-qty="12" data-date="2026-12-08" data-status="Disposed / Write-off" data-reason="Opened bottle; disposed per pharmacy write-off protocol." data-adj="$18.00" data-audit="Disposed / Write-off Dec 08, 2026 by Dr. Elena Vance">
+                    <td class="py-3.5 px-3"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">RET-C-0099</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center px-2 py-0.5 rounded bg-teal-tint text-on-teal-tint font-label text-label-sm" data-design-text-token="label-sm">Customer Return</span>
+                    </td>
+                    <td class="py-3.5 px-2"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">SAL-2026-0872</span></td>
+                    <td class="py-3.5 px-2"><span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Metformin 500mg</span></td>
+                    <td class="py-3.5 px-2 text-right"><span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">12</span></td>
+                    <td class="py-3.5 px-2"><span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">2026-12-08</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant">
+                        <span class="w-1.5 h-1.5 rounded-full bg-light-outline" aria-hidden="true"></span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Disposed / Write-off</span>
+                      </span>
+                    </td>
+                    <td class="py-3.5 px-3 text-right">
+                      <button type="button" class="view-btn text-turquoise hover:underline font-label text-label-sm" data-design-text-token="label-sm">View</button>
+                    </td>
+                  </tr>
+
+                  <!-- Supplier Return -->
+                  <tr class="return-row hover:bg-teal-tint/40 transition-colors duration-state-change cursor-pointer" data-ref="RET-S-0042" data-type="Supplier Return" data-orig="PO-2026-0415" data-supplier="McKesson Pharma" data-med="Omeprazole 20mg" data-batch="LOT-OME-6109" data-expiry="2027-02-06" data-expired="false" data-qty="20" data-date="2026-12-13" data-status="Returned to Supplier" data-reason="Short-dated receipt units returned within remaining eligible receipt balance." data-adj="$128.00" data-audit="Supplier Return confirmed Dec 13, 2026 by Dr. Elena Vance">
+                    <td class="py-3.5 px-3"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">RET-S-0042</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center px-2 py-0.5 rounded bg-light-secondary-container text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Supplier Return</span>
+                    </td>
+                    <td class="py-3.5 px-2"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">PO-2026-0415</span></td>
+                    <td class="py-3.5 px-2"><span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Omeprazole 20mg</span></td>
+                    <td class="py-3.5 px-2 text-right"><span class="font-label text-label-sm text-light-on-surface tabular-nums" data-design-text-token="label-sm">20</span></td>
+                    <td class="py-3.5 px-2"><span class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">2026-12-13</span></td>
+                    <td class="py-3.5 px-2">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-container text-on-success-container">
+                        <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Returned to Supplier</span>
+                      </span>
+                    </td>
+                    <td class="py-3.5 px-3 text-right">
+                      <button type="button" class="view-btn text-turquoise hover:underline font-label text-label-sm" data-design-text-token="label-sm">View</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Pagination -->
+            <nav aria-label="Returns table pagination" class="flex flex-wrap items-center justify-between gap-4 px-5 py-3.5 bg-light-surface-container-low border-t border-light-outline-variant">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Showing 1–6 of 35 returns</span>
+                <label class="inline-flex items-center gap-2 text-light-on-surface-variant">
+                  <span class="font-body text-body-sm" data-design-text-token="body-sm">Rows per page:</span>
+                  <select aria-label="Rows per page" class="py-1 pl-2.5 pr-7 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-sm text-light-on-surface tabular-nums">
+                    <option value="10">10</option>
+                    <option value="25">25</option>
+                    <option value="50">50</option>
+                  </select>
+                </label>
+              </div>
+              <div class="flex items-center gap-1">
+                <button type="button" aria-label="Previous page" class="inline-flex items-center justify-center w-8 h-8 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                </button>
+                <button type="button" aria-current="page" class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary">
+                  <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">1</span>
+                </button>
+                <button type="button" class="inline-flex items-center justify-center w-8 h-8 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+                  <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+                </button>
+                <button type="button" aria-label="Next page" class="inline-flex items-center justify-center w-8 h-8 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </nav>
+          </div>
+
+          <!-- STATE 2: Loading Skeleton -->
+          <div id="state-loading" hidden class="p-6 space-y-3" data-component-id="skeleton-text" data-component-type="skeleton" data-component-variant="text" aria-busy="true" aria-label="Loading returns directory">
+            <div aria-hidden="true" class="h-11 w-full rounded-md bg-light-surface-container-low"></div>
+            <div aria-hidden="true" class="h-11 w-full rounded-md bg-light-surface-container-low"></div>
+            <div aria-hidden="true" class="h-11 w-full rounded-md bg-light-surface-container-low"></div>
+            <div aria-hidden="true" class="h-11 w-full rounded-md bg-light-surface-container-low"></div>
+          </div>
+
+          <!-- STATE 3: Empty Returns List -->
+          <div id="state-empty-list" hidden class="p-12 text-center flex flex-col items-center justify-center gap-4" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+            <div class="w-12 h-12 rounded-full bg-teal-tint text-turquoise flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">assignment_return</span>
+            </div>
+            <div class="max-w-md">
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">No returns recorded</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Record a customer return for quarantine inspection or return eligible stock to a supplier.</p>
+            </div>
+          </div>
+
+          <!-- STATE 4: No Search Results -->
+          <div id="state-no-results" hidden class="p-12 text-center flex flex-col items-center justify-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">search_off</span>
+            </div>
+            <div class="max-w-md">
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">No matching return records</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Adjust your search query, return type, or status filter.</p>
+            </div>
+            <button type="button" class="reset-return-filters px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Reset Filters</span>
+            </button>
+          </div>
+
+          <!-- STATE 5: API Error -->
+          <div id="state-error" hidden class="p-8">
+            <div role="alert" data-component-id="alert-error" data-component-type="alert" data-component-variant="error" class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-5 rounded-md bg-error-container text-on-error-container">
+              <div class="flex items-start sm:items-center gap-3">
+                <span class="material-symbols-outlined text-[22px] shrink-0" aria-hidden="true">error</span>
+                <div>
+                  <span class="font-title text-title-md block" data-design-text-token="title-md">Unable to load returns &amp; inspections</span>
+                  <span class="font-body text-body-sm block mt-0.5" data-design-text-token="body-sm">The returns service did not respond. Please retry.</span>
+                </div>
+              </div>
+              <button type="button" class="reset-return-filters px-4 py-2 rounded-md bg-error text-on-error shrink-0">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Retry</span>
+              </button>
+            </div>
+          </div>
+
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Customer Return 3-Step Modal -->
+  <dialog id="cust-return-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="cr-title" class="w-full max-w-2xl bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-xl p-0 overflow-hidden">
+    <header class="flex items-start justify-between gap-4 px-6 py-4 border-b border-light-outline-variant">
+      <div>
+        <h2 id="cr-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">New Customer Return</h2>
+        <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">Returned stock enters QUARANTINE and requires authorized inspection before becoming sellable.</p>
+      </div>
+      <button id="close-cr-modal" type="button" aria-label="Close dialog" class="w-8 h-8 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="p-6 max-h-[665px] overflow-y-auto space-y-5" data-stitch-vh="max-h-[665px]===max-h-[65vh]">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="sm:col-span-2">
+          <label for="cr-sale-select" class="font-label text-label-md text-light-on-surface block mb-1.5" data-design-text-token="label-md">1. Original Posted Sale <span class="text-error">*</span></label>
+          <select id="cr-sale-select" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface">
+            <option value="SAL-2026-0911" data-med="Azithromycin 250mg" data-batch="LOT-AZI-4418" data-exp="2027-01-05" data-elig="35">SAL-2026-0911 · Azithromycin 250mg (LOT-AZI-4418 · 35 eligible)</option>
+            <option value="SAL-2026-0908" data-med="Amoxicillin 500mg" data-batch="LOT-AMX-2041" data-exp="2026-12-21" data-elig="45">SAL-2026-0908 · Amoxicillin 500mg (LOT-AMX-2041 · 45 eligible)</option>
+            <option value="SAL-2026-0897" data-med="Insulin Glargine" data-batch="LOT-INS-8810" data-exp="2027-08-14" data-elig="0">SAL-2026-0897 · Insulin Glargine (0 remaining eligible)</option>
+          </select>
+        </div>
+        <div>
+          <label for="cr-qty" class="font-label text-label-md text-light-on-surface block mb-1.5" data-design-text-token="label-md">2. Returned Quantity <span class="text-error">*</span></label>
+          <input id="cr-qty" type="number" min="1" value="10" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface tabular-nums">
+        </div>
+        <div>
+          <span class="font-label text-label-md text-light-on-surface block mb-1.5" data-design-text-token="label-md">Batch &amp; Expiry</span>
+          <span id="cr-batch-info" class="font-mono text-mono-md text-light-on-surface-variant block py-2" data-design-text-token="mono-md">LOT-AZI-4418 · Exp 2027-01-05</span>
+        </div>
+      </div>
+
+      <div id="cr-error-box" hidden class="p-3 rounded-md bg-error-container text-on-error-container flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">error</span>
+        <span id="cr-error-text" class="font-body text-body-sm" data-design-text-token="body-sm">Returned quantity exceeds remaining eligible sale quantity.</span>
+      </div>
+
+      <div class="p-3.5 rounded-md bg-warning-container text-on-warning-container flex items-center gap-2.5">
+        <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">science</span>
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">Creating this return moves units into QUARANTINE. Stock does not become sellable until inspected by ADMIN or MANAGER.</span>
+      </div>
+    </div>
+
+    <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+      <button id="cancel-cr-btn" type="button" class="px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Cancel</span>
+      </button>
+      <button id="submit-cr-btn" type="button" class="px-4 py-2 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Create Customer Return</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- Supplier Return Modal -->
+  <dialog id="sup-return-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="sr-title" class="w-full max-w-2xl bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-xl p-0 overflow-hidden">
+    <header class="flex items-start justify-between gap-4 px-6 py-4 border-b border-light-outline-variant">
+      <div>
+        <h2 id="sr-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">New Supplier Return</h2>
+        <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">Limited to remaining eligible receipt quantities. Sold or consumed stock cannot be returned.</p>
+      </div>
+      <button id="close-sr-modal" type="button" aria-label="Close dialog" class="w-8 h-8 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="p-6 max-h-[665px] overflow-y-auto space-y-4" data-stitch-vh="max-h-[665px]===max-h-[65vh]">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="sm:col-span-2">
+          <label for="sr-po-select" class="font-label text-label-md text-light-on-surface block mb-1.5" data-design-text-token="label-md">Original Received Purchase <span class="text-error">*</span></label>
+          <select id="sr-po-select" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface">
+            <option value="PO-2026-0415" data-elig="80">PO-2026-0415 · McKesson Pharma · Omeprazole 20mg (80 eligible)</option>
+            <option value="PO-2026-0412" data-elig="155">PO-2026-0412 · AmerisourceBergen · Insulin Glargine (155 eligible)</option>
+          </select>
+        </div>
+        <div>
+          <label for="sr-qty" class="font-label text-label-md text-light-on-surface block mb-1.5" data-design-text-token="label-md">Quantity to Return <span class="text-error">*</span></label>
+          <input id="sr-qty" type="number" min="1" value="20" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface tabular-nums">
+        </div>
+        <div class="fin-field">
+          <span class="font-label text-label-md text-light-on-surface block mb-1.5" data-design-text-token="label-md">Receipt Cost Impact</span>
+          <span class="font-label text-label-lg text-light-primary block py-2 tabular-nums" data-design-text-token="label-lg">$128.00</span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+      <button id="cancel-sr-btn" type="button" class="px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Cancel</span>
+      </button>
+      <button id="submit-sr-btn" type="button" class="px-4 py-2 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Confirm Supplier Return</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- Customer Return Inspection Modal (ADMIN / MANAGER Only) -->
+  <dialog id="inspect-modal" data-component-id="modal-confirm" data-component-type="modal" data-component-variant="confirm" aria-labelledby="insp-title" class="w-full max-w-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-xl p-0 overflow-hidden">
+    <header class="flex items-start justify-between gap-4 px-6 py-4 border-b border-light-outline-variant">
+      <div>
+        <span id="insp-ref" class="font-mono text-mono-md text-turquoise block" data-design-text-token="mono-md">RET-C-0104</span>
+        <h2 id="insp-title" class="font-headline text-title-lg text-light-on-surface mt-0.5" data-design-text-token="title-lg">Inspect Quarantined Return</h2>
+      </div>
+      <button id="close-insp-modal" type="button" aria-label="Close dialog" class="w-8 h-8 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="p-6 space-y-4">
+      <div class="grid grid-cols-2 gap-3 p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+        <div>
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Medicine</span>
+          <span id="insp-med" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Azithromycin 250mg</span>
+        </div>
+        <div>
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Batch / Expiry</span>
+          <span id="insp-batch" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">LOT-AZI-4418 · 2027-01-05</span>
+        </div>
+        <div>
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Original Sale</span>
+          <span id="insp-orig" class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">SAL-2026-0911</span>
+        </div>
+        <div>
+          <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Quarantined Qty</span>
+          <span id="insp-qty" class="font-label text-label-md text-warning tabular-nums" data-design-text-token="label-md">10 units</span>
+        </div>
+      </div>
+
+      <div id="insp-expired-warning" hidden class="p-3.5 rounded-md bg-error-container text-on-error-container flex items-start gap-2.5">
+        <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">gpp_maybe</span>
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">Expired batch detected. Expired stock must never be released to sellable; mark damaged or dispose as write-off.</span>
+      </div>
+
+      <div class="space-y-1.5">
+        <label for="insp-reason" class="font-label text-label-sm text-light-on-surface block" data-design-text-token="label-sm">Inspection Reason / Notes <span class="text-error">*</span></label>
+        <input id="insp-reason" type="text" placeholder="Required: enter packaging, seal, or expiry inspection findings..." class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-sm text-light-on-surface">
+        <p id="err-insp-reason" hidden class="font-body text-body-sm text-error" data-design-text-token="body-sm">Inspection reason is required.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2">
+        <button id="insp-release-btn" type="button" class="px-3 py-2.5 rounded-md bg-success text-on-success disabled:opacity-40 disabled:cursor-not-allowed">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Release to Sellable</span>
+        </button>
+        <button id="insp-damage-btn" type="button" class="px-3 py-2.5 rounded-md bg-warning text-on-warning">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Mark Damaged</span>
+        </button>
+        <button id="insp-dispose-btn" type="button" class="px-3 py-2.5 rounded-md bg-error text-on-error">
+          <span class="font-label text-label-md" data-design-text-token="label-md">Dispose / Write-off</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Return Detail Drawer -->
+  <dialog id="return-detail-drawer" data-component-id="drawer-right" data-component-type="drawer" data-component-variant="right" aria-labelledby="drawer-ret-title" class="m-0 ml-auto min-h-[1024px] w-full max-w-md bg-light-surface-container-lowest border-l border-light-outline-variant shadow-xl p-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <header class="flex items-start justify-between gap-4 px-6 py-4 border-b border-light-outline-variant">
+          <div>
+            <span id="rd-ref" class="font-mono text-mono-md text-turquoise block" data-design-text-token="mono-md">RET-C-0104</span>
+            <h2 id="drawer-ret-title" class="font-headline text-title-lg text-light-on-surface mt-0.5" data-design-text-token="title-lg">Azithromycin 250mg</h2>
+            <span id="rd-type" class="font-body text-body-sm text-light-on-surface-variant block mt-0.5" data-design-text-token="body-sm">Customer Return · Pending Inspection</span>
+          </div>
+          <button id="close-ret-drawer" type="button" aria-label="Close detail drawer" class="w-8 h-8 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <div class="p-6 space-y-4">
+          <div class="grid grid-cols-2 gap-3 p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Original Ref</span>
+              <span id="rd-orig" class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">SAL-2026-0911</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Returned Qty</span>
+              <span id="rd-qty" class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">10</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Batch Number</span>
+              <span id="rd-batch" class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">LOT-AZI-4418</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Expiry Date</span>
+              <span id="rd-expiry" class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">2027-01-05</span>
+            </div>
+            <div class="col-span-2 fin-field pt-2 border-t border-light-outline-variant flex justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Cost / Adjustment</span>
+              <span id="rd-adj" class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">$64.00</span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant space-y-1.5">
+            <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Inspection Outcome &amp; Reason</span>
+            <p id="rd-reason" class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Unopened blister packs returned by patient; quarantined for pharmacist inspection.</p>
+            <span id="rd-audit" class="font-body text-body-sm text-light-on-surface-variant block pt-1" data-design-text-token="body-sm">Created Dec 14, 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="flex items-center justify-between gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+        <button id="drawer-inspect-btn" type="button" hidden class="px-4 py-2 rounded-md bg-light-primary text-light-on-primary">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Inspect Return</span>
+        </button>
+        <button id="close-ret-footer" type="button" class="px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface ml-auto">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Close</span>
+        </button>
+      </footer>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      const openMobileBtn = document.getElementById('sidebar-open-mobile');
+      const closeMobileBtn = document.getElementById('sidebar-close-mobile');
+      const collapseBtn = document.getElementById('sidebar-collapse-btn');
+      const labels = document.querySelectorAll('.sidebar-label');
+
+      openMobileBtn?.addEventListener('click', () => {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      });
+      function closeMobile() {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+      closeMobileBtn?.addEventListener('click', closeMobile);
+      backdrop?.addEventListener('click', closeMobile);
+
+      collapseBtn?.addEventListener('click', () => {
+        const isCollapsed = sidebar.dataset.collapsed === 'true';
+        sidebar.dataset.collapsed = isCollapsed ? 'false' : 'true';
+        sidebar.classList.toggle('lg:w-[260px]', isCollapsed);
+        sidebar.classList.toggle('lg:w-[76px]', !isCollapsed);
+        labels.forEach((el) => el.classList.toggle('hidden', !isCollapsed));
+      });
+
+      const notifBtn = document.getElementById('notifications-btn');
+      const notifPop = document.getElementById('notifications-popover');
+      notifBtn?.addEventListener('click', () => {
+        const open = notifPop.hasAttribute('hidden');
+        notifPop.toggleAttribute('hidden', !open);
+        notifBtn.setAttribute('aria-expanded', String(open));
+      });
+
+      const profileBtn = document.getElementById('profile-btn');
+      const profileMenu = document.getElementById('profile-menu');
+      profileBtn?.addEventListener('click', () => {
+        const open = profileMenu.hasAttribute('hidden');
+        profileMenu.toggleAttribute('hidden', !open);
+        profileBtn.setAttribute('aria-expanded', String(open));
+      });
+
+      // Role-Based Visibility
+      const roleSelect = document.getElementById('role-select');
+      const custBtn = document.getElementById('open-cust-return-btn');
+      const supBtn = document.getElementById('open-sup-return-btn');
+      let currentRole = 'ADMIN';
+
+      function applyRoleVisibility(role) {
+        currentRole = role;
+        const hideFin = role === 'STAFF';
+        const isAuditor = role === 'AUDITOR';
+        const canInspect = role === 'ADMIN' || role === 'MANAGER';
+        document.querySelectorAll('.fin-field').forEach((el) => el.toggleAttribute('hidden', hideFin));
+        custBtn?.toggleAttribute('hidden', isAuditor);
+        supBtn?.toggleAttribute('hidden', isAuditor);
+        document.querySelectorAll('.inspect-action').forEach((el) => el.toggleAttribute('hidden', !canInspect));
+      }
+      roleSelect?.addEventListener('change', () => applyRoleVisibility(roleSelect.value));
+
+      // View state switcher
+      const stateContainers = {
+        loaded: document.getElementById('state-loaded'),
+        loading: document.getElementById('state-loading'),
+        'empty-list': document.getElementById('state-empty-list'),
+        'no-results': document.getElementById('state-no-results'),
+        error: document.getElementById('state-error'),
+      };
+      function setViewState(target) {
+        Object.entries(stateContainers).forEach(([key, el]) => el.toggleAttribute('hidden', key !== target));
+        document.querySelectorAll('.state-toggle-btn').forEach((btn) => {
+          const active = btn.dataset.viewState === target;
+          btn.classList.toggle('bg-light-primary', active);
+          btn.classList.toggle('text-light-on-primary', active);
+          btn.classList.toggle('text-light-on-surface-variant', !active);
+        });
+      }
+      document.querySelectorAll('.state-toggle-btn').forEach((btn) => btn.addEventListener('click', () => setViewState(btn.dataset.viewState)));
+
+      // Search, filter & sort
+      const searchInput = document.getElementById('return-search');
+      const typeFilter = document.getElementById('filter-type');
+      const statusFilter = document.getElementById('filter-status');
+      const sortSelect = document.getElementById('sort-select');
+      const tbody = document.getElementById('return-tbody');
+      const rows = Array.from(document.querySelectorAll('.return-row'));
+
+      function applyFiltersAndSort() {
+        const q = (searchInput?.value || '').trim().toLowerCase();
+        const type = typeFilter?.value || 'ALL';
+        const status = statusFilter?.value || 'ALL';
+        const sort = sortSelect?.value || 'date-desc';
+        const visible = [];
+
+        rows.forEach((row) => {
+          const d = row.dataset;
+          const matchesQuery = !q || d.ref.toLowerCase().includes(q) || d.orig.toLowerCase().includes(q) || d.med.toLowerCase().includes(q);
+          const matchesType = type === 'ALL' || d.type === type;
+          const matchesStatus = status === 'ALL' || d.status === status;
+          const show = matchesQuery && matchesType && matchesStatus;
+          row.toggleAttribute('hidden', !show);
+          if (show) visible.push(row);
+        });
+
+        visible.sort((a, b) => {
+          if (sort === 'date-desc') return b.dataset.date.localeCompare(a.dataset.date);
+          if (sort === 'date-asc') return a.dataset.date.localeCompare(b.dataset.date);
+          if (sort === 'qty-desc') return Number(b.dataset.qty) - Number(a.dataset.qty);
+          return 0;
+        });
+        visible.forEach((row) => tbody.appendChild(row));
+        setViewState(visible.length === 0 ? 'no-results' : 'loaded');
+      }
+
+      searchInput?.addEventListener('input', applyFiltersAndSort);
+      typeFilter?.addEventListener('change', applyFiltersAndSort);
+      statusFilter?.addEventListener('change', applyFiltersAndSort);
+      sortSelect?.addEventListener('change', applyFiltersAndSort);
+      document.querySelectorAll('.reset-return-filters').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (searchInput) searchInput.value = '';
+          if (typeFilter) typeFilter.value = 'ALL';
+          if (statusFilter) statusFilter.value = 'ALL';
+          applyFiltersAndSort();
+        });
+      });
+
+      const feedbackBanner = document.getElementById('return-feedback-banner');
+      const feedbackText = document.getElementById('return-feedback-text');
+      document.getElementById('dismiss-return-feedback')?.addEventListener('click', () => feedbackBanner.setAttribute('hidden', ''));
+
+      // Customer Return Modal
+      const crModal = document.getElementById('cust-return-modal');
+      const crSaleSelect = document.getElementById('cr-sale-select');
+      const crQty = document.getElementById('cr-qty');
+      const crBatchInfo = document.getElementById('cr-batch-info');
+      const crErrBox = document.getElementById('cr-error-box');
+      const crErrText = document.getElementById('cr-error-text');
+
+      function validateCustomerReturn() {
+        const opt = crSaleSelect.options[crSaleSelect.selectedIndex];
+        const elig = Number(opt.dataset.elig);
+        const qty = Number(crQty.value);
+        crBatchInfo.textContent = `${opt.dataset.batch} · Exp ${opt.dataset.exp}`;
+        if (elig === 0) {
+          crErrText.textContent = 'No remaining eligible return quantity on this sale.';
+          crErrBox.removeAttribute('hidden');
+          return false;
+        }
+        if (qty <= 0 || qty > elig) {
+          crErrText.textContent = `Returned quantity (${qty}) exceeds remaining eligible quantity (${elig}).`;
+          crErrBox.removeAttribute('hidden');
+          return false;
+        }
+        crErrBox.setAttribute('hidden', '');
+        return true;
+      }
+      crSaleSelect?.addEventListener('change', validateCustomerReturn);
+      crQty?.addEventListener('input', validateCustomerReturn);
+      custBtn?.addEventListener('click', () => { validateCustomerReturn(); crModal.showModal(); });
+      document.getElementById('close-cr-modal')?.addEventListener('click', () => crModal.close());
+      document.getElementById('cancel-cr-btn')?.addEventListener('click', () => crModal.close());
+      document.getElementById('submit-cr-btn')?.addEventListener('click', () => {
+        if (!validateCustomerReturn()) return;
+        crModal.close();
+        feedbackText.textContent = 'Customer return created. Units placed into QUARANTINE awaiting inspection.';
+        feedbackBanner.removeAttribute('hidden');
+      });
+
+      // Supplier Return Modal
+      const srModal = document.getElementById('sup-return-modal');
+      supBtn?.addEventListener('click', () => srModal.showModal());
+      document.getElementById('close-sr-modal')?.addEventListener('click', () => srModal.close());
+      document.getElementById('cancel-sr-btn')?.addEventListener('click', () => srModal.close());
+      document.getElementById('submit-sr-btn')?.addEventListener('click', () => {
+        srModal.close();
+        feedbackText.textContent = 'Supplier return confirmed within remaining eligible receipt balance.';
+        feedbackBanner.removeAttribute('hidden');
+      });
+
+      // Inspection Modal
+      const inspModal = document.getElementById('inspect-modal');
+      const inspReason = document.getElementById('insp-reason');
+      const errInspReason = document.getElementById('err-insp-reason');
+      const inspExpiredWarn = document.getElementById('insp-expired-warning');
+      const inspReleaseBtn = document.getElementById('insp-release-btn');
+
+      function openInspection(d) {
+        errInspReason.setAttribute('hidden', '');
+        inspReason.value = '';
+        document.getElementById('insp-ref').textContent = d.ref;
+        document.getElementById('insp-med').textContent = d.med;
+        document.getElementById('insp-batch').textContent = `${d.batch} · ${d.expiry}`;
+        document.getElementById('insp-orig').textContent = d.orig;
+        document.getElementById('insp-qty').textContent = `${d.qty} units`;
+
+        const isExpired = d.expired === 'true';
+        inspExpiredWarn.toggleAttribute('hidden', !isExpired);
+        inspReleaseBtn.disabled = isExpired;
+        inspModal.showModal();
+      }
+
+      document.getElementById('preview-inspect-btn')?.addEventListener('click', () => openInspection(rows[0].dataset));
+      document.getElementById('preview-expired-inspect-btn')?.addEventListener('click', () => openInspection(rows[1].dataset));
+      document.getElementById('close-insp-modal')?.addEventListener('click', () => inspModal.close());
+
+      function handleInspectAction(outcomeLabel) {
+        if (!inspReason.value.trim()) {
+          errInspReason.removeAttribute('hidden');
+          return;
+        }
+        inspModal.close();
+        feedbackText.textContent = `Inspection completed: ${outcomeLabel}.`;
+        feedbackBanner.removeAttribute('hidden');
+      }
+      inspReleaseBtn?.addEventListener('click', () => handleInspectAction('Released to Sellable'));
+      document.getElementById('insp-damage-btn')?.addEventListener('click', () => handleInspectAction('Marked Damaged (Moved to Blocked Stock)'));
+      document.getElementById('insp-dispose-btn')?.addEventListener('click', () => handleInspectAction('Disposed / Write-off Recorded'));
+
+      // Detail Drawer
+      const drawer = document.getElementById('return-detail-drawer');
+      let activeReturnData = null;
+
+      function openDrawer(d) {
+        activeReturnData = d;
+        document.getElementById('rd-ref').textContent = d.ref;
+        document.getElementById('drawer-ret-title').textContent = d.med;
+        document.getElementById('rd-type').textContent = `${d.type} · ${d.status}`;
+        document.getElementById('rd-orig').textContent = d.orig;
+        document.getElementById('rd-qty').textContent = d.qty;
+        document.getElementById('rd-batch').textContent = d.batch;
+        document.getElementById('rd-expiry').textContent = d.expiry;
+        document.getElementById('rd-adj').textContent = d.adj;
+        document.getElementById('rd-reason').textContent = d.reason;
+        document.getElementById('rd-audit').textContent = d.audit;
+
+        const canInspect = (currentRole === 'ADMIN' || currentRole === 'MANAGER') && d.status === 'Pending Inspection';
+        document.getElementById('drawer-inspect-btn').toggleAttribute('hidden', !canInspect);
+        drawer.showModal();
+      }
+
+      document.getElementById('drawer-inspect-btn')?.addEventListener('click', () => {
+        drawer.close();
+        if (activeReturnData) openInspection(activeReturnData);
+      });
+      document.getElementById('close-ret-drawer')?.addEventListener('click', () => drawer.close());
+      document.getElementById('close-ret-footer')?.addEventListener('click', () => drawer.close());
+
+      rows.forEach((row) => {
+        row.addEventListener('click', (e) => {
+          if (e.target.closest('.inspect-action')) { openInspection(row.dataset); return; }
+          openDrawer(row.dataset);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

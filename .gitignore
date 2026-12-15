@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+build/
+dist/
+dist-ssr/
+
+# Environment, secrets & local databases
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.db
+*.db-*
+*.sqlite*
+
+# Tooling caches & frontend
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+node_modules/
+.vite/
+*.tsbuildinfo
+
+# OS, editor & personal machine files
+.DS_Store
+.vscode/
+.idea/
+*.code-workspace
+*.local
+*.log

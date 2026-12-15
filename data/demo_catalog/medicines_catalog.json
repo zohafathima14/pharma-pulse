@@ -1,0 +1,4002 @@
+[
+  {
+    "medicine_code": "DEMO-MED-0001",
+    "source_row_idx": 0,
+    "name": "Human Insulatard 40IU/ml Suspension for Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.93"
+  },
+  {
+    "medicine_code": "DEMO-MED-0002",
+    "source_row_idx": 1,
+    "name": "Insulin 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "121.91"
+  },
+  {
+    "medicine_code": "DEMO-MED-0003",
+    "source_row_idx": 2,
+    "name": "Huminsulin N 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.45"
+  },
+  {
+    "medicine_code": "DEMO-MED-0004",
+    "source_row_idx": 3,
+    "name": "Insugen-N 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.36"
+  },
+  {
+    "medicine_code": "DEMO-MED-0005",
+    "source_row_idx": 4,
+    "name": "Insulatard 100IU/ml Flexpen",
+    "generic_name": "Insulin Isophane (100IU/ml)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "401.03"
+  },
+  {
+    "medicine_code": "DEMO-MED-0006",
+    "source_row_idx": 5,
+    "name": "Huminsulin N 100IU/ml Cartridge",
+    "generic_name": "Insulin Isophane (100IU/ml)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "300.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0007",
+    "source_row_idx": 30,
+    "name": "Insuman 100IU Solution for Injection",
+    "generic_name": "HUMAN PREMIX (100IU)",
+    "manufacturer": "Sanofi India Ltd",
+    "category": "Human Insulin Premix",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "213.18"
+  },
+  {
+    "medicine_code": "DEMO-MED-0008",
+    "source_row_idx": 31,
+    "name": "Human Actrapid 40IU/ml Solution for Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.93"
+  },
+  {
+    "medicine_code": "DEMO-MED-0009",
+    "source_row_idx": 32,
+    "name": "Actrapid HM 100IU/ml Penfill",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "271.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0010",
+    "source_row_idx": 33,
+    "name": "Actrapid 100 IU/ml Flexpen",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "440.30"
+  },
+  {
+    "medicine_code": "DEMO-MED-0011",
+    "source_row_idx": 34,
+    "name": "Huminsulin R 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.45"
+  },
+  {
+    "medicine_code": "DEMO-MED-0012",
+    "source_row_idx": 35,
+    "name": "Huminsulin R 100IU Cartridge",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "300.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0013",
+    "source_row_idx": 36,
+    "name": "Insugen-R 40IU/ml Solution for Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.36"
+  },
+  {
+    "medicine_code": "DEMO-MED-0014",
+    "source_row_idx": 66,
+    "name": "Human Mixtard 70/30 Suspension for Injection 40IU/ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.93"
+  },
+  {
+    "medicine_code": "DEMO-MED-0015",
+    "source_row_idx": 67,
+    "name": "Novomix 30 100IU/ml Penfill",
+    "generic_name": "Insulin Aspart (30%) + Insulin Aspart Protamine (70%)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "598.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0016",
+    "source_row_idx": 68,
+    "name": "Mixtard 30 HM 100IU/ml Penfill",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "271.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0017",
+    "source_row_idx": 69,
+    "name": "Ryzodeg 100IU/ml Penfill",
+    "generic_name": "Insulin Degludec (2.56mg/1ml) + Insulin Aspart (1.05mg/1ml)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "870.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0018",
+    "source_row_idx": 70,
+    "name": "Huminsulin 30/70 100IU/ml Cartridge 3ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "300.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0019",
+    "source_row_idx": 71,
+    "name": "Human Mixtard 70/30 Suspension for Injection 100IU/ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "348.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0020",
+    "source_row_idx": 7500,
+    "name": "Glycomet-GP 1 Tablet PR",
+    "generic_name": "Glimepiride (1mg) + Metformin (500mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "82.14"
+  },
+  {
+    "medicine_code": "DEMO-MED-0021",
+    "source_row_idx": 7501,
+    "name": "Glycomet 500 SR Tablet",
+    "generic_name": "Metformin (500mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "36.36"
+  },
+  {
+    "medicine_code": "DEMO-MED-0022",
+    "source_row_idx": 7502,
+    "name": "Glycomet-GP 2 Tablet PR",
+    "generic_name": "Glimepiride (2mg) + Metformin (500mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "120.66"
+  },
+  {
+    "medicine_code": "DEMO-MED-0023",
+    "source_row_idx": 7503,
+    "name": "Istamet 50mg/500mg Tablet",
+    "generic_name": "Sitagliptin (50mg) + Metformin (500mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "322.57"
+  },
+  {
+    "medicine_code": "DEMO-MED-0024",
+    "source_row_idx": 7504,
+    "name": "Gemer 1 Tablet PR",
+    "generic_name": "Glimepiride (1mg) + Metformin (500mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "65.66"
+  },
+  {
+    "medicine_code": "DEMO-MED-0025",
+    "source_row_idx": 7505,
+    "name": "Oxra 10mg Tablet",
+    "generic_name": "Dapagliflozin (10mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "682.47"
+  },
+  {
+    "medicine_code": "DEMO-MED-0026",
+    "source_row_idx": 15000,
+    "name": "Almox 500 Capsule",
+    "generic_name": "Amoxycillin (500mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "61.28"
+  },
+  {
+    "medicine_code": "DEMO-MED-0027",
+    "source_row_idx": 15001,
+    "name": "Mox 500mg Capsule",
+    "generic_name": "Amoxycillin (500mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "91.94"
+  },
+  {
+    "medicine_code": "DEMO-MED-0028",
+    "source_row_idx": 15002,
+    "name": "Mega-CV 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "135.42"
+  },
+  {
+    "medicine_code": "DEMO-MED-0029",
+    "source_row_idx": 15003,
+    "name": "Novamox 500 Capsule",
+    "generic_name": "Amoxycillin (500mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "91.94"
+  },
+  {
+    "medicine_code": "DEMO-MED-0030",
+    "source_row_idx": 15004,
+    "name": "Zanocin 200 Tablet",
+    "generic_name": "Ofloxacin (200mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "63.32"
+  },
+  {
+    "medicine_code": "DEMO-MED-0031",
+    "source_row_idx": 15005,
+    "name": "Megapen Capsule",
+    "generic_name": "Ampicillin (250mg) + Cloxacillin (250mg)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "41.73"
+  },
+  {
+    "medicine_code": "DEMO-MED-0032",
+    "source_row_idx": 22500,
+    "name": "Mahacef-Plus Tablet",
+    "generic_name": "Cefixime (200mg) + Ofloxacin (200mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "126.22"
+  },
+  {
+    "medicine_code": "DEMO-MED-0033",
+    "source_row_idx": 22501,
+    "name": "Taxim-O Delicious Pineapple Dry Syrup",
+    "generic_name": "Cefixime (50mg/5ml)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "41.11"
+  },
+  {
+    "medicine_code": "DEMO-MED-0034",
+    "source_row_idx": 22502,
+    "name": "Cefolac 200 Tablet",
+    "generic_name": "Cefixime (200mg)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "86.83"
+  },
+  {
+    "medicine_code": "DEMO-MED-0035",
+    "source_row_idx": 22503,
+    "name": "Zifi CV 200 Tablet",
+    "generic_name": "Cefixime (200mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "FDC Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "215.05"
+  },
+  {
+    "medicine_code": "DEMO-MED-0036",
+    "source_row_idx": 22505,
+    "name": "Gudcef-CV 200 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "224.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0037",
+    "source_row_idx": 22506,
+    "name": "Cepodem XP 325 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "303.45"
+  },
+  {
+    "medicine_code": "DEMO-MED-0038",
+    "source_row_idx": 52501,
+    "name": "Lynx 500 Capsule",
+    "generic_name": "Lincomycin (500mg)",
+    "manufacturer": "Wallace Pharmaceuticals Pvt Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "118.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0039",
+    "source_row_idx": 52502,
+    "name": "Clarinova 250 Tablet",
+    "generic_name": "Clarithromycin (250mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "88.32"
+  },
+  {
+    "medicine_code": "DEMO-MED-0040",
+    "source_row_idx": 52504,
+    "name": "Azithral 250mg DT Tablet",
+    "generic_name": "Azithromycin (250mg)",
+    "manufacturer": "Alembic Pharmaceuticals Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "117.82"
+  },
+  {
+    "medicine_code": "DEMO-MED-0041",
+    "source_row_idx": 52505,
+    "name": "Azifast 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "71.33"
+  },
+  {
+    "medicine_code": "DEMO-MED-0042",
+    "source_row_idx": 52506,
+    "name": "Azee 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "71.33"
+  },
+  {
+    "medicine_code": "DEMO-MED-0043",
+    "source_row_idx": 52507,
+    "name": "Clindac A 1% Gel",
+    "generic_name": "Clindamycin (1% w/w)",
+    "manufacturer": "Galderma India Pvt Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "205.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0044",
+    "source_row_idx": 60000,
+    "name": "Lumerax 80 Tablet",
+    "generic_name": "Artemether (80mg) + Lumefantrine (480mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "131.95"
+  },
+  {
+    "medicine_code": "DEMO-MED-0045",
+    "source_row_idx": 60001,
+    "name": "Falcigo 120mg Injection",
+    "generic_name": "Artesunate (120mg)",
+    "manufacturer": "Zydus Cadila",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "363.45"
+  },
+  {
+    "medicine_code": "DEMO-MED-0046",
+    "source_row_idx": 60002,
+    "name": "Malirid-DS Tablet",
+    "generic_name": "Primaquine (15mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "29.85"
+  },
+  {
+    "medicine_code": "DEMO-MED-0047",
+    "source_row_idx": 60003,
+    "name": "Synriam 150/750mg Tablet",
+    "generic_name": "Arterolane (150mg) + Piperaquine (750mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "184.87"
+  },
+  {
+    "medicine_code": "DEMO-MED-0048",
+    "source_row_idx": 60005,
+    "name": "E Mal 150mg Injection",
+    "generic_name": "Arteether (150mg)",
+    "manufacturer": "Themis Medicare Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "355.72"
+  },
+  {
+    "medicine_code": "DEMO-MED-0049",
+    "source_row_idx": 60006,
+    "name": "Match 150mg Injection",
+    "generic_name": "Arteether (150mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "87.11"
+  },
+  {
+    "medicine_code": "DEMO-MED-0050",
+    "source_row_idx": 67500,
+    "name": "Clopivas 75 Tablet",
+    "generic_name": "Clopidogrel (75mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "71.91"
+  },
+  {
+    "medicine_code": "DEMO-MED-0051",
+    "source_row_idx": 67501,
+    "name": "Clavix-AS 75 Tablet",
+    "generic_name": "Aspirin (75mg) + Clopidogrel (75mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "54.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0052",
+    "source_row_idx": 67502,
+    "name": "Rosuva Gold 20 Capsule",
+    "generic_name": "Aspirin (75mg) + Rosuvastatin (20mg) + Clopidogrel (75mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "245.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0053",
+    "source_row_idx": 67503,
+    "name": "Clopivas AP 75 Tablet",
+    "generic_name": "Aspirin (75mg) + Clopidogrel (75mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "66.17"
+  },
+  {
+    "medicine_code": "DEMO-MED-0054",
+    "source_row_idx": 67504,
+    "name": "Rozagold 20 Capsule",
+    "generic_name": "Aspirin (75mg) + Rosuvastatin (20mg) + Clopidogrel (75mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "245.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0055",
+    "source_row_idx": 67505,
+    "name": "Deplatt A 150 Tablet",
+    "generic_name": "Aspirin (150mg) + Clopidogrel (75mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "63.62"
+  },
+  {
+    "medicine_code": "DEMO-MED-0056",
+    "source_row_idx": 75002,
+    "name": "Onabet-B Cream",
+    "generic_name": "Sertaconazole (2% w/w) + Beclometasone (0.025% w/w)",
+    "manufacturer": "Glenmark Pharmaceuticals Ltd",
+    "category": "Topical Dermatological Antifungals",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "191.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0057",
+    "source_row_idx": 75004,
+    "name": "Luliderm Cream",
+    "generic_name": "Luliconazole (1% w/w)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Topical Dermatological Antifungals",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "127.07"
+  },
+  {
+    "medicine_code": "DEMO-MED-0058",
+    "source_row_idx": 75005,
+    "name": "Keto-B Cream",
+    "generic_name": "Beclometasone (0.025% w/w) + Ketoconazole (2% w/w)",
+    "manufacturer": "Med Manor Organics Pvt Ltd",
+    "category": "Topical Dermatological Antifungals",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "95.20"
+  },
+  {
+    "medicine_code": "DEMO-MED-0059",
+    "source_row_idx": 75006,
+    "name": "Metaspray Nasal Spray",
+    "generic_name": "Mometasone (50mcg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Topical Dermatological Antifungals",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "305.46"
+  },
+  {
+    "medicine_code": "DEMO-MED-0060",
+    "source_row_idx": 75007,
+    "name": "Lulizol Cream",
+    "generic_name": "Luliconazole (1% w/w)",
+    "manufacturer": "KLM Laboratories Pvt Ltd",
+    "category": "Topical Dermatological Antifungals",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "126.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0061",
+    "source_row_idx": 75008,
+    "name": "Lulibrut Cream",
+    "generic_name": "Luliconazole (1% w/w)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Topical Dermatological Antifungals",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "135.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0062",
+    "source_row_idx": 82500,
+    "name": "Cyra-LS Tablet SR",
+    "generic_name": "Levosulpiride (75mg) + Rabeprazole (20mg)",
+    "manufacturer": "Systopic Laboratories Pvt Ltd",
+    "category": "Anti Ulcerants Acid Pump Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "91.80"
+  },
+  {
+    "medicine_code": "DEMO-MED-0063",
+    "source_row_idx": 82501,
+    "name": "Nexpro Fast 40 Tablet",
+    "generic_name": "Esomeprazole (40mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Anti Ulcerants Acid Pump Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "103.74"
+  },
+  {
+    "medicine_code": "DEMO-MED-0064",
+    "source_row_idx": 82502,
+    "name": "Nupenta Tablet",
+    "generic_name": "Pantoprazole (40mg)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Anti Ulcerants Acid Pump Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "38.80"
+  },
+  {
+    "medicine_code": "DEMO-MED-0065",
+    "source_row_idx": 82503,
+    "name": "Raciper 40 Tablet",
+    "generic_name": "Esomeprazole (40mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Anti Ulcerants Acid Pump Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "98.81"
+  },
+  {
+    "medicine_code": "DEMO-MED-0066",
+    "source_row_idx": 82504,
+    "name": "Neksium 40mg Tablet",
+    "generic_name": "Esomeprazole (40mg)",
+    "manufacturer": "Pfizer Ltd",
+    "category": "Anti Ulcerants Acid Pump Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "92.81"
+  },
+  {
+    "medicine_code": "DEMO-MED-0067",
+    "source_row_idx": 82505,
+    "name": "Razo-L Capsule SR",
+    "generic_name": "Levosulpiride (75mg) + Rabeprazole (20mg)",
+    "manufacturer": "Dr Reddy's Laboratories Ltd",
+    "category": "Anti Ulcerants Acid Pump Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "233.28"
+  },
+  {
+    "medicine_code": "DEMO-MED-0068",
+    "source_row_idx": 90000,
+    "name": "New Pantosec D SR Capsule",
+    "generic_name": "Domperidone (30mg) + Pantoprazole (40mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Gastroprokinetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "96.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0069",
+    "source_row_idx": 90001,
+    "name": "Ganaton Total Capsule SR",
+    "generic_name": "Pantoprazole (40mg) + Itopride (150mg)",
+    "manufacturer": "Abbott",
+    "category": "Gastroprokinetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "326.91"
+  },
+  {
+    "medicine_code": "DEMO-MED-0070",
+    "source_row_idx": 90002,
+    "name": "Rabekind-DSR Capsule",
+    "generic_name": "Domperidone (30mg) + Rabeprazole (20mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Gastroprokinetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "68.42"
+  },
+  {
+    "medicine_code": "DEMO-MED-0071",
+    "source_row_idx": 90003,
+    "name": "Nexpro L Capsule ER",
+    "generic_name": "Levosulpiride (75mg) + Esomeprazole (40mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Gastroprokinetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "221.08"
+  },
+  {
+    "medicine_code": "DEMO-MED-0072",
+    "source_row_idx": 90004,
+    "name": "Pantocid L Capsule SR",
+    "generic_name": "Levosulpiride (75mg) + Pantoprazole (40mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Gastroprokinetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "189.34"
+  },
+  {
+    "medicine_code": "DEMO-MED-0073",
+    "source_row_idx": 90005,
+    "name": "Pantakind-DSR Capsule",
+    "generic_name": "Domperidone (30mg) + Pantoprazole (40mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Gastroprokinetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "75.27"
+  },
+  {
+    "medicine_code": "DEMO-MED-0074",
+    "source_row_idx": 105000,
+    "name": "SSN 500 Tablet DR",
+    "generic_name": "Sulfasalazine (500mg)",
+    "manufacturer": "Rhumasafe Pharmaceutical",
+    "category": "Intestinal Anti Inflammatory Agents",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "53.55"
+  },
+  {
+    "medicine_code": "DEMO-MED-0075",
+    "source_row_idx": 105002,
+    "name": "Sulfazine Tablet",
+    "generic_name": "Sulfasalazine (500mg)",
+    "manufacturer": "Bioceutics Inc",
+    "category": "Intestinal Anti Inflammatory Agents",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "72.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0076",
+    "source_row_idx": 105003,
+    "name": "Sazo EN 1000mg Tablet",
+    "generic_name": "Sulfasalazine (1000mg)",
+    "manufacturer": "Wallace Pharmaceuticals Pvt Ltd",
+    "category": "Intestinal Anti Inflammatory Agents",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "153.42"
+  },
+  {
+    "medicine_code": "DEMO-MED-0077",
+    "source_row_idx": 105004,
+    "name": "Zemosal 500mg Tablet",
+    "generic_name": "Sulfasalazine (500mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Intestinal Anti Inflammatory Agents",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "46.75"
+  },
+  {
+    "medicine_code": "DEMO-MED-0078",
+    "source_row_idx": 105005,
+    "name": "Conisazz 500mg Tablet DR",
+    "generic_name": "Sulfasalazine (500mg)",
+    "manufacturer": "Novalab Healthcare Pvt Ltd",
+    "category": "Intestinal Anti Inflammatory Agents",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "37.06"
+  },
+  {
+    "medicine_code": "DEMO-MED-0079",
+    "source_row_idx": 105006,
+    "name": "Cozabal 750mg Tablet",
+    "generic_name": "Balsalazide (750mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Intestinal Anti Inflammatory Agents",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "76.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0080",
+    "source_row_idx": 105016,
+    "name": "Lopamide Tablet",
+    "generic_name": "Loperamide (2mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Motility Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "17.64"
+  },
+  {
+    "medicine_code": "DEMO-MED-0081",
+    "source_row_idx": 105017,
+    "name": "Eldoper 2mg Capsule",
+    "generic_name": "Loperamide (2mg)",
+    "manufacturer": "Micro Labs Ltd",
+    "category": "Motility Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "31.32"
+  },
+  {
+    "medicine_code": "DEMO-MED-0082",
+    "source_row_idx": 105018,
+    "name": "Imodium Capsule",
+    "generic_name": "Loperamide (2mg)",
+    "manufacturer": "Janssen Pharmaceuticals",
+    "category": "Motility Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "13.43"
+  },
+  {
+    "medicine_code": "DEMO-MED-0083",
+    "source_row_idx": 105019,
+    "name": "ROKO Capsule",
+    "generic_name": "Loperamide (2mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Motility Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "17.53"
+  },
+  {
+    "medicine_code": "DEMO-MED-0084",
+    "source_row_idx": 105020,
+    "name": "Ridol 2mg Tablet",
+    "generic_name": "Loperamide (2mg)",
+    "manufacturer": "Gufic Bioscience Ltd",
+    "category": "Motility Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "17.04"
+  },
+  {
+    "medicine_code": "DEMO-MED-0085",
+    "source_row_idx": 105021,
+    "name": "Lomofen Plus Tablet",
+    "generic_name": "Loperamide (2mg)",
+    "manufacturer": "RPG Life Sciences Ltd",
+    "category": "Motility Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "37.31"
+  },
+  {
+    "medicine_code": "DEMO-MED-0086",
+    "source_row_idx": 112500,
+    "name": "Durabolin 25 Injection",
+    "generic_name": "Nandrolone Decanoate (25mg)",
+    "manufacturer": "Organon (India) Ltd",
+    "category": "Anabolic Hormones Systemic",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "95.88"
+  },
+  {
+    "medicine_code": "DEMO-MED-0087",
+    "source_row_idx": 112501,
+    "name": "Metadec 25 Injection",
+    "generic_name": "Nandrolone Decanoate (25mg)",
+    "manufacturer": "Jagsonpal Pharmaceuticals Ltd",
+    "category": "Anabolic Hormones Systemic",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "166.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0088",
+    "source_row_idx": 112502,
+    "name": "Decatrolin 50mg Injection",
+    "generic_name": "Nandrolone Decanoate (50mg)",
+    "manufacturer": "Laborate Pharmaceuticals India Ltd",
+    "category": "Anabolic Hormones Systemic",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "191.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0089",
+    "source_row_idx": 112503,
+    "name": "DD 50 Injection",
+    "generic_name": "Nandrolone Decanoate (50mg)",
+    "manufacturer": "Akme Biotec",
+    "category": "Anabolic Hormones Systemic",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "109.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0090",
+    "source_row_idx": 112504,
+    "name": "Neurabol Capsule",
+    "generic_name": "Stanozolol (2mg)",
+    "manufacturer": "Zydus Cadila",
+    "category": "Anabolic Hormones Systemic",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "50.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0091",
+    "source_row_idx": 112505,
+    "name": "Deca Intabolin 50mg Injection",
+    "generic_name": "Nandrolone Decanoate (50mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Anabolic Hormones Systemic",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "220.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0092",
+    "source_row_idx": 112574,
+    "name": "Minirin Nasal Spray",
+    "generic_name": "Desmopressin (0.1mg/ml)",
+    "manufacturer": "Ferring Pharmaceuticals",
+    "category": "Antidiuretic Hormones",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "601.23"
+  },
+  {
+    "medicine_code": "DEMO-MED-0093",
+    "source_row_idx": 112575,
+    "name": "Minirin 0.1mg Tablet",
+    "generic_name": "Desmopressin (0.1mg)",
+    "manufacturer": "Ferring Pharmaceuticals",
+    "category": "Antidiuretic Hormones",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "460.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0094",
+    "source_row_idx": 112576,
+    "name": "Dpressin Nasal Spray",
+    "generic_name": "Desmopressin (0.1mg/ml)",
+    "manufacturer": "United Biotech Pvt Ltd",
+    "category": "Antidiuretic Hormones",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "958.37"
+  },
+  {
+    "medicine_code": "DEMO-MED-0095",
+    "source_row_idx": 112577,
+    "name": "Minirin 0.2mg Tablet",
+    "generic_name": "Desmopressin (0.2mg)",
+    "manufacturer": "Ferring Pharmaceuticals",
+    "category": "Antidiuretic Hormones",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "1300.73"
+  },
+  {
+    "medicine_code": "DEMO-MED-0096",
+    "source_row_idx": 112578,
+    "name": "Terlistat Injection",
+    "generic_name": "Terlipressin (1mg)",
+    "manufacturer": "Samarth Life Sciences Pvt Ltd",
+    "category": "Antidiuretic Hormones",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "1579.96"
+  },
+  {
+    "medicine_code": "DEMO-MED-0097",
+    "source_row_idx": 112579,
+    "name": "Minirin Melt 60mcg Tablet MD",
+    "generic_name": "Desmopressin (0.06mg)",
+    "manufacturer": "Ferring Pharmaceuticals",
+    "category": "Antidiuretic Hormones",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "411.97"
+  },
+  {
+    "medicine_code": "DEMO-MED-0098",
+    "source_row_idx": 120000,
+    "name": "Symbal 20 Tablet",
+    "generic_name": "Duloxetine (20mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Anti Depressants And Mood Stabilisers",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "83.34"
+  },
+  {
+    "medicine_code": "DEMO-MED-0099",
+    "source_row_idx": 120001,
+    "name": "Zosert 50 Tablet",
+    "generic_name": "Sertraline (50mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Anti Depressants And Mood Stabilisers",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "85.85"
+  },
+  {
+    "medicine_code": "DEMO-MED-0100",
+    "source_row_idx": 120002,
+    "name": "Feliz-S 10 Tablet",
+    "generic_name": "Escitalopram Oxalate (10mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Anti Depressants And Mood Stabilisers",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "75.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0101",
+    "source_row_idx": 120004,
+    "name": "Lithosun SR Tablet",
+    "generic_name": "Lithium carbonate (400mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Anti Depressants And Mood Stabilisers",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "44.62"
+  },
+  {
+    "medicine_code": "DEMO-MED-0102",
+    "source_row_idx": 120006,
+    "name": "Fludac 10 Capsule",
+    "generic_name": "Fluoxetine (10mg)",
+    "manufacturer": "Cadila Pharmaceuticals Ltd",
+    "category": "Anti Depressants And Mood Stabilisers",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "28.18"
+  },
+  {
+    "medicine_code": "DEMO-MED-0103",
+    "source_row_idx": 120009,
+    "name": "Tryptomer 10mg Tablet",
+    "generic_name": "Amitriptyline (10mg)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Anti Depressants And Mood Stabilisers",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "65.12"
+  },
+  {
+    "medicine_code": "DEMO-MED-0104",
+    "source_row_idx": 127500,
+    "name": "Diziron Tablet",
+    "generic_name": "Cinnarizine (25mg)",
+    "manufacturer": "Glenmark Pharmaceuticals Ltd",
+    "category": "Antivertigo Products",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "119.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0105",
+    "source_row_idx": 127501,
+    "name": "Zevert MD 16 Tablet",
+    "generic_name": "Betahistine (16mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Antivertigo Products",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "179.36"
+  },
+  {
+    "medicine_code": "DEMO-MED-0106",
+    "source_row_idx": 127502,
+    "name": "Migranex 10 Tablet",
+    "generic_name": "Flunarizine (10mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Antivertigo Products",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "44.93"
+  },
+  {
+    "medicine_code": "DEMO-MED-0107",
+    "source_row_idx": 127503,
+    "name": "Gemvert Tablet",
+    "generic_name": "Cinnarizine (20mg) + Dimenhydrinate (40mg)",
+    "manufacturer": "Dr Reddy's Laboratories Ltd",
+    "category": "Antivertigo Products",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "70.59"
+  },
+  {
+    "medicine_code": "DEMO-MED-0108",
+    "source_row_idx": 127504,
+    "name": "Vertigen Tablet",
+    "generic_name": "Cinnarizine (20mg) + Dimenhydrinate (40mg)",
+    "manufacturer": "Hetero Drugs Ltd",
+    "category": "Antivertigo Products",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "66.39"
+  },
+  {
+    "medicine_code": "DEMO-MED-0109",
+    "source_row_idx": 127505,
+    "name": "Vertizac Tablet",
+    "generic_name": "Cinnarizine (20mg) + Dimenhydrinate (40mg)",
+    "manufacturer": "Ajanta Pharma Ltd",
+    "category": "Antivertigo Products",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "125.37"
+  },
+  {
+    "medicine_code": "DEMO-MED-0110",
+    "source_row_idx": 135000,
+    "name": "Refresh Liquigel Eye Drop",
+    "generic_name": "Carboxymethylcellulose (1% w/v)",
+    "manufacturer": "Allergan India Pvt Ltd",
+    "category": "Artificial Tears And Ocular Lubricants",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "194.74"
+  },
+  {
+    "medicine_code": "DEMO-MED-0111",
+    "source_row_idx": 135001,
+    "name": "Optive Eye Drop",
+    "generic_name": "Carboxymethylcellulose (5mg/ml)",
+    "manufacturer": "Allergan India Pvt Ltd",
+    "category": "Artificial Tears And Ocular Lubricants",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "139.96"
+  },
+  {
+    "medicine_code": "DEMO-MED-0112",
+    "source_row_idx": 135002,
+    "name": "Tear Drops",
+    "generic_name": "Carboxymethylcellulose (5mg/ml)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Artificial Tears And Ocular Lubricants",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "142.56"
+  },
+  {
+    "medicine_code": "DEMO-MED-0113",
+    "source_row_idx": 135003,
+    "name": "Just Tears Eye Drop",
+    "generic_name": "Carboxymethylcellulose (0.5% w/v)",
+    "manufacturer": "Sunways India Pvt Ltd",
+    "category": "Artificial Tears And Ocular Lubricants",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "96.61"
+  },
+  {
+    "medicine_code": "DEMO-MED-0114",
+    "source_row_idx": 135004,
+    "name": "Systane Ultra Ophthalmic Solution",
+    "generic_name": "Polyethylene Glycol (0.4% w/v) + Propylene Glycol (0.3% w/v)",
+    "manufacturer": "Alcon Laboratories",
+    "category": "Artificial Tears And Ocular Lubricants",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "412.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0115",
+    "source_row_idx": 135005,
+    "name": "Flogel Eye Drop",
+    "generic_name": "Carboxymethylcellulose (1% w/v)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Artificial Tears And Ocular Lubricants",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "153.89"
+  },
+  {
+    "medicine_code": "DEMO-MED-0116",
+    "source_row_idx": 135038,
+    "name": "Diamox Tablet",
+    "generic_name": "Acetazolamide (250mg)",
+    "manufacturer": "Pfizer Ltd",
+    "category": "Miotics And Antiglaucoma Preparations",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "47.87"
+  },
+  {
+    "medicine_code": "DEMO-MED-0117",
+    "source_row_idx": 135039,
+    "name": "Combigan Ophthalmic Solution",
+    "generic_name": "Timolol (5mg) + Brimonidine (2mg)",
+    "manufacturer": "Allergan India Pvt Ltd",
+    "category": "Miotics And Antiglaucoma Preparations",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "395.07"
+  },
+  {
+    "medicine_code": "DEMO-MED-0118",
+    "source_row_idx": 135040,
+    "name": "Dorzox Eye Drop",
+    "generic_name": "Dorzolamide (2% w/v)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Miotics And Antiglaucoma Preparations",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "337.82"
+  },
+  {
+    "medicine_code": "DEMO-MED-0119",
+    "source_row_idx": 135041,
+    "name": "Iotim Eye Drop",
+    "generic_name": "Timolol (0.5% w/v)",
+    "manufacturer": "FDC Ltd",
+    "category": "Miotics And Antiglaucoma Preparations",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "51.51"
+  },
+  {
+    "medicine_code": "DEMO-MED-0120",
+    "source_row_idx": 135042,
+    "name": "Dorzox T Eye Drop",
+    "generic_name": "Dorzolamide (2% w/v) + Timolol (0.5% w/v)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Miotics And Antiglaucoma Preparations",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "414.39"
+  },
+  {
+    "medicine_code": "DEMO-MED-0121",
+    "source_row_idx": 135043,
+    "name": "Betagan 0.5% Liquifilm",
+    "generic_name": "Levobunolol (5mg)",
+    "manufacturer": "Allergan India Pvt Ltd",
+    "category": "Miotics And Antiglaucoma Preparations",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "138.87"
+  },
+  {
+    "medicine_code": "DEMO-MED-0122",
+    "source_row_idx": 142500,
+    "name": "Syntran 200 Capsule",
+    "generic_name": "Itraconazole (200mg)",
+    "manufacturer": "Glenmark Pharmaceuticals Ltd",
+    "category": "Ophthalmological Anti Infectives Medicines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "310.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0123",
+    "source_row_idx": 142501,
+    "name": "Neosporin H Ointment",
+    "generic_name": "Polymyxin B (5000units) + Neomycin (3400units) + Bacitracin (400units) + Hydrocortisone (10mg)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Ophthalmological Anti Infectives Medicines",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "50.23"
+  },
+  {
+    "medicine_code": "DEMO-MED-0124",
+    "source_row_idx": 142502,
+    "name": "Sporanox Capsule",
+    "generic_name": "Itraconazole (100mg)",
+    "manufacturer": "Janssen Pharmaceuticals",
+    "category": "Ophthalmological Anti Infectives Medicines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "276.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0125",
+    "source_row_idx": 142503,
+    "name": "Itrasys 100 Capsule",
+    "generic_name": "Itraconazole (100mg)",
+    "manufacturer": "Systopic Laboratories Pvt Ltd",
+    "category": "Ophthalmological Anti Infectives Medicines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "30.60"
+  },
+  {
+    "medicine_code": "DEMO-MED-0126",
+    "source_row_idx": 142504,
+    "name": "Itaspor 200 Capsule",
+    "generic_name": "Itraconazole (200mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Ophthalmological Anti Infectives Medicines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "142.80"
+  },
+  {
+    "medicine_code": "DEMO-MED-0127",
+    "source_row_idx": 142505,
+    "name": "Canditz 200 Capsule",
+    "generic_name": "Itraconazole (200mg)",
+    "manufacturer": "Glenmark Pharmaceuticals Ltd",
+    "category": "Ophthalmological Anti Infectives Medicines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "187.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0128",
+    "source_row_idx": 150000,
+    "name": "K-Trip Forte Tablet",
+    "generic_name": "Trypsin Chymotrypsin (100000AU)",
+    "manufacturer": "FDC Ltd",
+    "category": "Anti Inflammatory Enzymes",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "86.49"
+  },
+  {
+    "medicine_code": "DEMO-MED-0129",
+    "source_row_idx": 150001,
+    "name": "Lobak Tablet",
+    "generic_name": "Chlorzoxazone (250mg) + Diclofenac (50mg) + Paracetamol (325mg)",
+    "manufacturer": "Geno Pharmaceuticals Ltd",
+    "category": "Anti Inflammatory Enzymes",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "56.10"
+  },
+  {
+    "medicine_code": "DEMO-MED-0130",
+    "source_row_idx": 150002,
+    "name": "Zinase-DP Tablet",
+    "generic_name": "Diclofenac (50mg) + Paracetamol (325mg) + Serratiopeptidase (10mg)",
+    "manufacturer": "Rapross Pharmaceuticals Pvt Ltd",
+    "category": "Anti Inflammatory Enzymes",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "113.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0131",
+    "source_row_idx": 150004,
+    "name": "Enzictra Tablet",
+    "generic_name": "Bromelain (90mg) + Trypsin (48mg) + Rutoside (100mg)",
+    "manufacturer": "Alembic Pharmaceuticals Ltd",
+    "category": "Anti Inflammatory Enzymes",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "213.77"
+  },
+  {
+    "medicine_code": "DEMO-MED-0132",
+    "source_row_idx": 150005,
+    "name": "Flamar MX Tablet",
+    "generic_name": "Chlorzoxazone (250mg) + Diclofenac (50mg) + Paracetamol (325mg)",
+    "manufacturer": "Indoco Remedies Ltd",
+    "category": "Anti Inflammatory Enzymes",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "72.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0133",
+    "source_row_idx": 150006,
+    "name": "Sistal Forte Tablet",
+    "generic_name": "Trypsin Chymotrypsin (100000AU)",
+    "manufacturer": "BestoChem Formulations India Ltd",
+    "category": "Anti Inflammatory Enzymes",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "136.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0134",
+    "source_row_idx": 157500,
+    "name": "Etoshine MR Tablet",
+    "generic_name": "Etoricoxib (60mg) + Thiocolchicoside (4mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Anti Rheumatics Non Steroidal Systemic",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "195.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0135",
+    "source_row_idx": 157501,
+    "name": "Altraday Capsule SR",
+    "generic_name": "Aceclofenac (200mg) + Rabeprazole (20mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Anti Rheumatics Non Steroidal Systemic",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "95.20"
+  },
+  {
+    "medicine_code": "DEMO-MED-0136",
+    "source_row_idx": 157502,
+    "name": "Nimesulide 100mg Tablet",
+    "generic_name": "Nimesulide (100mg)",
+    "manufacturer": "Bhavishya Pharmaceuticals Pvt Ltd",
+    "category": "Anti Rheumatics Non Steroidal Systemic",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "20.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0137",
+    "source_row_idx": 157503,
+    "name": "Diclomol Tablet",
+    "generic_name": "Diclofenac (50mg) + Paracetamol (325mg)",
+    "manufacturer": "Win-Medicare Pvt Ltd",
+    "category": "Anti Rheumatics Non Steroidal Systemic",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "65.87"
+  },
+  {
+    "medicine_code": "DEMO-MED-0138",
+    "source_row_idx": 157504,
+    "name": "Naxdom 250 Tablet",
+    "generic_name": "Naproxen (250mg) + Domperidone (10mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Anti Rheumatics Non Steroidal Systemic",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "49.30"
+  },
+  {
+    "medicine_code": "DEMO-MED-0139",
+    "source_row_idx": 157505,
+    "name": "Indocap SR Capsule",
+    "generic_name": "Indomethacin (75mg)",
+    "manufacturer": "Jagsonpal Pharmaceuticals Ltd",
+    "category": "Anti Rheumatics Non Steroidal Systemic",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "97.75"
+  },
+  {
+    "medicine_code": "DEMO-MED-0140",
+    "source_row_idx": 172500,
+    "name": "Mucinac AB Tablet",
+    "generic_name": "Acebrophylline (100mg) + Acetylcysteine (600mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Antitussive Bronchodilator Expectorant",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "144.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0141",
+    "source_row_idx": 172501,
+    "name": "Broclear Tablet",
+    "generic_name": "Acebrophylline (100mg) + Acetylcysteine (600mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Antitussive Bronchodilator Expectorant",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "148.32"
+  },
+  {
+    "medicine_code": "DEMO-MED-0142",
+    "source_row_idx": 172502,
+    "name": "Rapitus Syrup Sugar Free",
+    "generic_name": "Levodropropizine (30mg/5ml)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Antitussive Bronchodilator Expectorant",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "76.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0143",
+    "source_row_idx": 172503,
+    "name": "Abiways Tablet",
+    "generic_name": "Acebrophylline (100mg) + Acetylcysteine (600mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Antitussive Bronchodilator Expectorant",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "123.05"
+  },
+  {
+    "medicine_code": "DEMO-MED-0144",
+    "source_row_idx": 172504,
+    "name": "Cofsils Cough Syrup",
+    "generic_name": "Diphenhydramine (14.08mg/5ml) + Ammonium Chloride (138mg/5ml) + Sodium Citrate (57.03mg/5ml)",
+    "manufacturer": "Cipla Health Ltd",
+    "category": "Antitussive Bronchodilator Expectorant",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "80.75"
+  },
+  {
+    "medicine_code": "DEMO-MED-0145",
+    "source_row_idx": 172505,
+    "name": "AB Phylline N Tablet",
+    "generic_name": "Acebrophylline (100mg) + Acetylcysteine (600mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Antitussive Bronchodilator Expectorant",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "148.32"
+  },
+  {
+    "medicine_code": "DEMO-MED-0146",
+    "source_row_idx": 180001,
+    "name": "Mucolite Syrup",
+    "generic_name": "Ambroxol (30mg/5ml)",
+    "manufacturer": "Dr Reddy's Laboratories Ltd",
+    "category": "Other Cough Cold Preparations",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "94.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0147",
+    "source_row_idx": 180002,
+    "name": "Bro-Zedex SF Syrup",
+    "generic_name": "Guaifenesin (50mg) + Terbutaline (1.25mg) + Bromhexine (4mg)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Other Cough Cold Preparations",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "106.04"
+  },
+  {
+    "medicine_code": "DEMO-MED-0148",
+    "source_row_idx": 180003,
+    "name": "Grilinctus-LS Syrup",
+    "generic_name": "Ambroxol (30mg/5ml) + Levosalbutamol (1mg/5ml) + Guaifenesin (50mg/5ml)",
+    "manufacturer": "Franco-Indian Pharmaceuticals Pvt Ltd",
+    "category": "Other Cough Cold Preparations",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "80.95"
+  },
+  {
+    "medicine_code": "DEMO-MED-0149",
+    "source_row_idx": 180004,
+    "name": "Asthakind Expectorant Sugar Free",
+    "generic_name": "Guaifenesin (50mg) + Terbutaline (1.25mg) + Bromhexine (2mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Other Cough Cold Preparations",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "45.13"
+  },
+  {
+    "medicine_code": "DEMO-MED-0150",
+    "source_row_idx": 180005,
+    "name": "Asthalin 4 Tablet",
+    "generic_name": "Salbutamol (4mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Other Cough Cold Preparations",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "5.13"
+  },
+  {
+    "medicine_code": "DEMO-MED-0151",
+    "source_row_idx": 180006,
+    "name": "Wikoryl DS Orange Syrup",
+    "generic_name": "Chlorpheniramine Maleate (2mg/5ml) + Phenylephrine (5mg/5ml) + Paracetamol (250mg/5ml) + Sodium Citrate (60mg/5ml)",
+    "manufacturer": "Alembic Pharmaceuticals Ltd",
+    "category": "Other Cough Cold Preparations",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "59.24"
+  },
+  {
+    "medicine_code": "DEMO-MED-0152",
+    "source_row_idx": 187500,
+    "name": "Histafree-M Tablet",
+    "generic_name": "Montelukast (10mg) + Fexofenadine (120mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Systemic Antihistamines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "116.87"
+  },
+  {
+    "medicine_code": "DEMO-MED-0153",
+    "source_row_idx": 187501,
+    "name": "Cetzine Tablet",
+    "generic_name": "Cetirizine (10mg)",
+    "manufacturer": "Dr Reddy's Laboratories Ltd",
+    "category": "Systemic Antihistamines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "15.61"
+  },
+  {
+    "medicine_code": "DEMO-MED-0154",
+    "source_row_idx": 187502,
+    "name": "Montemac-L Tablet",
+    "generic_name": "Levocetirizine (5mg) + Montelukast (10mg)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Systemic Antihistamines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "104.55"
+  },
+  {
+    "medicine_code": "DEMO-MED-0155",
+    "source_row_idx": 187503,
+    "name": "Lecope Tablet",
+    "generic_name": "Levocetirizine (5mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Systemic Antihistamines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "20.98"
+  },
+  {
+    "medicine_code": "DEMO-MED-0156",
+    "source_row_idx": 187505,
+    "name": "Relent Tablet",
+    "generic_name": "Cetirizine (5mg) + Ambroxol (60mg)",
+    "manufacturer": "Dr Reddy's Laboratories Ltd",
+    "category": "Systemic Antihistamines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "83.21"
+  },
+  {
+    "medicine_code": "DEMO-MED-0157",
+    "source_row_idx": 187507,
+    "name": "Telekast F Tablet",
+    "generic_name": "Montelukast (10mg) + Fexofenadine (120mg)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Systemic Antihistamines",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "156.99"
+  },
+  {
+    "medicine_code": "DEMO-MED-0158",
+    "source_row_idx": 6,
+    "name": "Huminsulin N 100IU/ml Injection",
+    "generic_name": "Insulin Isophane (100IU)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "416.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0159",
+    "source_row_idx": 7,
+    "name": "Insulatard HM 100IU/ml Penfill",
+    "generic_name": "Insulin Isophane (100IU/ml)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "271.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0160",
+    "source_row_idx": 8,
+    "name": "Lupisulin N 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.53"
+  },
+  {
+    "medicine_code": "DEMO-MED-0161",
+    "source_row_idx": 9,
+    "name": "Insugen-N 100IU/ml Refil Injection",
+    "generic_name": "Insulin Isophane (100IU)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "182.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0162",
+    "source_row_idx": 10,
+    "name": "Insugen-N 100IU/ml Injection",
+    "generic_name": "Insulin Isophane (100IU)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "364.96"
+  },
+  {
+    "medicine_code": "DEMO-MED-0163",
+    "source_row_idx": 11,
+    "name": "Lupisulin N 100IU/ml Injection",
+    "generic_name": "Insulin Isophane (100IU)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "185.98"
+  },
+  {
+    "medicine_code": "DEMO-MED-0164",
+    "source_row_idx": 12,
+    "name": "Insuman Basal 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Sanofi India Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "119.06"
+  },
+  {
+    "medicine_code": "DEMO-MED-0165",
+    "source_row_idx": 13,
+    "name": "Wosulin-N 40IU/ml Suspension for Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "131.47"
+  },
+  {
+    "medicine_code": "DEMO-MED-0166",
+    "source_row_idx": 15,
+    "name": "Iletin NPH 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "76.93"
+  },
+  {
+    "medicine_code": "DEMO-MED-0167",
+    "source_row_idx": 16,
+    "name": "Wosulin-N 100IU/ml Injection",
+    "generic_name": "Insulin Isophane (100IU)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "185.72"
+  },
+  {
+    "medicine_code": "DEMO-MED-0168",
+    "source_row_idx": 18,
+    "name": "Lentard 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "109.85"
+  },
+  {
+    "medicine_code": "DEMO-MED-0169",
+    "source_row_idx": 20,
+    "name": "Longact 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "USV Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "61.86"
+  },
+  {
+    "medicine_code": "DEMO-MED-0170",
+    "source_row_idx": 21,
+    "name": "Recosulin N 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Shreya Life Sciences Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "119.60"
+  },
+  {
+    "medicine_code": "DEMO-MED-0171",
+    "source_row_idx": 23,
+    "name": "Insulatard 100IU/ml Suspension for Injection",
+    "generic_name": "Insulin Isophane (100IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "331.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0172",
+    "source_row_idx": 24,
+    "name": "Insucare N 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "122.68"
+  },
+  {
+    "medicine_code": "DEMO-MED-0173",
+    "source_row_idx": 25,
+    "name": "Recosulin N 100IU Injection",
+    "generic_name": "Insulin Isophane (100IU)",
+    "manufacturer": "Shreya Life Sciences Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "284.28"
+  },
+  {
+    "medicine_code": "DEMO-MED-0174",
+    "source_row_idx": 26,
+    "name": "Human Zinulin 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "163.28"
+  },
+  {
+    "medicine_code": "DEMO-MED-0175",
+    "source_row_idx": 27,
+    "name": "Insulatard 100IU/ml Solution for Injection",
+    "generic_name": "Insulin Isophane (100IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "331.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0176",
+    "source_row_idx": 28,
+    "name": "Humanext N 40IU/ml Injection",
+    "generic_name": "Insulin Isophane (40IU)",
+    "manufacturer": "Cadila Pharmaceuticals Ltd",
+    "category": "Human Insulin Basal",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "129.41"
+  },
+  {
+    "medicine_code": "DEMO-MED-0177",
+    "source_row_idx": 37,
+    "name": "Insugen-R 100IU/ml Refil",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "182.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0178",
+    "source_row_idx": 38,
+    "name": "Lupisulin R 40IU/ml Solution for Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.53"
+  },
+  {
+    "medicine_code": "DEMO-MED-0179",
+    "source_row_idx": 39,
+    "name": "Actrapid 100IU/ml Solution for Injection",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "331.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0180",
+    "source_row_idx": 40,
+    "name": "Lupisulin R 100IU/ml Cartridge",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "224.32"
+  },
+  {
+    "medicine_code": "DEMO-MED-0181",
+    "source_row_idx": 41,
+    "name": "Wosulin-R 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.94"
+  },
+  {
+    "medicine_code": "DEMO-MED-0182",
+    "source_row_idx": 42,
+    "name": "Huminsulin R 100IU/ml Solution for Injection",
+    "generic_name": "Human insulin (100IU/ml)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "416.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0183",
+    "source_row_idx": 43,
+    "name": "Insugen-R 100IU/ml Solution for Injection",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "364.96"
+  },
+  {
+    "medicine_code": "DEMO-MED-0184",
+    "source_row_idx": 44,
+    "name": "Insulin (Nnd) 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "114.75"
+  },
+  {
+    "medicine_code": "DEMO-MED-0185",
+    "source_row_idx": 45,
+    "name": "Insuman Rapid 100IU/ml Solution for Injection",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Sanofi India Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "257.94"
+  },
+  {
+    "medicine_code": "DEMO-MED-0186",
+    "source_row_idx": 46,
+    "name": "Humarap 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Cadila Pharmaceuticals Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "125.58"
+  },
+  {
+    "medicine_code": "DEMO-MED-0187",
+    "source_row_idx": 47,
+    "name": "Insuman Rapid 40IU/ml Solution for Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Sanofi India Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "125.05"
+  },
+  {
+    "medicine_code": "DEMO-MED-0188",
+    "source_row_idx": 48,
+    "name": "Human Monotard 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "123.23"
+  },
+  {
+    "medicine_code": "DEMO-MED-0189",
+    "source_row_idx": 49,
+    "name": "Equisulin R Injection",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Koye Pharmaceuticals Pvt ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "852.21"
+  },
+  {
+    "medicine_code": "DEMO-MED-0190",
+    "source_row_idx": 50,
+    "name": "Wosulin-R 100IU/ml Injection",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "204.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0191",
+    "source_row_idx": 51,
+    "name": "Human Insunorm 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Glenmark Pharmaceuticals Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "105.71"
+  },
+  {
+    "medicine_code": "DEMO-MED-0192",
+    "source_row_idx": 52,
+    "name": "Equisulin R 40IU Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Koye Pharmaceuticals Pvt ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "126.73"
+  },
+  {
+    "medicine_code": "DEMO-MED-0193",
+    "source_row_idx": 53,
+    "name": "Consegna-R Injection",
+    "generic_name": "Human insulin (200IU)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "307.70"
+  },
+  {
+    "medicine_code": "DEMO-MED-0194",
+    "source_row_idx": 54,
+    "name": "Wosulin-R DispoPen",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "277.95"
+  },
+  {
+    "medicine_code": "DEMO-MED-0195",
+    "source_row_idx": 55,
+    "name": "New Wosulin R 100IU/ml Injection 3ml Each",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "450.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0196",
+    "source_row_idx": 56,
+    "name": "New Wosulin R Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "131.47"
+  },
+  {
+    "medicine_code": "DEMO-MED-0197",
+    "source_row_idx": 57,
+    "name": "Insucare R 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "126.99"
+  },
+  {
+    "medicine_code": "DEMO-MED-0198",
+    "source_row_idx": 58,
+    "name": "Recosulin R 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Shreya Life Sciences Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "125.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0199",
+    "source_row_idx": 59,
+    "name": "Human Monotard 100IU/ml Injection",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "348.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0200",
+    "source_row_idx": 60,
+    "name": "Human Fastact 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "USV Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "121.91"
+  },
+  {
+    "medicine_code": "DEMO-MED-0201",
+    "source_row_idx": 61,
+    "name": "Human Rapidica 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "Abbott",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "157.57"
+  },
+  {
+    "medicine_code": "DEMO-MED-0202",
+    "source_row_idx": 62,
+    "name": "Humaject R 100IU/ml Injection",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "1160.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0203",
+    "source_row_idx": 63,
+    "name": "Humaject 100IU/ml Injection",
+    "generic_name": "Human insulin (100IU)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "1160.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0204",
+    "source_row_idx": 64,
+    "name": "Human Interact 40IU/ml Injection",
+    "generic_name": "Human insulin (40IU)",
+    "manufacturer": "USV Ltd",
+    "category": "Human Insulin Rapid",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "134.30"
+  },
+  {
+    "medicine_code": "DEMO-MED-0205",
+    "source_row_idx": 72,
+    "name": "Novorapid 100IU/ml Solution for Injection",
+    "generic_name": "Insulin Aspart (100IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "598.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0206",
+    "source_row_idx": 73,
+    "name": "Ryzodeg 100IU/ml Flextouch",
+    "generic_name": "Insulin Degludec (2.56mg) + Insulin Aspart (1.05mg)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "1122.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0207",
+    "source_row_idx": 74,
+    "name": "Human Mixtard 50 Injection 40IU/ml",
+    "generic_name": "Insulin Isophane/NPH (50%) + Human Insulin/Soluble Insulin (50%)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "169.70"
+  },
+  {
+    "medicine_code": "DEMO-MED-0208",
+    "source_row_idx": 75,
+    "name": "Humalog Mix 25 100IU/ml Cartridge",
+    "generic_name": "Insulin Lispro (25%) + Insulin Lispro Protamine (75%)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "633.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0209",
+    "source_row_idx": 76,
+    "name": "Novomix 30 Flexpen 100IU/ml",
+    "generic_name": "Insulin Aspart (30%) + Insulin Aspart Protamine (70%)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "739.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0210",
+    "source_row_idx": 77,
+    "name": "Insugen 30/70 100IU Refil Cartridge",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "200.29"
+  },
+  {
+    "medicine_code": "DEMO-MED-0211",
+    "source_row_idx": 78,
+    "name": "Insugen 30/70 Injection 100IU/ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "401.09"
+  },
+  {
+    "medicine_code": "DEMO-MED-0212",
+    "source_row_idx": 79,
+    "name": "Fiasp 100IU/ml Penfill",
+    "generic_name": "Insulin Aspart (100IU/ml)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "520.33"
+  },
+  {
+    "medicine_code": "DEMO-MED-0213",
+    "source_row_idx": 81,
+    "name": "Eglucent Mix 25 100IU/ml Suspension for Injection",
+    "generic_name": "Insulin Lispro (25%) + Insulin Lispro Protamine (75%)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "633.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0214",
+    "source_row_idx": 82,
+    "name": "Insuman Comb 25 Injection",
+    "generic_name": "Insulin Isophane/NPH (75%) + Human Insulin/Soluble Insulin (25%)",
+    "manufacturer": "Sanofi India Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "257.94"
+  },
+  {
+    "medicine_code": "DEMO-MED-0215",
+    "source_row_idx": 83,
+    "name": "Lupisulin M 30 Solution for Injection 40IU/ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.53"
+  },
+  {
+    "medicine_code": "DEMO-MED-0216",
+    "source_row_idx": 84,
+    "name": "Mixtard 50 HM 100IU/ml Penfill",
+    "generic_name": "Insulin Isophane/NPH (50%) + Human Insulin/Soluble Insulin (50%)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "271.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0217",
+    "source_row_idx": 86,
+    "name": "Wosulin 30/70 Injection",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "245.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0218",
+    "source_row_idx": 87,
+    "name": "Novorapid 100IU Injection",
+    "generic_name": "Insulin Aspart (100IU)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "1793.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0219",
+    "source_row_idx": 88,
+    "name": "Huminsulin 30/70 Solution for Injection 40IU/ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.45"
+  },
+  {
+    "medicine_code": "DEMO-MED-0220",
+    "source_row_idx": 89,
+    "name": "Lupisulin M 30 Injection 100IU/ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "224.32"
+  },
+  {
+    "medicine_code": "DEMO-MED-0221",
+    "source_row_idx": 90,
+    "name": "Mixtard 30 Suspension for Injection 100IU/ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "440.30"
+  },
+  {
+    "medicine_code": "DEMO-MED-0222",
+    "source_row_idx": 91,
+    "name": "Insugen 50/50 Injection 100IU/ml",
+    "generic_name": "Insulin Isophane/NPH (50%) + Human Insulin/Soluble Insulin (50%)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "182.24"
+  },
+  {
+    "medicine_code": "DEMO-MED-0223",
+    "source_row_idx": 92,
+    "name": "Humalog Mix 50 100IU/ml Cartridge",
+    "generic_name": "Insulin Lispro (50%) + Insulin Lispro Protamine (50%)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "633.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0224",
+    "source_row_idx": 93,
+    "name": "Insugen 30/70 Solution for Injection 40IU/ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Biocon",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "133.36"
+  },
+  {
+    "medicine_code": "DEMO-MED-0225",
+    "source_row_idx": 94,
+    "name": "Novomix 50 100IU/ml Penfill",
+    "generic_name": "Insulin Aspart (50%) + Insulin Aspart Protamine (50%)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "620.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0226",
+    "source_row_idx": 95,
+    "name": "Huminsulin 30/70 Suspension for Injection 100IU/ml",
+    "generic_name": "Insulin Isophane/NPH (70%) + Human Insulin/Soluble Insulin (30%)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "416.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0227",
+    "source_row_idx": 96,
+    "name": "Fiasp FlexTouch",
+    "generic_name": "Insulin Aspart (100IU/ml)",
+    "manufacturer": "Novo Nordisk India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "642.60"
+  },
+  {
+    "medicine_code": "DEMO-MED-0228",
+    "source_row_idx": 98,
+    "name": "Insuman Comb 50 100IU Cartridge 3 ml",
+    "generic_name": "Insulin Isophane/NPH (50%) + Human Insulin/Soluble Insulin (50%)",
+    "manufacturer": "Sanofi India Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "1289.71"
+  },
+  {
+    "medicine_code": "DEMO-MED-0229",
+    "source_row_idx": 99,
+    "name": "Humalog Mix 25 Kwikpen 100IU/ml",
+    "generic_name": "Insulin Lispro (25%) + Insulin Lispro Protamine (75%)",
+    "manufacturer": "Eli Lilly and Company India Pvt Ltd",
+    "category": "Human Insulins And Analogues",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "795.60"
+  },
+  {
+    "medicine_code": "DEMO-MED-0230",
+    "source_row_idx": 7506,
+    "name": "Glyciphage SR 500mg Tablet",
+    "generic_name": "Metformin (500mg)",
+    "manufacturer": "Franco-Indian Pharmaceuticals Pvt Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "18.02"
+  },
+  {
+    "medicine_code": "DEMO-MED-0231",
+    "source_row_idx": 7507,
+    "name": "Remo Tablet",
+    "generic_name": "Remogliflozin Etabonate (100mg)",
+    "manufacturer": "Glenmark Pharmaceuticals Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "111.35"
+  },
+  {
+    "medicine_code": "DEMO-MED-0232",
+    "source_row_idx": 7508,
+    "name": "Trajenta 5mg Tablet",
+    "generic_name": "Linagliptin (5mg)",
+    "manufacturer": "Boehringer Ingelheim",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "416.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0233",
+    "source_row_idx": 7509,
+    "name": "Galvus Met 50mg/500mg Tablet",
+    "generic_name": "Metformin (500mg) + Vildagliptin (50mg)",
+    "manufacturer": "Novartis India Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "255.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0234",
+    "source_row_idx": 7510,
+    "name": "Jardiance 25mg Tablet",
+    "generic_name": "Empagliflozin (25mg)",
+    "manufacturer": "Boehringer Ingelheim",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "528.70"
+  },
+  {
+    "medicine_code": "DEMO-MED-0235",
+    "source_row_idx": 7511,
+    "name": "Janumet 50mg/1000mg Tablet",
+    "generic_name": "Sitagliptin (50mg) + Metformin (1000mg)",
+    "manufacturer": "MSD Pharmaceuticals Pvt Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "331.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0236",
+    "source_row_idx": 7512,
+    "name": "Dynaglipt Tablet",
+    "generic_name": "Teneligliptin (20mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "60.77"
+  },
+  {
+    "medicine_code": "DEMO-MED-0237",
+    "source_row_idx": 7513,
+    "name": "Amaryl 1mg Tablet",
+    "generic_name": "Glimepiride (1mg)",
+    "manufacturer": "Sanofi India Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "102.14"
+  },
+  {
+    "medicine_code": "DEMO-MED-0238",
+    "source_row_idx": 7514,
+    "name": "Ondero 5mg Tablet",
+    "generic_name": "Linagliptin (5mg)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "416.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0239",
+    "source_row_idx": 7515,
+    "name": "Jalra 50mg Tablet",
+    "generic_name": "Vildagliptin (50mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "255.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0240",
+    "source_row_idx": 7516,
+    "name": "Glycomet Trio 2 Tablet SR",
+    "generic_name": "Glimepiride (2mg) + Metformin (500mg) + Voglibose (0.2mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "158.52"
+  },
+  {
+    "medicine_code": "DEMO-MED-0241",
+    "source_row_idx": 7517,
+    "name": "Diamicron XR 60 Tablet",
+    "generic_name": "Gliclazide (60mg)",
+    "manufacturer": "Serdia Pharmaceuticals India Pvt Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "160.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0242",
+    "source_row_idx": 7518,
+    "name": "Forxiga 10mg Tablet",
+    "generic_name": "Dapagliflozin (10mg)",
+    "manufacturer": "AstraZeneca",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "682.47"
+  },
+  {
+    "medicine_code": "DEMO-MED-0243",
+    "source_row_idx": 7519,
+    "name": "Glimestar-M 1 Tablet PR",
+    "generic_name": "Glimepiride (1mg) + Metformin (500mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "50.86"
+  },
+  {
+    "medicine_code": "DEMO-MED-0244",
+    "source_row_idx": 7520,
+    "name": "Dynaglipt-M Tablet SR",
+    "generic_name": "Metformin (500mg) + Teneligliptin (20mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "88.82"
+  },
+  {
+    "medicine_code": "DEMO-MED-0245",
+    "source_row_idx": 7521,
+    "name": "Sgltr Tablet",
+    "generic_name": "Remogliflozin Etabonate (100mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "107.10"
+  },
+  {
+    "medicine_code": "DEMO-MED-0246",
+    "source_row_idx": 7522,
+    "name": "Glycomet 1gm Tablet SR",
+    "generic_name": "Metformin (1000mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "51.98"
+  },
+  {
+    "medicine_code": "DEMO-MED-0247",
+    "source_row_idx": 7523,
+    "name": "Gemer 2 Tablet PR",
+    "generic_name": "Glimepiride (2mg) + Metformin (500mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "96.05"
+  },
+  {
+    "medicine_code": "DEMO-MED-0248",
+    "source_row_idx": 7524,
+    "name": "Glycomet Tablet",
+    "generic_name": "Metformin (500mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "14.28"
+  },
+  {
+    "medicine_code": "DEMO-MED-0249",
+    "source_row_idx": 7525,
+    "name": "Amaryl M 1mg Tablet PR",
+    "generic_name": "Glimepiride (1mg) + Metformin (500mg)",
+    "manufacturer": "Sanofi India Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "134.05"
+  },
+  {
+    "medicine_code": "DEMO-MED-0250",
+    "source_row_idx": 7526,
+    "name": "Galvus 50mg Tablet",
+    "generic_name": "Vildagliptin (50mg)",
+    "manufacturer": "Novartis India Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "254.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0251",
+    "source_row_idx": 7527,
+    "name": "Glizid-M Tablet",
+    "generic_name": "Gliclazide (80mg) + Metformin (500mg)",
+    "manufacturer": "Panacea Biotec Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "118.66"
+  },
+  {
+    "medicine_code": "DEMO-MED-0252",
+    "source_row_idx": 7528,
+    "name": "Glynase-MF Tablet",
+    "generic_name": "Glipizide (5mg) + Metformin (500mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "14.32"
+  },
+  {
+    "medicine_code": "DEMO-MED-0253",
+    "source_row_idx": 7529,
+    "name": "Jalra-M 50mg/500mg Tablet",
+    "generic_name": "Metformin (500mg) + Vildagliptin (50mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "234.92"
+  },
+  {
+    "medicine_code": "DEMO-MED-0254",
+    "source_row_idx": 7530,
+    "name": "Sulisent 100mg Tablet",
+    "generic_name": "Canagliflozin (100mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "466.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0255",
+    "source_row_idx": 7531,
+    "name": "Gluconorm SR 500mg Tablet",
+    "generic_name": "Metformin (500mg)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "26.77"
+  },
+  {
+    "medicine_code": "DEMO-MED-0256",
+    "source_row_idx": 7532,
+    "name": "Glykind-M Tablet",
+    "generic_name": "Gliclazide (80mg) + Metformin (500mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "62.74"
+  },
+  {
+    "medicine_code": "DEMO-MED-0257",
+    "source_row_idx": 7533,
+    "name": "Januvia 100mg Tablet",
+    "generic_name": "Sitagliptin (100mg)",
+    "manufacturer": "MSD Pharmaceuticals Pvt Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "267.75"
+  },
+  {
+    "medicine_code": "DEMO-MED-0258",
+    "source_row_idx": 7534,
+    "name": "Gluconorm G2 Tablet PR",
+    "generic_name": "Glimepiride (2mg) + Metformin (500mg)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "184.53"
+  },
+  {
+    "medicine_code": "DEMO-MED-0259",
+    "source_row_idx": 7535,
+    "name": "Gibtulio 25mg Tablet",
+    "generic_name": "Empagliflozin (25mg)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "528.70"
+  },
+  {
+    "medicine_code": "DEMO-MED-0260",
+    "source_row_idx": 7536,
+    "name": "Glycomet-GP 2 Forte Tablet SR",
+    "generic_name": "Glimepiride (2mg) + Metformin (1000mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "84.78"
+  },
+  {
+    "medicine_code": "DEMO-MED-0261",
+    "source_row_idx": 7537,
+    "name": "Tenlimac Tablet",
+    "generic_name": "Teneligliptin (20mg)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "58.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0262",
+    "source_row_idx": 7538,
+    "name": "Janumet 50 mg/500 mg Tablet",
+    "generic_name": "Sitagliptin (50mg) + Metformin (500mg)",
+    "manufacturer": "MSD Pharmaceuticals Pvt Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "323.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0263",
+    "source_row_idx": 7539,
+    "name": "Nefrosave Tablet",
+    "generic_name": "Taurine (500mg) + Acetylcysteine (150mg)",
+    "manufacturer": "Fourrts India Laboratories Pvt Ltd",
+    "category": "Oral Antidiabetics",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "156.02"
+  },
+  {
+    "medicine_code": "DEMO-MED-0264",
+    "source_row_idx": 15006,
+    "name": "Zenflox 200 Tablet",
+    "generic_name": "Ofloxacin (200mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "45.52"
+  },
+  {
+    "medicine_code": "DEMO-MED-0265",
+    "source_row_idx": 15007,
+    "name": "Ampoxin 500 Capsule",
+    "generic_name": "Ampicillin (250mg) + Cloxacillin (250mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "62.60"
+  },
+  {
+    "medicine_code": "DEMO-MED-0266",
+    "source_row_idx": 15008,
+    "name": "Mox CV 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "170.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0267",
+    "source_row_idx": 15009,
+    "name": "Augmentin Duo Oral Suspension",
+    "generic_name": "Amoxycillin (200mg) + Clavulanic Acid (28.5mg)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "51.41"
+  },
+  {
+    "medicine_code": "DEMO-MED-0268",
+    "source_row_idx": 15010,
+    "name": "Clavam Dry Syrup",
+    "generic_name": "Amoxycillin (125mg) + Clavulanic Acid (31.25mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "51.22"
+  },
+  {
+    "medicine_code": "DEMO-MED-0269",
+    "source_row_idx": 15011,
+    "name": "Moxikind-CV 375 Tablet",
+    "generic_name": "Amoxycillin (250mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "127.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0270",
+    "source_row_idx": 15012,
+    "name": "Augmentin 1.2gm Injection",
+    "generic_name": "Amoxycillin (1000mg) + Clavulanic Acid (200mg)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "116.99"
+  },
+  {
+    "medicine_code": "DEMO-MED-0271",
+    "source_row_idx": 15013,
+    "name": "Ampilox Capsule",
+    "generic_name": "Ampicillin (250mg) + Dicloxacillin (250mg)",
+    "manufacturer": "Biochem Pharmaceutical Industries",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "70.89"
+  },
+  {
+    "medicine_code": "DEMO-MED-0272",
+    "source_row_idx": 15014,
+    "name": "Oflomac 200 Tablet",
+    "generic_name": "Ofloxacin (200mg)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "56.78"
+  },
+  {
+    "medicine_code": "DEMO-MED-0273",
+    "source_row_idx": 15015,
+    "name": "Almox 250 Capsule",
+    "generic_name": "Amoxycillin (250mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "20.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0274",
+    "source_row_idx": 15016,
+    "name": "Augmentin 1000 Duo Tablet",
+    "generic_name": "Amoxycillin (875mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "422.92"
+  },
+  {
+    "medicine_code": "DEMO-MED-0275",
+    "source_row_idx": 15017,
+    "name": "Alkem Amoxicillin 250mg Capsule",
+    "generic_name": "Amoxycillin (250mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "88.45"
+  },
+  {
+    "medicine_code": "DEMO-MED-0276",
+    "source_row_idx": 15018,
+    "name": "Sensiclav 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "128.76"
+  },
+  {
+    "medicine_code": "DEMO-MED-0277",
+    "source_row_idx": 15019,
+    "name": "Augmentin 375 Tablet",
+    "generic_name": "Amoxycillin (250mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "194.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0278",
+    "source_row_idx": 15020,
+    "name": "Bactoclav 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Micro Labs Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "167.36"
+  },
+  {
+    "medicine_code": "DEMO-MED-0279",
+    "source_row_idx": 15021,
+    "name": "Mox 250mg Capsule",
+    "generic_name": "Amoxycillin (250mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "31.37"
+  },
+  {
+    "medicine_code": "DEMO-MED-0280",
+    "source_row_idx": 15022,
+    "name": "Moxiforce-CV 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "130.68"
+  },
+  {
+    "medicine_code": "DEMO-MED-0281",
+    "source_row_idx": 15023,
+    "name": "Augmentin DDS Suspension",
+    "generic_name": "Amoxycillin (400mg/5ml) + Clavulanic Acid (57mg/5ml)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "121.59"
+  },
+  {
+    "medicine_code": "DEMO-MED-0282",
+    "source_row_idx": 15024,
+    "name": "Clavam 375 Tablet",
+    "generic_name": "Amoxycillin (250mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "161.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0283",
+    "source_row_idx": 15025,
+    "name": "Indclav 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Indchemie Health Specialities Pvt Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "167.96"
+  },
+  {
+    "medicine_code": "DEMO-MED-0284",
+    "source_row_idx": 15026,
+    "name": "Zenflox Eye/Ear Drop",
+    "generic_name": "Ofloxacin (0.3% w/v)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "39.93"
+  },
+  {
+    "medicine_code": "DEMO-MED-0285",
+    "source_row_idx": 15027,
+    "name": "Moxikind-CV Dry Syrup",
+    "generic_name": "Amoxycillin (200mg) + Clavulanic Acid (28.5mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "48.09"
+  },
+  {
+    "medicine_code": "DEMO-MED-0286",
+    "source_row_idx": 15028,
+    "name": "Novaclav 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "100.41"
+  },
+  {
+    "medicine_code": "DEMO-MED-0287",
+    "source_row_idx": 15029,
+    "name": "Amoxycillin 500mg Capsule",
+    "generic_name": "Amoxycillin (500mg)",
+    "manufacturer": "Jagsonpal Pharmaceuticals Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "27.12"
+  },
+  {
+    "medicine_code": "DEMO-MED-0288",
+    "source_row_idx": 15030,
+    "name": "Novamox CV 625mg Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "167.33"
+  },
+  {
+    "medicine_code": "DEMO-MED-0289",
+    "source_row_idx": 15031,
+    "name": "Almox-CV 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Cachet Pharmaceuticals Pvt Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "97.21"
+  },
+  {
+    "medicine_code": "DEMO-MED-0290",
+    "source_row_idx": 15032,
+    "name": "Oflox Eye/Ear Drop",
+    "generic_name": "Ofloxacin (0.3% w/v)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "36.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0291",
+    "source_row_idx": 15033,
+    "name": "Nodimox Plus 500 Capsule",
+    "generic_name": "Amoxycillin (250mg) + Cloxacillin (250mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "39.10"
+  },
+  {
+    "medicine_code": "DEMO-MED-0292",
+    "source_row_idx": 15034,
+    "name": "Augmentin 625 Duo Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "170.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0293",
+    "source_row_idx": 15035,
+    "name": "Clavam 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "170.47"
+  },
+  {
+    "medicine_code": "DEMO-MED-0294",
+    "source_row_idx": 15036,
+    "name": "Moxikind-CV 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "130.68"
+  },
+  {
+    "medicine_code": "DEMO-MED-0295",
+    "source_row_idx": 15037,
+    "name": "Amoxyclav 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Abbott",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "96.26"
+  },
+  {
+    "medicine_code": "DEMO-MED-0296",
+    "source_row_idx": 15038,
+    "name": "Moxclav 625 Tablet",
+    "generic_name": "Amoxycillin (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "170.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0297",
+    "source_row_idx": 15039,
+    "name": "Oflox 200 Tablet",
+    "generic_name": "Ofloxacin (200mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Broad Spectrum Penicillins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "62.22"
+  },
+  {
+    "medicine_code": "DEMO-MED-0298",
+    "source_row_idx": 22507,
+    "name": "Taxim OF Tablet",
+    "generic_name": "Cefixime (200mg) + Ofloxacin (200mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "116.87"
+  },
+  {
+    "medicine_code": "DEMO-MED-0299",
+    "source_row_idx": 22508,
+    "name": "Sporidex 500 Capsule",
+    "generic_name": "Cefalexin (500mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "150.87"
+  },
+  {
+    "medicine_code": "DEMO-MED-0300",
+    "source_row_idx": 22509,
+    "name": "Monocef-O CV 200/125 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "229.07"
+  },
+  {
+    "medicine_code": "DEMO-MED-0301",
+    "source_row_idx": 22510,
+    "name": "Ceftas 200 Tablet",
+    "generic_name": "Cefixime (200mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "70.86"
+  },
+  {
+    "medicine_code": "DEMO-MED-0302",
+    "source_row_idx": 22511,
+    "name": "Zocef-CV 500 Tablet",
+    "generic_name": "Cefuroxime (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "441.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0303",
+    "source_row_idx": 22512,
+    "name": "Cefakind-CV 500 Tablet",
+    "generic_name": "Cefuroxime (500mg) + Clavulanic Acid (125mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "336.60"
+  },
+  {
+    "medicine_code": "DEMO-MED-0304",
+    "source_row_idx": 22513,
+    "name": "Ceftum 250mg Tablet",
+    "generic_name": "Cefuroxime (250mg)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "196.43"
+  },
+  {
+    "medicine_code": "DEMO-MED-0305",
+    "source_row_idx": 22514,
+    "name": "Cetil 500 Tablet",
+    "generic_name": "Cefuroxime (500mg)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "764.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0306",
+    "source_row_idx": 22515,
+    "name": "Phexin 500mg Capsule",
+    "generic_name": "Cefalexin (500mg)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "167.11"
+  },
+  {
+    "medicine_code": "DEMO-MED-0307",
+    "source_row_idx": 22516,
+    "name": "Magnex Forte 1.5gm Injection",
+    "generic_name": "Cefoperazone (1000mg) + Sulbactam (500mg)",
+    "manufacturer": "Pfizer Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "619.70"
+  },
+  {
+    "medicine_code": "DEMO-MED-0308",
+    "source_row_idx": 22517,
+    "name": "Taxim 1gm Injection",
+    "generic_name": "Cefotaxime (1gm)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "31.95"
+  },
+  {
+    "medicine_code": "DEMO-MED-0309",
+    "source_row_idx": 22518,
+    "name": "Macpod 200 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "130.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0310",
+    "source_row_idx": 22519,
+    "name": "Doxcef 200 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "118.62"
+  },
+  {
+    "medicine_code": "DEMO-MED-0311",
+    "source_row_idx": 22520,
+    "name": "Zedocef 200 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "130.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0312",
+    "source_row_idx": 22521,
+    "name": "Droxyl 500 Tablet",
+    "generic_name": "Cefadroxil (500mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "37.53"
+  },
+  {
+    "medicine_code": "DEMO-MED-0313",
+    "source_row_idx": 22522,
+    "name": "Swich 200 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "156.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0314",
+    "source_row_idx": 22523,
+    "name": "Pulmocef 500 Tablet",
+    "generic_name": "Cefuroxime (500mg)",
+    "manufacturer": "Micro Labs Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "340.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0315",
+    "source_row_idx": 22524,
+    "name": "Zostum-O 200mg Tablet",
+    "generic_name": "Cefditoren (200mg)",
+    "manufacturer": "Zuventus Healthcare Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "225.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0316",
+    "source_row_idx": 22525,
+    "name": "Cefakind 250 Tablet",
+    "generic_name": "Cefuroxime (250mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "147.08"
+  },
+  {
+    "medicine_code": "DEMO-MED-0317",
+    "source_row_idx": 22526,
+    "name": "Biotax 1gm Injection",
+    "generic_name": "Cefotaxime (1gm)",
+    "manufacturer": "Biochem Pharmaceutical Industries",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "31.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0318",
+    "source_row_idx": 22527,
+    "name": "Taxim-O 200 Tablet",
+    "generic_name": "Cefixime (200mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "91.08"
+  },
+  {
+    "medicine_code": "DEMO-MED-0319",
+    "source_row_idx": 22528,
+    "name": "Monocef-O 200 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "131.54"
+  },
+  {
+    "medicine_code": "DEMO-MED-0320",
+    "source_row_idx": 22529,
+    "name": "Ceftum 500mg Tablet",
+    "generic_name": "Cefuroxime (500mg)",
+    "manufacturer": "Glaxo SmithKline Pharmaceuticals Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "366.35"
+  },
+  {
+    "medicine_code": "DEMO-MED-0321",
+    "source_row_idx": 22530,
+    "name": "Monocef 1gm Injection",
+    "generic_name": "Ceftriaxone (1gm)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "51.17"
+  },
+  {
+    "medicine_code": "DEMO-MED-0322",
+    "source_row_idx": 22531,
+    "name": "Zifi 200 Tablet",
+    "generic_name": "Cefixime (200mg)",
+    "manufacturer": "FDC Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "91.04"
+  },
+  {
+    "medicine_code": "DEMO-MED-0323",
+    "source_row_idx": 22532,
+    "name": "Cefix 200 Tablet",
+    "generic_name": "Cefixime (200mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "89.39"
+  },
+  {
+    "medicine_code": "DEMO-MED-0324",
+    "source_row_idx": 22533,
+    "name": "Cefakind 500 Tablet",
+    "generic_name": "Cefuroxime (500mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "294.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0325",
+    "source_row_idx": 22534,
+    "name": "Mahacef 200 Tablet",
+    "generic_name": "Cefixime (200mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "70.83"
+  },
+  {
+    "medicine_code": "DEMO-MED-0326",
+    "source_row_idx": 22535,
+    "name": "Zocef 500 Tablet",
+    "generic_name": "Cefuroxime (500mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "688.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0327",
+    "source_row_idx": 22536,
+    "name": "Gudcef 200 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "123.42"
+  },
+  {
+    "medicine_code": "DEMO-MED-0328",
+    "source_row_idx": 22537,
+    "name": "Monocef-SB 1g Injection",
+    "generic_name": "Ceftriaxone (1000mg) + Sulbactam (500mg)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "134.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0329",
+    "source_row_idx": 22538,
+    "name": "Cepodem 200 Tablet",
+    "generic_name": "Cefpodoxime Proxetil (200mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "141.95"
+  },
+  {
+    "medicine_code": "DEMO-MED-0330",
+    "source_row_idx": 22539,
+    "name": "Zifi-O Tablet",
+    "generic_name": "Cefixime (200mg) + Ofloxacin (200mg)",
+    "manufacturer": "FDC Ltd",
+    "category": "Cephalosporins",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "129.20"
+  },
+  {
+    "medicine_code": "DEMO-MED-0331",
+    "source_row_idx": 52508,
+    "name": "Azivent 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "95.60"
+  },
+  {
+    "medicine_code": "DEMO-MED-0332",
+    "source_row_idx": 52509,
+    "name": "Zathrin 250 Tablet",
+    "generic_name": "Azithromycin (250mg)",
+    "manufacturer": "FDC Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "117.75"
+  },
+  {
+    "medicine_code": "DEMO-MED-0333",
+    "source_row_idx": 52510,
+    "name": "Azithral 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Alembic Pharmaceuticals Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "118.88"
+  },
+  {
+    "medicine_code": "DEMO-MED-0334",
+    "source_row_idx": 52512,
+    "name": "Clear Gel",
+    "generic_name": "Clindamycin (1% w/w)",
+    "manufacturer": "Hegde and Hegde Pharmaceutical LLP",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "159.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0335",
+    "source_row_idx": 52513,
+    "name": "Acnesol Gel",
+    "generic_name": "Clindamycin (1% w/w)",
+    "manufacturer": "Systopic Laboratories Pvt Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "80.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0336",
+    "source_row_idx": 52514,
+    "name": "Zady 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "111.01"
+  },
+  {
+    "medicine_code": "DEMO-MED-0337",
+    "source_row_idx": 52515,
+    "name": "Erytop Gel",
+    "generic_name": "Clindamycin (1% w/w)",
+    "manufacturer": "USV Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "tube",
+    "mrp_inr": "146.39"
+  },
+  {
+    "medicine_code": "DEMO-MED-0338",
+    "source_row_idx": 52516,
+    "name": "Claribid 500 Tablet",
+    "generic_name": "Clarithromycin (500mg)",
+    "manufacturer": "Abbott",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "468.01"
+  },
+  {
+    "medicine_code": "DEMO-MED-0339",
+    "source_row_idx": 52517,
+    "name": "Roxid 150 Tablet",
+    "generic_name": "Roxithromycin (150mg)",
+    "manufacturer": "Alembic Pharmaceuticals Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "136.85"
+  },
+  {
+    "medicine_code": "DEMO-MED-0340",
+    "source_row_idx": 52518,
+    "name": "Dalacin C 300mg Capsule",
+    "generic_name": "Clindamycin (300mg)",
+    "manufacturer": "Pfizer Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "206.24"
+  },
+  {
+    "medicine_code": "DEMO-MED-0341",
+    "source_row_idx": 52519,
+    "name": "Lizolid 600 Tablet",
+    "generic_name": "Linezolid (600mg)",
+    "manufacturer": "Integrace Pvt Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "277.85"
+  },
+  {
+    "medicine_code": "DEMO-MED-0342",
+    "source_row_idx": 52520,
+    "name": "Azicip 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "71.33"
+  },
+  {
+    "medicine_code": "DEMO-MED-0343",
+    "source_row_idx": 52521,
+    "name": "Azax 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "71.25"
+  },
+  {
+    "medicine_code": "DEMO-MED-0344",
+    "source_row_idx": 52522,
+    "name": "Zathrin 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "FDC Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "118.88"
+  },
+  {
+    "medicine_code": "DEMO-MED-0345",
+    "source_row_idx": 52523,
+    "name": "Candid-CL Vaginal Suppository",
+    "generic_name": "Clindamycin (100mg) + Clotrimazole (200mg)",
+    "manufacturer": "Glenmark Pharmaceuticals Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "113.47"
+  },
+  {
+    "medicine_code": "DEMO-MED-0346",
+    "source_row_idx": 52524,
+    "name": "Azee 250 Tablet",
+    "generic_name": "Azithromycin (250mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "117.82"
+  },
+  {
+    "medicine_code": "DEMO-MED-0347",
+    "source_row_idx": 52525,
+    "name": "Azithral 200 Liquid",
+    "generic_name": "Azithromycin (200mg/5ml)",
+    "manufacturer": "Alembic Pharmaceuticals Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "51.42"
+  },
+  {
+    "medicine_code": "DEMO-MED-0348",
+    "source_row_idx": 52526,
+    "name": "ATM 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Indoco Remedies Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "118.89"
+  },
+  {
+    "medicine_code": "DEMO-MED-0349",
+    "source_row_idx": 52527,
+    "name": "Aziwok 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Wockhardt Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "118.89"
+  },
+  {
+    "medicine_code": "DEMO-MED-0350",
+    "source_row_idx": 52529,
+    "name": "Cansoft-CL Vaginal Suppository",
+    "generic_name": "Clindamycin (100mg) + Clotrimazole (200mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "88.61"
+  },
+  {
+    "medicine_code": "DEMO-MED-0351",
+    "source_row_idx": 52531,
+    "name": "Azee 200mg Dry Syrup",
+    "generic_name": "Azithromycin (200mg/5ml)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "46.12"
+  },
+  {
+    "medicine_code": "DEMO-MED-0352",
+    "source_row_idx": 52532,
+    "name": "Lizoforce 600 Tablet",
+    "generic_name": "Linezolid (600mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "121.24"
+  },
+  {
+    "medicine_code": "DEMO-MED-0353",
+    "source_row_idx": 52534,
+    "name": "Claribid 250 Tablet",
+    "generic_name": "Clarithromycin (250mg)",
+    "manufacturer": "Abbott",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "265.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0354",
+    "source_row_idx": 52535,
+    "name": "Azimax 500 Tablet",
+    "generic_name": "Azithromycin (500mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "118.88"
+  },
+  {
+    "medicine_code": "DEMO-MED-0355",
+    "source_row_idx": 52536,
+    "name": "Lynx Injection",
+    "generic_name": "Lincomycin (300mg)",
+    "manufacturer": "Wallace Pharmaceuticals Pvt Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "14.45"
+  },
+  {
+    "medicine_code": "DEMO-MED-0356",
+    "source_row_idx": 52537,
+    "name": "Linox 600 Tablet",
+    "generic_name": "Linezolid (600mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "313.44"
+  },
+  {
+    "medicine_code": "DEMO-MED-0357",
+    "source_row_idx": 52538,
+    "name": "Linid Tablet",
+    "generic_name": "Linezolid (600mg)",
+    "manufacturer": "Zydus Cadila",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "313.57"
+  },
+  {
+    "medicine_code": "DEMO-MED-0358",
+    "source_row_idx": 52539,
+    "name": "Clingen Vaginal Suppository",
+    "generic_name": "Clindamycin (100mg) + Clotrimazole (100mg)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Macrolides And Similar Types",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "112.20"
+  },
+  {
+    "medicine_code": "DEMO-MED-0359",
+    "source_row_idx": 60007,
+    "name": "Falcigo-SP Kit",
+    "generic_name": "Pyrimethamine (25mg) + Sulphadoxine (750mg)",
+    "manufacturer": "Zydus Cadila",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "pack",
+    "mrp_inr": "276.76"
+  },
+  {
+    "medicine_code": "DEMO-MED-0360",
+    "source_row_idx": 60008,
+    "name": "Falcigo 60mg Injection",
+    "generic_name": "Artesunate (60mg)",
+    "manufacturer": "Zydus Cadila",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "190.89"
+  },
+  {
+    "medicine_code": "DEMO-MED-0361",
+    "source_row_idx": 60009,
+    "name": "Larinate 120mg Injection",
+    "generic_name": "Artesunate (120mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "360.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0362",
+    "source_row_idx": 60012,
+    "name": "Falcigo Plus Tablet",
+    "generic_name": "Artesunate (100mg) + Mefloquine (200mg)",
+    "manufacturer": "Zydus Cadila",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "448.29"
+  },
+  {
+    "medicine_code": "DEMO-MED-0363",
+    "source_row_idx": 60014,
+    "name": "Combither Forte 80 mg/480 mg Tablet",
+    "generic_name": "Artemether (80mg) + Lumefantrine (480mg)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "123.34"
+  },
+  {
+    "medicine_code": "DEMO-MED-0364",
+    "source_row_idx": 60015,
+    "name": "Rezatrin Forte Tablet",
+    "generic_name": "Artemether (80mg) + Lumefantrine (480mg)",
+    "manufacturer": "Shreya Life Sciences Pvt Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "131.95"
+  },
+  {
+    "medicine_code": "DEMO-MED-0365",
+    "source_row_idx": 60017,
+    "name": "Arte Plus CD Tablet",
+    "generic_name": "Artemether (80mg) + Lumefantrine (480mg)",
+    "manufacturer": "Zydus Cadila",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "131.91"
+  },
+  {
+    "medicine_code": "DEMO-MED-0366",
+    "source_row_idx": 60019,
+    "name": "Falcigo 50mg Tablet",
+    "generic_name": "Artesunate (50mg)",
+    "manufacturer": "Zydus Cadila",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "153.53"
+  },
+  {
+    "medicine_code": "DEMO-MED-0367",
+    "source_row_idx": 60020,
+    "name": "Larinate 200 Kit Tablet",
+    "generic_name": "Artesunate (200mg) + Sulphadoxine (500mg) + Pyrimethamine (25mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "265.93"
+  },
+  {
+    "medicine_code": "DEMO-MED-0368",
+    "source_row_idx": 60021,
+    "name": "Lumet 80 Tablet",
+    "generic_name": "Artemether (80mg) + Lumefantrine (480mg)",
+    "manufacturer": "Cipla Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "131.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0369",
+    "source_row_idx": 60022,
+    "name": "Lumether Forte Tablet",
+    "generic_name": "Artemether (80mg) + Lumefantrine (480mg)",
+    "manufacturer": "Themis Medicare Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "142.48"
+  },
+  {
+    "medicine_code": "DEMO-MED-0370",
+    "source_row_idx": 60023,
+    "name": "Lumerax 40mg/240mg Tablet",
+    "generic_name": "Artemether (40mg) + Lumefantrine (240mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "91.90"
+  },
+  {
+    "medicine_code": "DEMO-MED-0371",
+    "source_row_idx": 60024,
+    "name": "Malirid 7.5mg Tablet",
+    "generic_name": "Primaquine (7.5mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "13.80"
+  },
+  {
+    "medicine_code": "DEMO-MED-0372",
+    "source_row_idx": 60026,
+    "name": "Lonart DS 80mg/480mg Tablet",
+    "generic_name": "Artemether (80mg) + Lumefantrine (480mg)",
+    "manufacturer": "Bliss Gvs Pharma Limited",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "115.60"
+  },
+  {
+    "medicine_code": "DEMO-MED-0373",
+    "source_row_idx": 60027,
+    "name": "Rez-Q 300 Tablet",
+    "generic_name": "Quinine (300mg)",
+    "manufacturer": "Shreya Life Sciences Pvt Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "50.23"
+  },
+  {
+    "medicine_code": "DEMO-MED-0374",
+    "source_row_idx": 60028,
+    "name": "Rapither AB 150mg Injection",
+    "generic_name": "Arteether (150mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "66.30"
+  },
+  {
+    "medicine_code": "DEMO-MED-0375",
+    "source_row_idx": 60031,
+    "name": "Larinate 60mg Injection",
+    "generic_name": "Artesunate (60mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "vial",
+    "mrp_inr": "197.20"
+  },
+  {
+    "medicine_code": "DEMO-MED-0376",
+    "source_row_idx": 60033,
+    "name": "Lumerax 60mg/360mg Tablet",
+    "generic_name": "Artemether (60mg) + Lumefantrine (360mg)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "156.29"
+  },
+  {
+    "medicine_code": "DEMO-MED-0377",
+    "source_row_idx": 60034,
+    "name": "Reziz Suspension",
+    "generic_name": "Pyrimethamine (12.5mg) + Sulphadoxine (250mg)",
+    "manufacturer": "Shreya Life Sciences Pvt Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "15.27"
+  },
+  {
+    "medicine_code": "DEMO-MED-0378",
+    "source_row_idx": 60036,
+    "name": "Lumerax Dry Syrup",
+    "generic_name": "Arteether (20mg/5ml) + Lumefantrine (120mg/5ml)",
+    "manufacturer": "Ipca Laboratories Ltd",
+    "category": "Other Anti Malarials",
+    "unit_of_measurement": "bottle",
+    "mrp_inr": "178.87"
+  },
+  {
+    "medicine_code": "DEMO-MED-0379",
+    "source_row_idx": 67506,
+    "name": "Prax 10 Tablet",
+    "generic_name": "Prasugrel (10mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "228.82"
+  },
+  {
+    "medicine_code": "DEMO-MED-0380",
+    "source_row_idx": 67507,
+    "name": "Loprin 75 Tablet",
+    "generic_name": "Aspirin (75mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "4.02"
+  },
+  {
+    "medicine_code": "DEMO-MED-0381",
+    "source_row_idx": 67508,
+    "name": "Rozagold 10 Capsule",
+    "generic_name": "Aspirin (75mg) + Rosuvastatin (10mg) + Clopidogrel (75mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "153.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0382",
+    "source_row_idx": 67509,
+    "name": "Roseday-Gold Capsule",
+    "generic_name": "Aspirin (75mg) + Rosuvastatin (10mg) + Clopidogrel (75mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "104.38"
+  },
+  {
+    "medicine_code": "DEMO-MED-0383",
+    "source_row_idx": 67510,
+    "name": "Clopitab-A 150 Capsule",
+    "generic_name": "Aspirin (150mg) + Clopidogrel (75mg)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "71.19"
+  },
+  {
+    "medicine_code": "DEMO-MED-0384",
+    "source_row_idx": 67511,
+    "name": "Rosumac Gold Capsule",
+    "generic_name": "Aspirin (75mg) + Rosuvastatin (10mg) + Clopidogrel (75mg)",
+    "manufacturer": "Macleods Pharmaceuticals Pvt Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "160.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0385",
+    "source_row_idx": 67512,
+    "name": "Deplatt-CV Capsule",
+    "generic_name": "Aspirin (75mg) + Atorvastatin (10mg) + Clopidogrel (75mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "60.26"
+  },
+  {
+    "medicine_code": "DEMO-MED-0386",
+    "source_row_idx": 67513,
+    "name": "Plavix Tablet",
+    "generic_name": "Clopidogrel (75mg)",
+    "manufacturer": "Sanofi India Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "90.61"
+  },
+  {
+    "medicine_code": "DEMO-MED-0387",
+    "source_row_idx": 67514,
+    "name": "Preva-AS 75 Tablet",
+    "generic_name": "Aspirin (75mg) + Clopidogrel (75mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "54.40"
+  },
+  {
+    "medicine_code": "DEMO-MED-0388",
+    "source_row_idx": 67515,
+    "name": "Asprin Tablet DT",
+    "generic_name": "Aspirin (75mg)",
+    "manufacturer": "AstraZeneca",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "135.68"
+  },
+  {
+    "medicine_code": "DEMO-MED-0389",
+    "source_row_idx": 67516,
+    "name": "Rosuva Gold 10 Capsule",
+    "generic_name": "Aspirin (75mg) + Rosuvastatin (10mg) + Clopidogrel (75mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "153.00"
+  },
+  {
+    "medicine_code": "DEMO-MED-0390",
+    "source_row_idx": 67517,
+    "name": "Clavix Tablet",
+    "generic_name": "Clopidogrel (75mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "96.84"
+  },
+  {
+    "medicine_code": "DEMO-MED-0391",
+    "source_row_idx": 67518,
+    "name": "Ticavic 90 Tablet",
+    "generic_name": "Ticagrelor (90mg)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "144.50"
+  },
+  {
+    "medicine_code": "DEMO-MED-0392",
+    "source_row_idx": 67520,
+    "name": "Novastat Gold Tablet",
+    "generic_name": "Aspirin (75mg) + Rosuvastatin (10mg) + Clopidogrel (75mg)",
+    "manufacturer": "Lupin Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "123.08"
+  },
+  {
+    "medicine_code": "DEMO-MED-0393",
+    "source_row_idx": 67521,
+    "name": "Torplat 90 Tablet",
+    "generic_name": "Ticagrelor (90mg)",
+    "manufacturer": "Torrent Pharmaceuticals Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "236.81"
+  },
+  {
+    "medicine_code": "DEMO-MED-0394",
+    "source_row_idx": 67522,
+    "name": "Lipikind-Plus Capsule",
+    "generic_name": "Aspirin (75mg) + Atorvastatin (10mg) + Clopidogrel (75mg)",
+    "manufacturer": "Mankind Pharma Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "72.93"
+  },
+  {
+    "medicine_code": "DEMO-MED-0395",
+    "source_row_idx": 67523,
+    "name": "Prasita 10mg Tablet",
+    "generic_name": "Prasugrel (10mg)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "202.30"
+  },
+  {
+    "medicine_code": "DEMO-MED-0396",
+    "source_row_idx": 67524,
+    "name": "Vasoglor 90 Tablet",
+    "generic_name": "Ticagrelor (90mg)",
+    "manufacturer": "Intas Pharmaceuticals Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "152.15"
+  },
+  {
+    "medicine_code": "DEMO-MED-0397",
+    "source_row_idx": 67525,
+    "name": "Ticasave Tablet",
+    "generic_name": "Ticagrelor (90mg)",
+    "manufacturer": "Eris Lifesciences Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "142.80"
+  },
+  {
+    "medicine_code": "DEMO-MED-0398",
+    "source_row_idx": 67526,
+    "name": "Roseday-Gold 20 Capsule",
+    "generic_name": "Aspirin (75mg) + Rosuvastatin (20mg) + Clopidogrel (75mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "177.65"
+  },
+  {
+    "medicine_code": "DEMO-MED-0399",
+    "source_row_idx": 67527,
+    "name": "Ecosprin 75 Tablet",
+    "generic_name": "Aspirin (75mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "4.13"
+  },
+  {
+    "medicine_code": "DEMO-MED-0400",
+    "source_row_idx": 67528,
+    "name": "Ecosprin Gold 20 Capsule",
+    "generic_name": "Aspirin (75mg) + Atorvastatin (20mg) + Clopidogrel (75mg)",
+    "manufacturer": "USV Ltd",
+    "category": "Platelet Aggregation Inhibitors",
+    "unit_of_measurement": "strip",
+    "mrp_inr": "113.13"
+  }
+]
