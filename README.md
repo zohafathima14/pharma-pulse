@@ -114,7 +114,7 @@ curl -s http://127.0.0.1:8000/api/v1/ready
 
 ## Optional: PostgreSQL Docker Setup (Postponed for Later Integration / Production)
 
-`Dockerfile` and `docker-compose.yml` are retained in the repository for future PostgreSQL integration testing and production deployment. When you are ready to use Docker, ensure `.env` contains strong values for `POSTGRES_PASSWORD` and `JWT_SECRET`, then run:
+`Dockerfile.backend` (renamed from `Dockerfile` so Railway does not auto-detect it; use `docker build -f Dockerfile.backend .`) and `docker-compose.yml` are retained in the repository for future PostgreSQL integration testing and production deployment. When you are ready to use Docker, ensure `.env` contains strong values for `POSTGRES_PASSWORD` and `JWT_SECRET`, then run:
 
 ```bash
 # Start PostgreSQL 16 and the FastAPI container
@@ -128,7 +128,7 @@ docker compose logs -f api
 docker compose down
 ```
 
-> Note on local Docker files: `Dockerfile` and `docker-compose.yml` remain available for optional container workflows; see [docs/RAILWAY_DEPLOYMENT.md](docs/RAILWAY_DEPLOYMENT.md) for **Railway** multi-service deployment (`Frontend`, `Backend`, and `PostgreSQL`).
+> Note on local Docker files: `Dockerfile.backend` and `docker-compose.yml` remain available for optional container workflows; see [docs/RAILWAY_DEPLOYMENT.md](docs/RAILWAY_DEPLOYMENT.md) for **Railway** multi-service deployment (`Frontend`, `Backend`, and `PostgreSQL`).
 
 ---
 
