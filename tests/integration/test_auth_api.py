@@ -441,3 +441,53 @@ def test_change_password_verifies_old_and_revokes_all_sessions(
         assert audit is not None
         assert "OldPassword" not in str(audit.after_json)
         assert "NewStrongPassword" not in str(audit.after_json)
+
+
+def test_refresh_accepts_same_host_https_origin_behind_tls_proxy(
+    auth_env: tuple[TestClient, sessionmaker, Settings, FastAPI],
+) -> None:
+    """Proxied HTTPS same-origin requests pass CSRF origin check; cross-origin fails."""
+    client, session_factory, settings, _ = auth_env
+    _create_db_user(session_factory, username="proxy_user", role=UserRole.STAFF)
+
+    login_resp = client.post(
+        "/api/v1/auth/login",
+        json={"username": "proxy_user", "password": "ValidPassword!2026"},
+    )
+    assert login_resp.status_code == 200
+    csrf = login_resp.json()["csrf_token"]
+    refresh_cookie = login_resp.cookies.get(settings.refresh_cookie_name)
+    assert refresh_cookie is not None
+
+    client.cookies.set(
+        settings.refresh_cookie_name, refresh_cookie, path=settings.refresh_cookie_path
+    )
+    client.cookies.set(settings.csrf_cookie_name, csrf, path=settings.refresh_cookie_path)
+
+    r_ok = client.post(
+        "/api/v1/auth/refresh",
+        headers={
+            "Host": "pharma-pulse.vercel.app",
+            "Origin": "https://pharma-pulse.vercel.app",
+            "X-Forwarded-Proto": "https",
+            "X-CSRF-Token": csrf,
+        },
+    )
+    assert r_ok.status_code == 200
+
+    # Cross-origin still rejected even when X-Forwarded-Proto is set
+    new_csrf = r_ok.json()["csrf_token"]
+    new_refresh = r_ok.cookies.get(settings.refresh_cookie_name)
+    assert new_refresh is not None
+    client.cookies.set(settings.refresh_cookie_name, new_refresh, path=settings.refresh_cookie_path)
+    client.cookies.set(settings.csrf_cookie_name, new_csrf, path=settings.refresh_cookie_path)
+    r_cross = client.post(
+        "/api/v1/auth/refresh",
+        headers={
+            "Host": "pharma-pulse.vercel.app",
+            "Origin": "https://evil.example.com",
+            "X-Forwarded-Proto": "https",
+            "X-CSRF-Token": new_csrf,
+        },
+    )
+    assert r_cross.status_code == 403

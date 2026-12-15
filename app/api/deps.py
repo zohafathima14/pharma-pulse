@@ -167,6 +167,9 @@ def verify_cookie_csrf(
     server_origin = _extract_origin(str(request.base_url))
     if server_origin:
         allowed_origins.add(server_origin)
+    forwarded_proto = request.headers.get("X-Forwarded-Proto", "").split(",")[0].strip().lower()
+    if forwarded_proto in {"http", "https"} and request.base_url.netloc:
+        allowed_origins.add(f"{forwarded_proto}://{request.base_url.netloc}".lower())
 
     origin_header = request.headers.get("Origin")
     referer_header = request.headers.get("Referer")

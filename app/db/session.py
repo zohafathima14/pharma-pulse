@@ -1,5 +1,6 @@
 """Database engine creation, SQLite/PostgreSQL policies, and transaction helpers."""
 
+import os
 from collections.abc import Generator, Iterator
 from contextlib import contextmanager
 from typing import Any
@@ -46,12 +47,13 @@ def create_sqlite_engine(database_url: str) -> Engine:
 
 def create_postgres_engine(database_url: str) -> Engine:
     """Create a PostgreSQL SQLAlchemy engine configured for production concurrency."""
+    is_serverless = bool(os.getenv("VERCEL"))
     return create_engine(
         database_url,
         pool_pre_ping=True,
-        pool_size=10,
-        max_overflow=20,
-        pool_recycle=1800,
+        pool_size=2 if is_serverless else 10,
+        max_overflow=3 if is_serverless else 20,
+        pool_recycle=300 if is_serverless else 1800,
         future=True,
     )
 

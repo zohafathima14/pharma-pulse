@@ -95,3 +95,22 @@ def test_production_does_not_inherit_development_cors_origins() -> None:
         jwt_secret=SecretStr("a9f4c8e1d2b7049a8e6c3f1b5d2a7c9e"),
     )
     assert settings.cors_allowed_origins == []
+
+
+def test_postgres_url_normalizes_to_psycopg_driver() -> None:
+    """Managed Postgres URLs normalize to psycopg v3 dialect automatically."""
+    s1 = Settings(
+        _env_file=None,
+        environment="production",
+        database_url="postgres://user:pass@db.example.com:5432/pharma?sslmode=require",
+        jwt_secret=SecretStr("a9f4c8e1d2b7049a8e6c3f1b5d2a7c9e"),
+    )
+    s2 = Settings(
+        _env_file=None,
+        environment="production",
+        database_url="postgresql://user:pass@db.example.com:5432/pharma?sslmode=require",
+        jwt_secret=SecretStr("a9f4c8e1d2b7049a8e6c3f1b5d2a7c9e"),
+    )
+    expected = "postgresql+psycopg://user:pass@db.example.com:5432/pharma?sslmode=require"
+    assert s1.database_url == expected
+    assert s2.database_url == expected
