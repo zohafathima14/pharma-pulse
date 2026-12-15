@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { apiRequest, registerAuthLifecycleHandlers } from '../client';
+import { apiRequest, registerAuthLifecycleHandlers, resolveApiBase } from '../client';
 import { authApi } from '../endpoints/auth';
 import { ApiError, extractFieldErrorMap } from '../errors';
 import { getAccessToken, getCsrfToken, setAccessToken, setCsrfToken } from '../tokenStore';
@@ -205,5 +205,19 @@ describe('apiClient authentication, CSRF, and single-flight refresh', () => {
     expect(init?.credentials).toBe('include');
     const headers = init?.headers as Headers;
     expect(headers.get('X-CSRF-Token')).toBe('active-csrf');
+  });
+
+  it('resolves API base cleanly for local proxy and deployed Railway backend URLs', () => {
+    expect(resolveApiBase(undefined)).toBe('/api/v1');
+    expect(resolveApiBase('')).toBe('/api/v1');
+    expect(resolveApiBase('https://api.example.up.railway.app')).toBe(
+      'https://api.example.up.railway.app/api/v1',
+    );
+    expect(resolveApiBase('https://api.example.up.railway.app/')).toBe(
+      'https://api.example.up.railway.app/api/v1',
+    );
+    expect(resolveApiBase('https://api.example.up.railway.app/api/v1/')).toBe(
+      'https://api.example.up.railway.app/api/v1',
+    );
   });
 });

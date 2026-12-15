@@ -128,7 +128,7 @@ docker compose logs -f api
 docker compose down
 ```
 
-> Note on local Docker files: `Dockerfile` and `docker-compose.yml` remain available for optional container workflows; see [docs/VERCEL_DEPLOYMENT.md](docs/VERCEL_DEPLOYMENT.md) for single-project **Vercel Services** deployment (`vercel.json`) with Managed PostgreSQL.
+> Note on local Docker files: `Dockerfile` and `docker-compose.yml` remain available for optional container workflows; see [docs/RAILWAY_DEPLOYMENT.md](docs/RAILWAY_DEPLOYMENT.md) for **Railway** multi-service deployment (`Frontend`, `Backend`, and `PostgreSQL`).
 
 ---
 

@@ -114,3 +114,24 @@ def test_postgres_url_normalizes_to_psycopg_driver() -> None:
     expected = "postgresql+psycopg://user:pass@db.example.com:5432/pharma?sslmode=require"
     assert s1.database_url == expected
     assert s2.database_url == expected
+
+
+def test_samesite_none_requires_secure_cookies() -> None:
+    """SameSite=None cookies are rejected unless Secure cookies are enabled."""
+    with pytest.raises(ValidationError, match="SameSite=None"):
+        Settings(
+            _env_file=None,
+            environment="development",
+            refresh_cookie_samesite="none",
+        )
+
+    prod = Settings(
+        _env_file=None,
+        environment="production",
+        database_url="postgresql+psycopg://user:pass@db.example.com:5432/pharma",
+        jwt_secret=SecretStr("a9f4c8e1d2b7049a8e6c3f1b5d2a7c9e"),
+        refresh_cookie_samesite="none",
+        cors_allowed_origins=["https://pharma-pulse-web.up.railway.app"],
+    )
+    assert prod.refresh_cookie_samesite == "none"
+    assert prod.use_secure_cookies is True

@@ -128,6 +128,10 @@ class Settings(BaseSettings):
                 self.cors_allowed_origins = []
             if "*" in self.cors_allowed_origins:
                 raise ValueError("Wildcard '*' CORS origin is not permitted in production.")
+        if self.refresh_cookie_samesite == "none" and not self.use_secure_cookies:
+            raise ValueError(
+                "SameSite=None cookies require Secure cookies (use_secure_cookies=True)."
+            )
         return self
 
     @property

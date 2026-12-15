@@ -8,7 +8,18 @@ import {
 } from './tokenStore';
 import type { TokenResponse } from './types';
 
-const API_BASE = '/api/v1';
+export function resolveApiBase(rawBase = import.meta.env.VITE_API_BASE_URL): string {
+  const trimmed = rawBase?.trim();
+  if (!trimmed) {
+    return '/api/v1';
+  }
+  const withoutTrailingSlash = trimmed.replace(/\/+$/, '');
+  return withoutTrailingSlash.endsWith('/api/v1')
+    ? withoutTrailingSlash
+    : `${withoutTrailingSlash}/api/v1`;
+}
+
+const API_BASE = resolveApiBase();
 const REFRESH_PATH = '/auth/refresh';
 const NO_REFRESH_PATHS = new Set(['/auth/login', '/auth/refresh', '/auth/logout']);
 
